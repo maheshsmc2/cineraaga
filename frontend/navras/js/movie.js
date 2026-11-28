@@ -144,7 +144,7 @@ function renderPage(film, credits, videos, similar) {
   // Title and meta
   setEl('movieTitle', film.title);
   setEl('movieTagline', film.tagline || '');
-  setEl('movieMetaLine', [year, genres, runtime, film.adult?'A':'UA'].filter(Boolean).join(' · '));
+  setEl('movieMetaLine', [year, genres, runtime].filter(Boolean).join(' · '));
   setEl('movieDirector', director ? `Directed by ${director.name}` : '');
 
   // Language / industry badge
@@ -190,7 +190,6 @@ function renderPage(film, credits, videos, similar) {
   setEl('detailIndustry', industry);
   setEl('detailRelease', film.release_date ? new Date(film.release_date).toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'}) : '');
   setEl('detailRuntime', runtime);
-  setEl('detailCert', film.adult ? 'A' : 'UA');
   setEl('detailBudget', film.budget > 0 ? `$${(film.budget/1000000).toFixed(1)}M` : '—');
   setEl('detailRevenue', film.revenue > 0 ? `$${(film.revenue/1000000).toFixed(1)}M` : '—');
   setEl('detailStudio', film.production_companies?.[0]?.name || '—');
