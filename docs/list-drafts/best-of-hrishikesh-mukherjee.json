@@ -1,0 +1,133 @@
+{
+  "slug": "best-of-hrishikesh-mukherjee",
+  "title": "The Best of Hrishikesh Mukherjee",
+  "category": "director",
+  "description": "12 films directed by Hrishikesh Mukherjee, in order of release.",
+  "intro": "",
+  "status": "draft",
+  "ranked": false,
+  "count": 12,
+  "updated_at": "2026-11-29",
+  "entries": [
+    {
+      "rank": 1,
+      "film": {
+        "title": "Anari",
+        "year": 1959,
+        "language": "hindi",
+        "tmdb_id": 395044,
+        "color": null
+      }
+    },
+    {
+      "rank": 2,
+      "film": {
+        "title": "Anupama",
+        "year": 1966,
+        "language": "hindi",
+        "tmdb_id": 209943,
+        "color": null
+      }
+    },
+    {
+      "rank": 3,
+      "film": {
+        "title": "Satyakam",
+        "year": 1969,
+        "language": "hindi",
+        "tmdb_id": 48930,
+        "color": null
+      }
+    },
+    {
+      "rank": 4,
+      "film": {
+        "title": "Anand",
+        "year": 1971,
+        "language": "hindi",
+        "tmdb_id": 26237,
+        "color": null
+      }
+    },
+    {
+      "rank": 5,
+      "film": {
+        "title": "Guddi",
+        "year": 1971,
+        "language": "hindi",
+        "tmdb_id": 231449,
+        "color": null
+      }
+    },
+    {
+      "rank": 6,
+      "film": {
+        "title": "Bawarchi",
+        "year": 1972,
+        "language": "hindi",
+        "tmdb_id": 60389,
+        "color": null
+      }
+    },
+    {
+      "rank": 7,
+      "film": {
+        "title": "Abhimaan",
+        "year": 1973,
+        "language": "hindi",
+        "tmdb_id": 75352,
+        "color": null
+      }
+    },
+    {
+      "rank": 8,
+      "film": {
+        "title": "Namak Haraam",
+        "year": 1973,
+        "language": "hindi",
+        "tmdb_id": 160148,
+        "color": null
+      }
+    },
+    {
+      "rank": 9,
+      "film": {
+        "title": "Chupke Chupke",
+        "year": 1975,
+        "language": "hindi",
+        "tmdb_id": 21459,
+        "color": null
+      }
+    },
+    {
+      "rank": 10,
+      "film": {
+        "title": "Mili",
+        "year": 1975,
+        "language": "hindi",
+        "tmdb_id": 199798,
+        "color": null
+      }
+    },
+    {
+      "rank": 11,
+      "film": {
+        "title": "Gol Maal",
+        "year": 1979,
+        "language": "hindi",
+        "tmdb_id": 30066,
+        "color": null
+      }
+    },
+    {
+      "rank": 12,
+      "film": {
+        "title": "Khubsoorat",
+        "year": 1980,
+        "language": "hindi",
+        "tmdb_id": 60730,
+        "color": null
+      }
+    }
+  ]
+}

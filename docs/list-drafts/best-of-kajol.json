@@ -1,0 +1,145 @@
+{
+  "slug": "best-of-kajol",
+  "title": "The Best of Kajol",
+  "category": "actor",
+  "description": "12 films with Kajol, in order of release.",
+  "intro": "",
+  "status": "draft",
+  "ranked": false,
+  "count": 12,
+  "updated_at": "2026-11-29",
+  "entries": [
+    {
+      "rank": 1,
+      "film": {
+        "title": "Baazigar",
+        "year": 1993,
+        "language": "hindi",
+        "tmdb_id": 19657,
+        "color": null
+      },
+      "blurb": "Directed by Abbas Alibhai Burmawalla and Mustan Alibhai Burmawalla"
+    },
+    {
+      "rank": 2,
+      "film": {
+        "title": "Karan Arjun",
+        "year": 1995,
+        "language": "hindi",
+        "tmdb_id": 93519,
+        "color": null
+      },
+      "blurb": "Directed by Rakesh Roshan"
+    },
+    {
+      "rank": 3,
+      "film": {
+        "title": "Dilwale Dulhania Le Jayenge",
+        "year": 1995,
+        "language": "hindi",
+        "tmdb_id": 19404,
+        "color": null
+      },
+      "blurb": "Directed by Aditya Chopra"
+    },
+    {
+      "rank": 4,
+      "film": {
+        "title": "Minsara Kanavu",
+        "year": 1997,
+        "language": "tamil",
+        "tmdb_id": 79328,
+        "color": null
+      },
+      "blurb": "Directed by Rajiv Menon"
+    },
+    {
+      "rank": 5,
+      "film": {
+        "title": "Gupt: The Hidden Truth",
+        "year": 1997,
+        "language": "hindi",
+        "tmdb_id": 21906,
+        "color": null
+      },
+      "blurb": "Directed by Rajiv Rai"
+    },
+    {
+      "rank": 6,
+      "film": {
+        "title": "Dushman",
+        "year": 1998,
+        "language": "hindi",
+        "tmdb_id": 165068,
+        "color": null
+      },
+      "blurb": "Directed by Tanuja Chandra"
+    },
+    {
+      "rank": 7,
+      "film": {
+        "title": "Pyaar To Hona Hi Tha",
+        "year": 1998,
+        "language": "hindi",
+        "tmdb_id": 60397,
+        "color": null
+      },
+      "blurb": "Directed by Anees Bazmee"
+    },
+    {
+      "rank": 8,
+      "film": {
+        "title": "Kuch Kuch Hota Hai",
+        "year": 1998,
+        "language": "hindi",
+        "tmdb_id": 11854,
+        "color": null
+      },
+      "blurb": "Directed by Karan Johar"
+    },
+    {
+      "rank": 9,
+      "film": {
+        "title": "Kabhi Khushi Kabhie Gham",
+        "year": 2001,
+        "language": "hindi",
+        "tmdb_id": 10757,
+        "color": null
+      },
+      "blurb": "Directed by Karan Johar"
+    },
+    {
+      "rank": 10,
+      "film": {
+        "title": "Fanaa",
+        "year": 2006,
+        "language": "hindi",
+        "tmdb_id": 8453,
+        "color": null
+      },
+      "blurb": "Directed by Kunal Kohli"
+    },
+    {
+      "rank": 11,
+      "film": {
+        "title": "My Name Is Khan",
+        "year": 2010,
+        "language": "hindi",
+        "tmdb_id": 26022,
+        "color": null
+      },
+      "blurb": "Directed by Karan Johar"
+    },
+    {
+      "rank": 12,
+      "film": {
+        "title": "Tanhaji: The Unsung Warrior",
+        "year": 2020,
+        "language": "hindi",
+        "tmdb_id": 584850,
+        "color": null
+      },
+      "blurb": "Directed by Om Raut"
+    }
+  ]
+}

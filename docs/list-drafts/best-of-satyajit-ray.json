@@ -1,0 +1,133 @@
+{
+  "slug": "best-of-satyajit-ray",
+  "title": "The Best of Satyajit Ray",
+  "category": "director",
+  "description": "12 films directed by Satyajit Ray, in order of release.",
+  "intro": "",
+  "status": "draft",
+  "ranked": false,
+  "count": 12,
+  "updated_at": "2026-11-29",
+  "entries": [
+    {
+      "rank": 1,
+      "film": {
+        "title": "Pather Panchali",
+        "year": 1955,
+        "language": "bengali",
+        "tmdb_id": 5801,
+        "color": null
+      }
+    },
+    {
+      "rank": 2,
+      "film": {
+        "title": "Aparajito",
+        "year": 1956,
+        "language": "bengali",
+        "tmdb_id": 897,
+        "color": null
+      }
+    },
+    {
+      "rank": 3,
+      "film": {
+        "title": "Jalsaghar",
+        "year": 1958,
+        "language": "bengali",
+        "tmdb_id": 822,
+        "color": null
+      }
+    },
+    {
+      "rank": 4,
+      "film": {
+        "title": "The World of Apu",
+        "year": 1959,
+        "language": "bengali",
+        "tmdb_id": 896,
+        "color": null
+      }
+    },
+    {
+      "rank": 5,
+      "film": {
+        "title": "Devi",
+        "year": 1960,
+        "language": "bengali",
+        "tmdb_id": 43031,
+        "color": null
+      }
+    },
+    {
+      "rank": 6,
+      "film": {
+        "title": "Mahanagar",
+        "year": 1963,
+        "language": "bengali",
+        "tmdb_id": 60567,
+        "color": null
+      }
+    },
+    {
+      "rank": 7,
+      "film": {
+        "title": "Charulata",
+        "year": 1964,
+        "language": "bengali",
+        "tmdb_id": 35790,
+        "color": null
+      }
+    },
+    {
+      "rank": 8,
+      "film": {
+        "title": "Nayak",
+        "year": 1966,
+        "language": "bengali",
+        "tmdb_id": 112999,
+        "color": null
+      }
+    },
+    {
+      "rank": 9,
+      "film": {
+        "title": "Goopy Gyne Bagha Byne",
+        "year": 1969,
+        "language": "bengali",
+        "tmdb_id": 135092,
+        "color": null
+      }
+    },
+    {
+      "rank": 10,
+      "film": {
+        "title": "Sonar Kella",
+        "year": 1974,
+        "language": "bengali",
+        "tmdb_id": 164990,
+        "color": null
+      }
+    },
+    {
+      "rank": 11,
+      "film": {
+        "title": "Shatranj Ke Khilari",
+        "year": 1977,
+        "language": "hindi",
+        "tmdb_id": 80556,
+        "color": null
+      }
+    },
+    {
+      "rank": 12,
+      "film": {
+        "title": "Agantuk",
+        "year": 1991,
+        "language": "bengali",
+        "tmdb_id": 41781,
+        "color": null
+      }
+    }
+  ]
+}

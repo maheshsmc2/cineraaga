@@ -1,0 +1,145 @@
+{
+  "slug": "best-of-mohanlal",
+  "title": "The Best of Mohanlal",
+  "category": "actor",
+  "description": "12 films with Mohanlal, in order of release.",
+  "intro": "",
+  "status": "draft",
+  "ranked": false,
+  "count": 12,
+  "updated_at": "2026-11-29",
+  "entries": [
+    {
+      "rank": 1,
+      "film": {
+        "title": "Thoovanathumbikal",
+        "year": 1987,
+        "language": "malayalam",
+        "tmdb_id": 210492,
+        "color": null
+      },
+      "blurb": "Directed by P. Padmarajan"
+    },
+    {
+      "rank": 2,
+      "film": {
+        "title": "Chithram",
+        "year": 1988,
+        "language": "malayalam",
+        "tmdb_id": 191335,
+        "color": null
+      },
+      "blurb": "Directed by Priyadarshan"
+    },
+    {
+      "rank": 3,
+      "film": {
+        "title": "Kireedam",
+        "year": 1989,
+        "language": "malayalam",
+        "tmdb_id": 191017,
+        "color": null
+      },
+      "blurb": "Directed by Sibi Malayil"
+    },
+    {
+      "rank": 4,
+      "film": {
+        "title": "Bharatham",
+        "year": 1991,
+        "language": "malayalam",
+        "tmdb_id": 249633,
+        "color": null
+      },
+      "blurb": "Directed by Sibi Malayil"
+    },
+    {
+      "rank": 5,
+      "film": {
+        "title": "Kilukkam",
+        "year": 1991,
+        "language": "malayalam",
+        "tmdb_id": 139476,
+        "color": null
+      },
+      "blurb": "Directed by Priyadarshan"
+    },
+    {
+      "rank": 6,
+      "film": {
+        "title": "Manichitrathazhu",
+        "year": 1993,
+        "language": "malayalam",
+        "tmdb_id": 84368,
+        "color": null
+      },
+      "blurb": "Directed by Fazil"
+    },
+    {
+      "rank": 7,
+      "film": {
+        "title": "Spadikam",
+        "year": 1995,
+        "language": "malayalam",
+        "tmdb_id": 240179,
+        "color": null
+      },
+      "blurb": "Directed by Bhadran"
+    },
+    {
+      "rank": 8,
+      "film": {
+        "title": "Iruvar",
+        "year": 1997,
+        "language": "tamil",
+        "tmdb_id": 49032,
+        "color": null
+      },
+      "blurb": "Directed by Mani Ratnam"
+    },
+    {
+      "rank": 9,
+      "film": {
+        "title": "Vanaprastham",
+        "year": 1999,
+        "language": "malayalam",
+        "tmdb_id": 207649,
+        "color": null
+      },
+      "blurb": "Directed by Shaji N. Karun"
+    },
+    {
+      "rank": 10,
+      "film": {
+        "title": "Thanmathra",
+        "year": 2005,
+        "language": "malayalam",
+        "tmdb_id": 81168,
+        "color": null
+      },
+      "blurb": "Directed by Blessy"
+    },
+    {
+      "rank": 11,
+      "film": {
+        "title": "Drishyam",
+        "year": 2013,
+        "language": "malayalam",
+        "tmdb_id": 244049,
+        "color": null
+      },
+      "blurb": "Directed by Jeethu Joseph"
+    },
+    {
+      "rank": 12,
+      "film": {
+        "title": "Thudarum",
+        "year": 2025,
+        "language": "malayalam",
+        "tmdb_id": 1261125,
+        "color": null
+      },
+      "blurb": "Directed by Tharun Moorthy"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "slug": "best-of-madhuri-dixit",
+  "title": "The Best of Madhuri Dixit",
+  "category": "actor",
+  "description": "12 films with Madhuri Dixit, in order of release.",
+  "intro": "",
+  "status": "draft",
+  "ranked": false,
+  "count": 12,
+  "updated_at": "2026-11-29",
+  "entries": [
+    {
+      "rank": 1,
+      "film": {
+        "title": "Tezaab",
+        "year": 1988,
+        "language": "hindi",
+        "tmdb_id": 61271,
+        "color": null
+      },
+      "blurb": "Directed by N. Chandra"
+    },
+    {
+      "rank": 2,
+      "film": {
+        "title": "Parinda",
+        "year": 1989,
+        "language": "hindi",
+        "tmdb_id": 58045,
+        "color": null
+      },
+      "blurb": "Directed by Vidhu Vinod Chopra"
+    },
+    {
+      "rank": 3,
+      "film": {
+        "title": "Dil",
+        "year": 1990,
+        "language": "hindi",
+        "tmdb_id": 65683,
+        "color": null
+      },
+      "blurb": "Directed by Indra Kumar"
+    },
+    {
+      "rank": 4,
+      "film": {
+        "title": "Beta",
+        "year": 1992,
+        "language": "hindi",
+        "tmdb_id": 107747,
+        "color": null
+      },
+      "blurb": "Directed by Indra Kumar"
+    },
+    {
+      "rank": 5,
+      "film": {
+        "title": "Khalnayak",
+        "year": 1993,
+        "language": "hindi",
+        "tmdb_id": 32295,
+        "color": null
+      },
+      "blurb": "Directed by Subhash Ghai"
+    },
+    {
+      "rank": 6,
+      "film": {
+        "title": "Hum Aapke Hain Koun..!",
+        "year": 1994,
+        "language": "hindi",
+        "tmdb_id": 46387,
+        "color": null
+      },
+      "blurb": "Directed by Sooraj Barjatya"
+    },
+    {
+      "rank": 7,
+      "film": {
+        "title": "Mrityudand",
+        "year": 1997,
+        "language": "hindi",
+        "tmdb_id": 272565,
+        "color": null
+      },
+      "blurb": "Directed by Prakash Jha"
+    },
+    {
+      "rank": 8,
+      "film": {
+        "title": "Dil To Pagal Hai",
+        "year": 1997,
+        "language": "hindi",
+        "tmdb_id": 13986,
+        "color": null
+      },
+      "blurb": "Directed by Yash Chopra"
+    },
+    {
+      "rank": 9,
+      "film": {
+        "title": "Pukar",
+        "year": 2000,
+        "language": "hindi",
+        "tmdb_id": 41381,
+        "color": null
+      },
+      "blurb": "Directed by Rajkumar Santoshi"
+    },
+    {
+      "rank": 10,
+      "film": {
+        "title": "Lajja",
+        "year": 2001,
+        "language": "hindi",
+        "tmdb_id": 56317,
+        "color": null
+      },
+      "blurb": "Directed by Rajkumar Santoshi"
+    },
+    {
+      "rank": 11,
+      "film": {
+        "title": "Devdas",
+        "year": 2002,
+        "language": "hindi",
+        "tmdb_id": 15917,
+        "color": null
+      },
+      "blurb": "Directed by Sanjay Leela Bhansali"
+    },
+    {
+      "rank": 12,
+      "film": {
+        "title": "Dedh Ishqiya",
+        "year": 2014,
+        "language": "hindi",
+        "tmdb_id": 248698,
+        "color": null
+      },
+      "blurb": "Directed by Abhishek Chaubey"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "slug": "best-of-aamir-khan",
+  "title": "The Best of Aamir Khan",
+  "category": "actor",
+  "description": "12 films with Aamir Khan, in order of release.",
+  "intro": "",
+  "status": "draft",
+  "ranked": false,
+  "count": 12,
+  "updated_at": "2026-11-29",
+  "entries": [
+    {
+      "rank": 1,
+      "film": {
+        "title": "Qayamat Se Qayamat Tak",
+        "year": 1988,
+        "language": "hindi",
+        "tmdb_id": 27964,
+        "color": null
+      },
+      "blurb": "Directed by Mansoor Khan"
+    },
+    {
+      "rank": 2,
+      "film": {
+        "title": "Andaz Apna Apna",
+        "year": 1994,
+        "language": "hindi",
+        "tmdb_id": 58128,
+        "color": null
+      },
+      "blurb": "Directed by Rajkumar Santoshi"
+    },
+    {
+      "rank": 3,
+      "film": {
+        "title": "Rangeela",
+        "year": 1995,
+        "language": "hindi",
+        "tmdb_id": 21570,
+        "color": null
+      },
+      "blurb": "Directed by Ram Gopal Varma"
+    },
+    {
+      "rank": 4,
+      "film": {
+        "title": "Sarfarosh",
+        "year": 1999,
+        "language": "hindi",
+        "tmdb_id": 31524,
+        "color": null
+      },
+      "blurb": "Directed by John Mathew Matthan"
+    },
+    {
+      "rank": 5,
+      "film": {
+        "title": "Lagaan",
+        "year": 2001,
+        "language": "hindi",
+        "tmdb_id": 19666,
+        "color": null
+      },
+      "blurb": "Directed by Ashutosh Gowariker"
+    },
+    {
+      "rank": 6,
+      "film": {
+        "title": "Dil Chahta Hai",
+        "year": 2001,
+        "language": "hindi",
+        "tmdb_id": 14752,
+        "color": null
+      },
+      "blurb": "Directed by Farhan Akhtar"
+    },
+    {
+      "rank": 7,
+      "film": {
+        "title": "Rang De Basanti",
+        "year": 2006,
+        "language": "hindi",
+        "tmdb_id": 7913,
+        "color": null
+      },
+      "blurb": "Directed by Rakeysh Omprakash Mehra"
+    },
+    {
+      "rank": 8,
+      "film": {
+        "title": "Taare Zameen Par",
+        "year": 2007,
+        "language": "hindi",
+        "tmdb_id": 7508,
+        "color": null
+      },
+      "blurb": "Directed by Aamir Khan"
+    },
+    {
+      "rank": 9,
+      "film": {
+        "title": "Ghajini",
+        "year": 2008,
+        "language": "hindi",
+        "tmdb_id": 14070,
+        "color": null
+      },
+      "blurb": "Directed by A. R. Murugadoss"
+    },
+    {
+      "rank": 10,
+      "film": {
+        "title": "3 Idiots",
+        "year": 2009,
+        "language": "hindi",
+        "tmdb_id": 20453,
+        "color": null
+      },
+      "blurb": "Directed by Rajkumar Hirani"
+    },
+    {
+      "rank": 11,
+      "film": {
+        "title": "PK",
+        "year": 2014,
+        "language": "hindi",
+        "tmdb_id": 297222,
+        "color": null
+      },
+      "blurb": "Directed by Rajkumar Hirani"
+    },
+    {
+      "rank": 12,
+      "film": {
+        "title": "Dangal",
+        "year": 2016,
+        "language": "hindi",
+        "tmdb_id": 360814,
+        "color": null
+      },
+      "blurb": "Directed by Nitesh Tiwari"
+    }
+  ]
+}

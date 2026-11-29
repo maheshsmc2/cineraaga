@@ -1,0 +1,178 @@
+{
+  "slug": "best-village-set-indian-films",
+  "title": "Best Village-Set Indian Films",
+  "category": "setting",
+  "description": "Indian cinema at its most rooted — films where the village itself is a character.",
+  "intro": "",
+  "status": "draft",
+  "ranked": false,
+  "count": 15,
+  "updated_at": "2026-11-29",
+  "entries": [
+    {
+      "rank": 1,
+      "film": {
+        "title": "Do Bigha Zamin",
+        "year": 1953,
+        "language": "hindi",
+        "tmdb_id": 54352,
+        "color": null
+      },
+      "blurb": "Directed by Bimal Roy"
+    },
+    {
+      "rank": 2,
+      "film": {
+        "title": "Pather Panchali",
+        "year": 1955,
+        "language": "bengali",
+        "tmdb_id": 5801,
+        "color": null
+      },
+      "blurb": "Directed by Satyajit Ray"
+    },
+    {
+      "rank": 3,
+      "film": {
+        "title": "Mother India",
+        "year": 1957,
+        "language": "hindi",
+        "tmdb_id": 917,
+        "color": null
+      },
+      "blurb": "Directed by Mehboob Khan"
+    },
+    {
+      "rank": 4,
+      "film": {
+        "title": "Manthan",
+        "year": 1976,
+        "language": "hindi",
+        "tmdb_id": 242826,
+        "color": null
+      },
+      "blurb": "Directed by Shyam Benegal"
+    },
+    {
+      "rank": 5,
+      "film": {
+        "title": "16 Vayathinile",
+        "year": 1977,
+        "language": "tamil",
+        "tmdb_id": 66332,
+        "color": null
+      },
+      "blurb": "Directed by Bharathiraja"
+    },
+    {
+      "rank": 6,
+      "film": {
+        "title": "Thevar Magan",
+        "year": 1992,
+        "language": "tamil",
+        "tmdb_id": 66362,
+        "color": null
+      },
+      "blurb": "Directed by Bharathan"
+    },
+    {
+      "rank": 7,
+      "film": {
+        "title": "Lagaan",
+        "year": 2001,
+        "language": "hindi",
+        "tmdb_id": 19666,
+        "color": null
+      },
+      "blurb": "Directed by Ashutosh Gowariker"
+    },
+    {
+      "rank": 8,
+      "film": {
+        "title": "Swades",
+        "year": 2004,
+        "language": "hindi",
+        "tmdb_id": 15774,
+        "color": null
+      },
+      "blurb": "Directed by Ashutosh Gowariker"
+    },
+    {
+      "rank": 9,
+      "film": {
+        "title": "Paruthiveeran",
+        "year": 2007,
+        "language": "tamil",
+        "tmdb_id": 69598,
+        "color": null
+      },
+      "blurb": "Directed by Ameer"
+    },
+    {
+      "rank": 10,
+      "film": {
+        "title": "Peepli Live",
+        "year": 2010,
+        "language": "hindi",
+        "tmdb_id": 44549,
+        "color": null
+      },
+      "blurb": "Directed by Anusha Rizvi"
+    },
+    {
+      "rank": 11,
+      "film": {
+        "title": "Thithi",
+        "year": 2016,
+        "language": "kannada",
+        "tmdb_id": 355786,
+        "color": null
+      },
+      "blurb": "Directed by Raam Reddy"
+    },
+    {
+      "rank": 12,
+      "film": {
+        "title": "Rangasthalam",
+        "year": 2018,
+        "language": "telugu",
+        "tmdb_id": 461126,
+        "color": null
+      },
+      "blurb": "Directed by Sukumar"
+    },
+    {
+      "rank": 13,
+      "film": {
+        "title": "Village Rockstars",
+        "year": 2018,
+        "language": "assamese",
+        "tmdb_id": 473320,
+        "color": null
+      },
+      "blurb": "Directed by Rima Das"
+    },
+    {
+      "rank": 14,
+      "film": {
+        "title": "Kantara",
+        "year": 2022,
+        "language": "kannada",
+        "tmdb_id": 858485,
+        "color": null
+      },
+      "blurb": "Directed by Rishab Shetty"
+    },
+    {
+      "rank": 15,
+      "film": {
+        "title": "Lost Ladies",
+        "year": 2024,
+        "language": "hindi",
+        "tmdb_id": 1163194,
+        "color": null
+      },
+      "blurb": "Directed by Kiran Rao"
+    }
+  ]
+}
