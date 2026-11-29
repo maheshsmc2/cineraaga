@@ -204,15 +204,18 @@ async function loadComingSoon() {
   const grid = document.getElementById('comingGrid');
   if (!grid) return;
 
-  // Fetch upcoming Indian films
+  // Fetch upcoming Indian films. TMDb's "upcoming" feed also carries films
+  // already out, including old ones re-released, so only dates after today
+  // may appear under "Coming soon".
+  const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
   const releaseWindow = {
-    sort_by: 'release_date.asc',
-    'primary_release_date.gte': new Date().toISOString().slice(0,10),
+    sort_by: 'primary_release_date.asc',
+    'primary_release_date.gte': today,
     'primary_release_date.lte': new Date(Date.now() + 60*24*60*60*1000).toISOString().slice(0,10)
   };
   const [upcoming, southUpcoming] = await Promise.all([
     TMDB.get('/movie/upcoming', { region: 'IN' }),
-    discoverByLanguages('/discover/movie', ['ta','te','ml','kn'], releaseWindow)
+    discoverByLanguages('/discover/movie', ['hi','ta','te','ml','kn'], releaseWindow)
   ]);
 
   let results = [
@@ -220,6 +223,7 @@ async function loadComingSoon() {
     ...southUpcoming.filter(f => INDIAN_LANGS.includes(f.original_language))
   ]
   .filter((f, i, arr) => arr.findIndex(x => x.id === f.id) === i)
+  .filter(f => f.release_date > today)
   .sort((a, b) => new Date(a.release_date) - new Date(b.release_date))
   .slice(0, 5);
 
