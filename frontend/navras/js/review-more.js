@@ -75,7 +75,7 @@
   const reviews = (await json('../data/reviews.json')) || [];
   const cards = reviews
     .filter(r => r.slug !== here)
-    .sort((a, b) => String(b.published || '').localeCompare(String(a.published || '')))
+    .sort((a, b) => String(b.added || '').localeCompare(String(a.added || '')))
     .slice(0, MAX_CARDS)
     .map(r => card(`${encodeURIComponent(r.slug)}.html`,
       [r.language, r.year].filter(Boolean).join(' · '),

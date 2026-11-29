@@ -960,7 +960,7 @@ async function loadStripStories() {
   const [reviews] = await Promise.all([loadPublishedReviews(), ensureExplorerLists()]);
 
   const reviewStories = [...reviews]
-    .sort((x, y) => String(y.published || '').localeCompare(String(x.published || '')))
+    .sort((x, y) => String(y.added || '').localeCompare(String(x.added || '')))
     .map(r => ({
       key: `review-${r.slug}`,
       category: 'Review',
@@ -1139,7 +1139,7 @@ async function buildLatestReviews() {
   if (!section || !grid) return;
 
   const reviews = [...await loadPublishedReviews()]
-    .sort((a, b) => String(b.published || '').localeCompare(String(a.published || '')))
+    .sort((a, b) => String(b.added || '').localeCompare(String(a.added || '')))
     .slice(0, 6);
   if (!reviews.length) return;
 
@@ -1167,7 +1167,7 @@ async function buildLatestReviews() {
     try {
       const data = await TMDB.get(`/movie/${r.tmdb_id}`, {});
       const el = document.getElementById(`lr-img-${r.tmdb_id}`);
-      if (el && data?.poster_path) el.innerHTML = `<img src="${TMDB.poster(data.poster_path, 'w185')}" alt="" loading="lazy" />`;
+      if (el && data?.poster_path) el.innerHTML = `<img src="${TMDB.poster(data.poster_path, 'w342')}" alt="" loading="lazy" />`;
     } catch (e) {}
   }
 }

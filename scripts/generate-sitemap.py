@@ -36,7 +36,7 @@ REVIEW_PAGES = [
     for r in json.loads(REVIEWS_PATH.read_text(encoding="utf-8"))
 ]
 
-FIXED_PAGES = ["index.html", "pages/lists.html", *REVIEW_PAGES]
+FIXED_PAGES = ["index.html", "pages/lists.html", "pages/reviews.html", *REVIEW_PAGES]
 
 
 def git_lastmod(relative_path: str) -> str | None:

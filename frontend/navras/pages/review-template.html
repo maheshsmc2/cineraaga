@@ -22,8 +22,12 @@
      Fill "verdict" with your one-sentence verdict, and "watch_with" with
      who to watch it with and one caution (leave "" to show nothing).
      "Liked it? Try" pairings go in data/bridges.json.
-     That is what puts the review on the homepage and in the sitemap.
-     Then run:  python3 scripts/generate-sitemap.py
+     Set "added" to today's date (YYYY-MM-DD); it decides the order.
+     That is what puts the review on the homepage and the Reviews page.
+     Then run, in this order:
+       python3 scripts/build-film-db.py
+       python3 scripts/build-reviews-page.py
+       python3 scripts/generate-sitemap.py
 
   5. Add this line to the new file's <head>, with your filename:
      <link rel="canonical" href="https://www.cineraaga.com/pages/your-filename.html" />
@@ -48,6 +52,11 @@
   <meta property="og:description" content="[ONE LINE VERDICT]" />
   <meta property="og:type" content="article" />
 
+  <!-- Sharing picture: the film's wide image. Use the backdrop_path stored in
+       data/film-db.json, then remove the comment markers.
+  <meta property="og:image" content="https://image.tmdb.org/t/p/w1280/[BACKDROP_PATH]" />
+  <meta name="twitter:card" content="summary_large_image" />
+  -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet" />
@@ -65,6 +74,7 @@
       </a>
     <div class="nav-links">
       <a href="../index.html" class="nav-link">Home</a>
+      <a href="reviews.html" class="nav-link">Reviews</a>
       <a href="browse.html" class="nav-link">Browse</a>
       <a href="mood.html" class="nav-link">Mood Search</a>
       <a href="lists.html" class="nav-link">Lists</a>
@@ -75,6 +85,7 @@
 
   <div class="mobile-menu" id="mobileMenu">
     <a href="../index.html" class="mobile-link">Home</a>
+    <a href="reviews.html" class="mobile-link">Reviews</a>
     <a href="browse.html" class="mobile-link">Browse</a>
     <a href="mood.html" class="mobile-link">Mood Search</a>
     <a href="lists.html" class="mobile-link">Lists</a>
@@ -87,7 +98,7 @@
       <div class="article-breadcrumb">
         <a href="../index.html">Home</a>
         <span>›</span>
-        <a href="browse.html">Reviews</a>
+        <a href="reviews.html">Reviews</a>
         <span>›</span>
         <!-- CHANGE THIS: Film name -->
         <span>[FILM TITLE]</span>
