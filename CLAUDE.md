@@ -68,7 +68,11 @@ non-existent element is one `<div>` away from going live again.
   months. Review sheet: `docs/RASA_ASSIGNMENTS_EXTRA.md` (update it with edits).
 - `data/reviews.json` — one entry per published review page, fields copied from
   the page itself (score box, og:description, byline date). Add an entry when a
-  review is published; the homepage strip and banner read it.
+  review is published; the homepage strip and banner read it. `added` is the full
+  first-publish date and decides order (newest leads the homepage, large). Then
+  run `build-film-db.py`, `build-reviews-page.py` (`pages/reviews.html` is
+  generated; never hand-edit) and `generate-sitemap.py`. Each review page needs
+  an `og:image` (the film's backdrop) so shared links show a picture.
 - `data/coming_to_ott.json` — hand-maintained, seeded empty. TMDb can't source
   upcoming OTT dates.
 - `data/new_on_ott.json` — hand-maintained *supplement* to a live query. Films

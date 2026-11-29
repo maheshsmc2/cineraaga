@@ -630,3 +630,24 @@ as it never presents a TMDb filter as the editor's choice.
   Wedding), so those were allowed by hand.
 - Placements were made from titles and short plot descriptions. Expect errors,
   especially for lesser-known films.
+
+## 2026-11-29 — Site check: reviews page, share pictures, Coming soon
+
+**What happened:**
+
+A pass over the live site found "Coming soon" listing released films (one from
+1993, re-released), no page holding all reviews, no plain links to reviews, and
+no sharing picture on any page. Added a generated `pages/reviews.html` with
+language and rasa filters, a Reviews menu link, the newest review shown large on
+the homepage, `og:image` tags, and a future-date filter on Coming soon.
+
+**Concept:**
+
+A section's label is a claim. An API endpoint called "upcoming" does not make
+every item in it upcoming; check the date yourself.
+
+**Traps:**
+
+- Review order used month-only dates, so two reviews in one month would sort by
+  file position. Weekly publishing needs a full date.
+- Anything added only by JavaScript is invisible to link previews.
