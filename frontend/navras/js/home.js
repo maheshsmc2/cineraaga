@@ -218,14 +218,23 @@ async function loadComingSoon() {
     discoverByLanguages('/discover/movie', ['hi','ta','te','ml','kn'], releaseWindow)
   ]);
 
-  let results = [
+  const future = [
     ...(upcoming?.results || []).filter(f => INDIAN_LANGS.includes(f.original_language)),
     ...southUpcoming.filter(f => INDIAN_LANGS.includes(f.original_language))
   ]
   .filter((f, i, arr) => arr.findIndex(x => x.id === f.id) === i)
-  .filter(f => f.release_date > today)
-  .sort((a, b) => new Date(a.release_date) - new Date(b.release_date))
-  .slice(0, 5);
+  .filter(f => f.release_date > today);
+
+  // Many films share a release day. Take turns by language within a day, so
+  // one industry doesn't fill all five places.
+  const seen = {};
+  future.forEach(f => {
+    const key = `${f.release_date}|${f.original_language}`;
+    f.turn = seen[key] = (seen[key] || 0) + 1;
+  });
+  const results = future
+    .sort((a, b) => a.release_date.localeCompare(b.release_date) || a.turn - b.turn)
+    .slice(0, 5);
 
   if (!results.length) {
     grid.innerHTML = '<div style="color:var(--text-muted);padding:12px;">No upcoming releases found</div>';
