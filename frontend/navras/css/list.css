@@ -157,6 +157,9 @@
 
 .lp-row:hover { border-color: var(--gold-dim); }
 
+/* Lists with "ranked": false show no position numbers */
+.lp-row.unranked { grid-template-columns: 92px 1fr; }
+
 .lp-rank {
   font-family: 'Playfair Display', Georgia, serif;
   font-size: 30px;
@@ -270,6 +273,7 @@
   .lp-head-top { gap: 16px; }
   .lp-rasa img { width: 88px; height: 88px; }
   .lp-row { grid-template-columns: 30px 72px 1fr; gap: 12px; padding: 12px; }
+  .lp-row.unranked { grid-template-columns: 72px 1fr; }
   .lp-rank { font-size: 22px; }
   .lp-poster { width: 72px; height: 108px; }
 }

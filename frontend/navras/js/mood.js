@@ -75,10 +75,12 @@ function loadMoodData() {
     lists.filter(Boolean).forEach(list => (list.entries || []).forEach(e => {
       const f = add(e.film.title, e.film.year, e.film.language);
       f.lists += 1;
-      f.bestRank = Math.min(f.bestRank, e.rank || 999);
+      if (list.ranked !== false) f.bestRank = Math.min(f.bestRank, e.rank || 999);
       f.tmdbId = e.film.tmdb_id || f.tmdbId;
     }));
-    films.forEach(f => { f.rasas = placements.films[f.key] || []; });
+    /* A film may have joined a list after getting its rasas as an extra film. */
+    const extraRasas = new Map(((extra && extra.films) || []).map(x => [x.tmdb_id, x.rasas]));
+    films.forEach(f => { f.rasas = placements.films[f.key] || extraRasas.get(f.tmdbId) || []; });
 
     /* The rest of the films. Anything already in a list is skipped. `order`
        is the film's place within its own language, used to mix languages. */

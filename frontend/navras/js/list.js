@@ -43,7 +43,7 @@ function scoreParts(film) {
   };
 }
 
-function renderRow(entry, i) {
+function renderRow(entry, i, ranked) {
   const f = entry.film || {};
   const rank = entry.rank || i + 1;
   const rankClass = rank === 1 ? 'gold' : rank === 2 ? 'silver' : rank === 3 ? 'bronze' : '';
@@ -54,8 +54,8 @@ function renderRow(entry, i) {
   const why = (entry.why_it_ranks || '').trim();
 
   return `
-    <div class="lp-row" data-tmdb-id="${f.tmdb_id || ''}" data-rank="${rank}">
-      <div class="lp-rank ${rankClass}">${rank}</div>
+    <div class="lp-row${ranked ? '' : ' unranked'}" data-tmdb-id="${f.tmdb_id || ''}" data-rank="${rank}">
+      ${ranked ? `<div class="lp-rank ${rankClass}">${rank}</div>` : ''}
       <div class="lp-poster" id="lp-poster-${rank}"
            style="background:linear-gradient(160deg,${bg},${bg}88);">
         ${sc.show ? `<div class="lp-poster-score" style="background:${sc.bg}">${sc.display}</div>` : ''}
@@ -199,7 +199,7 @@ async function initListPage() {
     </div>
     ${list.intro ? `<div class="lp-intro">${escapeHtml(list.intro)}</div>` : ''}
     ${entries.length
-      ? `<div class="lp-films">${entries.map(renderRow).join('')}</div>`
+      ? `<div class="lp-films">${entries.map((e, i) => renderRow(e, i, list.ranked !== false)).join('')}</div>`
       : `<div class="lp-empty">
            <div class="lp-empty-title">This list is being curated</div>
            <div class="lp-empty-sub">No films have been added yet — CineRaaga hand-ranks every entry,

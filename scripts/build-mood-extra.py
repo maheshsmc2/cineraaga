@@ -6,8 +6,8 @@ Usage (from repo root):
 
 Re-fetches title, year and poster from TMDb for every film already in the file,
 which is what honours TMDb's six-month cache limit. Rasas are never touched.
-Films TMDb no longer has, or that have since entered a ranked list or a review
-(and are therefore covered by film-db.json), are removed and reported.
+Films TMDb no longer has, or that have since been reviewed or been given their
+own placement in rasa-films.json, are removed and reported.
 
 To add a film, append {"tmdb_id": N, "language": "hindi", "rasas": [...]} and
 run this. Which rasas it carries is the editor's decision.
@@ -72,7 +72,10 @@ def main() -> int:
 
     db = json.loads((DATA_DIR / "film-db.json").read_text(encoding="utf-8"))
     reviews = json.loads((DATA_DIR / "reviews.json").read_text(encoding="utf-8"))
-    covered = {r.get("tmdb_id") for r in db.values()} | {r.get("tmdb_id") for r in reviews}
+    # A listed film is covered only once it has its own placement; until then
+    # the Mood page still reads its rasas from this file.
+    placed = json.loads((DATA_DIR / "rasa-films.json").read_text(encoding="utf-8"))["films"]
+    covered = {r.get("tmdb_id") for k, r in db.items() if k in placed} | {r.get("tmdb_id") for r in reviews}
 
     with ThreadPoolExecutor(8) as pool:
         fetched = list(pool.map(movie, ids))

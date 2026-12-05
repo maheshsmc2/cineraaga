@@ -35,7 +35,7 @@
     const preferred = result.reasons.find(r => r.type === 'list');
     const a = f.appearances.find(x => x.note && preferred && preferred.text.includes(x.list)) ||
       f.appearances.find(x => x.note);
-    if (a) return `<p class="sr-note">“${esc(a.note)}”<span> — ${esc(a.list)}, #${a.rank}</span></p>`;
+    if (a) return `<p class="sr-note">“${esc(a.note)}”<span> — ${esc(a.list)}${a.ranked ? `, #${a.rank}` : ''}</span></p>`;
     if (f.review) return `<p class="sr-note">“${esc(f.review.verdict || f.review.tagline)}”<span> — CineRaaga review</span></p>`;
     return '';
   }
@@ -75,7 +75,7 @@
 
   const seedCard = film => ({
     film,
-    reasons: film.appearances.slice(0, 3).map(a => ({ type: 'list', text: `#${a.rank} in ${a.list}` })),
+    reasons: film.appearances.slice(0, 3).map(a => ({ type: 'list', text: a.ranked ? `#${a.rank} in ${a.list}` : `In ${a.list}` })),
   });
 
   function draw(q, found) {

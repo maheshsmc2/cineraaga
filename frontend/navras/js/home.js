@@ -709,7 +709,7 @@ const explorerCategoryHeading = {
      every-language genre rankings — as distinct from the actor-specific
      section below it. */
   genre:     ['All India Best Films', 'The films that define each kind of story, across every Indian language'],
-  actor:     ['By actor', 'Careers worth ranking, one performer at a time'],
+  actor:     ['By actor', 'Careers worth revisiting, one performer at a time'],
   director:  ['By director', 'The filmmakers whose work rewards a full retrospective'],
   setting:   ['By setting', 'Where a film takes place, and why it matters']
 };

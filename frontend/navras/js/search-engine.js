@@ -100,8 +100,11 @@ const CRSearch = (() => {
 
     lists.filter(Boolean).forEach(list => (list.entries || []).forEach(e => {
       add(e.film).appearances.push({
-        slug: list.slug, list: list.title, rank: e.rank,
-        note: [e.blurb, e.why_it_ranks].filter(t => t && t.trim()).join(' '),
+        slug: list.slug, list: list.title, ranked: list.ranked !== false,
+        /* 99 = no position bonus: in an unranked list the order is by release */
+        rank: list.ranked !== false ? e.rank : 99,
+        /* unranked lists carry only a "Directed by" line, not an editor's note */
+        note: list.ranked === false ? '' : [e.blurb, e.why_it_ranks].filter(t => t && t.trim()).join(' '),
       });
     }));
 
@@ -167,7 +170,7 @@ const CRSearch = (() => {
       if (shared.length) {
         score += shared.reduce((n, a) => n + 12 + Math.max(0, 26 - a.rank) / 10, 0);
         strong = true;
-        shared.forEach(a => reasons.push({ type: 'list', text: `Also in ${a.list} (#${a.rank})` }));
+        shared.forEach(a => reasons.push({ type: 'list', text: `Also in ${a.list}${a.ranked ? ` (#${a.rank})` : ''}` }));
       }
 
       const directors = f.director.filter(d => seed.director.includes(d));
@@ -287,7 +290,7 @@ const CRSearch = (() => {
 
       moods.forEach(m => {
         const a = f.appearances.find(x => x.slug === m.list);
-        if (a) { moodHits++; score += 30 + Math.max(0, 31 - a.rank) / 3; reasons.push({ type: 'list', text: `#${a.rank} in ${a.list}` }); }
+        if (a) { moodHits++; score += 30 + Math.max(0, 31 - a.rank) / 3; reasons.push({ type: 'list', text: a.ranked ? `#${a.rank} in ${a.list}` : `In ${a.list}` }); }
       });
 
       people.forEach(p => {
@@ -307,7 +310,7 @@ const CRSearch = (() => {
       if (wantsContent && !score) continue;
       if (!wantsContent) {
         score = f.appearances.length * 10 + Math.max(0, ...f.appearances.map(a => 31 - a.rank)) / 3;
-        f.appearances.slice(0, 2).forEach(a => reasons.push({ type: 'list', text: `#${a.rank} in ${a.list}` }));
+        f.appearances.slice(0, 2).forEach(a => reasons.push({ type: 'list', text: a.ranked ? `#${a.rank} in ${a.list}` : `In ${a.list}` }));
         if (f.review) reasons.push({ type: 'list', text: 'Reviewed by CineRaaga' });
       }
       results.push({ film: f, score: score + moodHits * 10, reasons });
