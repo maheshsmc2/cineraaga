@@ -56,3 +56,55 @@ To change one, tell Claude: "Film name: Karuna, Veera". When you are happy, say 
 **Main (7):** Aamis (2019, assamese); Aaranya Kaandam (2010, tamil); Joji (2021, malayalam); Pudhupettai (2006, tamil); Shanghai (2012, hindi); Sinhasan (1979, marathi); Sonchiriya (2019, hindi)
 
 **Also (32):** Andhadhun (2018, hindi); Anjaam Pathiraa (2020, malayalam); Black Friday (2007, hindi); Bramayugam (2024, malayalam); Company (2002, hindi); Court (2014, marathi); Gangs of Wasseypur – Parts 1 & 2 (2012, hindi); Garuda Gamana Vrishabha Vahana (2021, kannada); Jaane Bhi Do Yaaro (1983, hindi); Jagte Raho (1956, hindi); Jigarthanda (2014, tamil); Johnny Gaddaar (2007, hindi); Kaminey (2009, hindi); Kill (2024, hindi); Kurup (2021, malayalam); Lapachhapi (2017, marathi); Manorama Six Feet Under (2007, hindi); Memories (2013, malayalam); Mukhamukham (1984, malayalam); No Smoking (2007, hindi); Parinda (1989, hindi); Pari (2018, hindi); Prasthanam (2010, telugu); Raajneeti (2010, hindi); Rakta Charitra (2010, telugu); Ratsasan (2018, tamil); Salaar: Part 1 – Ceasefire (2023, telugu); Satya (1998, hindi); Subramaniapuram (2008, tamil); The Great Indian Kitchen (2021, malayalam); Tumbbad (2018, hindi); Vaastav (1999, hindi)
+
+## Added 2026-12-05 — films from the new lists
+
+47 films, suggested the same way. The first rasa is the main one. These are not counted in the headings above.
+
+- Manthan (1976, hindi): Veera, Karuna
+- 16 Vayathinile (1977, tamil): Shringara, Karuna, Raudra
+- Anjali (1990, tamil): Karuna, Hasya
+- Viduthalai: Part II (2024, tamil): Raudra, Veera, Karuna
+- Minsara Kanavu (1997, tamil): Shringara, Hasya
+- Gupt: The Hidden Truth (1997, hindi): Bhayanaka, Shringara
+- Dushman (1998, hindi): Bhayanaka, Raudra, Veera
+- Pyaar To Hona Hi Tha (1998, hindi): Shringara, Hasya
+- Tanhaji: The Unsung Warrior (2020, hindi): Veera, Raudra
+- Jeans (1998, tamil): Shringara, Hasya, Adbhuta
+- Hum Dil De Chuke Sanam (1999, hindi): Shringara, Karuna
+- Raincoat (2004, hindi): Karuna, Shringara
+- Sadma (1983, hindi): Karuna, Shringara
+- Nagina (1986, hindi): Adbhuta, Shringara, Bhayanaka
+- ChaalBaaz (1989, hindi): Hasya, Veera
+- Jagadeka Veerudu Athiloka Sundari (1990, telugu): Adbhuta, Shringara, Hasya
+- Lamhe (1991, hindi): Shringara, Karuna
+- Khuda Gawah (1992, hindi): Veera, Shringara, Karuna
+- Tezaab (1988, hindi): Raudra, Shringara, Veera
+- Dil (1990, hindi): Shringara, Hasya
+- Beta (1992, hindi): Karuna, Shringara
+- Khalnayak (1993, hindi): Raudra, Veera
+- Mrityudand (1997, hindi): Raudra, Veera, Karuna
+- Pukar (2000, hindi): Veera, Shringara
+- Lajja (2001, hindi): Karuna, Raudra
+- Dedh Ishqiya (2014, hindi): Shringara, Hasya
+- Rangeela (1995, hindi): Shringara, Hasya
+- Zanjeer (1973, hindi): Raudra, Veera
+- Guna (1991, tamil): Karuna, Shringara, Bhayanaka
+- Mahanadi (1994, tamil): Karuna, Raudra, Bibhatsa
+- Mullum Malarum (1978, tamil): Karuna, Raudra
+- Kabali (2016, tamil): Veera, Raudra, Karuna
+- Vanaprastham (1999, malayalam): Karuna, Shringara
+- New Delhi (1987, malayalam): Raudra, Bhayanaka
+- Mathilukal (1990, malayalam): Shringara, Shanta, Karuna
+- Amaram (1991, malayalam): Karuna
+- Vidheyan (1994, malayalam): Bhayanaka, Raudra, Bibhatsa
+- Kaazhcha (2004, malayalam): Karuna, Shanta
+- Shatranj Ke Khilari (1977, hindi): Hasya, Karuna
+- Anari (1959, hindi): Shringara, Hasya, Karuna
+- Anupama (1966, hindi): Karuna, Shanta, Shringara
+- Satyakam (1969, hindi): Karuna, Veera
+- Guddi (1971, hindi): Hasya, Shringara
+- Bawarchi (1972, hindi): Hasya, Shanta
+- Namak Haraam (1973, hindi): Karuna, Raudra
+- Mili (1975, hindi): Karuna, Shringara
+- Khubsoorat (1980, hindi): Hasya, Shringara

@@ -668,3 +668,5 @@ that printed or rewarded a position had to be told the list has none.
 - The same film spelled two ways (title or year) becomes two films. Reuse the
   spelling already in `film-db.json`.
 - 47 newly listed films have no rasas yet, so they are not on the Mood page.
+- Later the same day Mahe asked for rasas for those 47; they were added to
+  `rasa-films.json`, still marked `suggested`.

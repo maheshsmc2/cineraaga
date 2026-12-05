@@ -55,7 +55,8 @@ non-existent element is one `<div>` away from going live again.
   Bridge shape: `{"from":{title,year,language},"to":{...},"why":"..."}`.
 - `data/rasa-films.json` — rasas per listed film, read by the Mood page. First
   filled by AI analysis **because Mahe asked for it (2026-11-28)**; that is a
-  specific permission, not a change to the never-derive rule. While `status` is
+  specific permission, not a change to the never-derive rule. Extended on
+  2026-12-05, again at Mahe's request, to the 47 films new in that day's lists. While `status` is
   `suggested` the page says so; set `approved` only on Mahe's word. Don't add or
   change placements unasked. Review sheet: `docs/RASA_ASSIGNMENTS.md`. A review's
   own rasas always win. `data/mood/*.json` is the old prototype export, no longer

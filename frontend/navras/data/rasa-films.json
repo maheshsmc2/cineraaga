@@ -1,9 +1,14 @@
 {
  "status": "suggested",
- "note": "Placed by AI analysis at the editor's request (2026-11-28), from film knowledge and the editor's list notes. Set status to \"approved\" once the editor has checked them.",
+ "note": "Placed by AI analysis at the editor's request (2026-11-28), from film knowledge and the editor's list notes. Set status to \"approved\" once the editor has checked them. Films from the lists added 2026-12-05 were placed the same way, at the editor's request.",
  "films": {
   "13B|2009|tamil": [
    "bhayanaka"
+  ],
+  "16 Vayathinile|1977|tamil": [
+   "shringara",
+   "karuna",
+   "raudra"
   ],
   "1971|2007|hindi": [
    "veera",
@@ -94,10 +99,18 @@
   "Alaipayuthey|2000|tamil": [
    "shringara"
   ],
+  "Amaram|1991|malayalam": [
+   "karuna"
+  ],
   "Anand|1971|hindi": [
    "karuna",
    "shanta",
    "hasya"
+  ],
+  "Anari|1959|hindi": [
+   "shringara",
+   "hasya",
+   "karuna"
   ],
   "Anbe Sivam|2003|tamil": [
    "karuna",
@@ -123,6 +136,10 @@
    "bhayanaka",
    "bibhatsa"
   ],
+  "Anjali|1990|tamil": [
+   "karuna",
+   "hasya"
+  ],
   "Anniyan|2005|tamil": [
    "raudra",
    "bhayanaka",
@@ -130,6 +147,11 @@
   ],
   "Anukokunda Oka Roju|2005|telugu": [
    "bhayanaka"
+  ],
+  "Anupama|1966|hindi": [
+   "karuna",
+   "shanta",
+   "shringara"
   ],
   "Appula Appa Rao|1991|telugu": [
    "hasya"
@@ -225,9 +247,17 @@
    "shringara",
    "karuna"
   ],
+  "Bawarchi|1972|hindi": [
+   "hasya",
+   "shanta"
+  ],
   "Bell Bottom|2021|hindi": [
    "veera",
    "bhayanaka"
+  ],
+  "Beta|1992|hindi": [
+   "karuna",
+   "shringara"
   ],
   "Bhaag Milkha Bhaag|2013|hindi": [
    "veera",
@@ -289,6 +319,10 @@
   "CID Moosa|2003|malayalam": [
    "hasya"
   ],
+  "ChaalBaaz|1989|hindi": [
+   "hasya",
+   "veera"
+  ],
   "Chak De! India|2007|hindi": [
    "veera"
   ],
@@ -340,6 +374,10 @@
   "Dear Zindagi|2016|hindi": [
    "shanta"
   ],
+  "Dedh Ishqiya|2014|hindi": [
+   "shringara",
+   "hasya"
+  ],
   "Deewaar|1975|hindi": [
    "raudra",
    "karuna",
@@ -376,6 +414,10 @@
    "shringara",
    "hasya"
   ],
+  "Dil|1990|hindi": [
+   "shringara",
+   "hasya"
+  ],
   "Do Bigha Zamin|1953|hindi": [
    "karuna"
   ],
@@ -394,6 +436,11 @@
   "Drishyam|2013|malayalam": [
    "bhayanaka",
    "adbhuta"
+  ],
+  "Dushman|1998|hindi": [
+   "bhayanaka",
+   "raudra",
+   "veera"
   ],
   "Eega|2012|telugu": [
    "adbhuta",
@@ -477,6 +524,10 @@
    "bhayanaka",
    "veera"
   ],
+  "Guddi|1971|hindi": [
+   "hasya",
+   "shringara"
+  ],
   "Guide|1965|hindi": [
    "shringara",
    "shanta"
@@ -484,6 +535,15 @@
   "Gully Boy|2019|hindi": [
    "veera",
    "adbhuta"
+  ],
+  "Guna|1991|tamil": [
+   "karuna",
+   "shringara",
+   "bhayanaka"
+  ],
+  "Gupt: The Hidden Truth|1997|hindi": [
+   "bhayanaka",
+   "shringara"
   ],
   "Guru|2017|telugu": [
    "veera",
@@ -518,6 +578,10 @@
    "shringara",
    "hasya"
   ],
+  "Hum Dil De Chuke Sanam|1999|hindi": [
+   "shringara",
+   "karuna"
+  ],
   "Indian|1996|tamil": [
    "raudra",
    "veera"
@@ -542,6 +606,11 @@
    "shringara",
    "hasya"
   ],
+  "Jagadeka Veerudu Athiloka Sundari|1990|telugu": [
+   "adbhuta",
+   "shringara",
+   "hasya"
+  ],
   "Jagte Raho|1956|hindi": [
    "hasya",
    "karuna",
@@ -559,6 +628,11 @@
   "Jawan|2023|hindi": [
    "veera",
    "raudra"
+  ],
+  "Jeans|1998|tamil": [
+   "shringara",
+   "hasya",
+   "adbhuta"
   ],
   "Jersey|2019|telugu": [
    "karuna",
@@ -610,6 +684,15 @@
    "raudra",
    "veera"
   ],
+  "Kaazhcha|2004|malayalam": [
+   "karuna",
+   "shanta"
+  ],
+  "Kabali|2016|tamil": [
+   "veera",
+   "raudra",
+   "karuna"
+  ],
   "Kabhi Haan Kabhi Naa|1994|hindi": [
    "hasya",
    "karuna",
@@ -653,6 +736,19 @@
   "Kapoor & Sons|2016|hindi": [
    "karuna",
    "hasya"
+  ],
+  "Khalnayak|1993|hindi": [
+   "raudra",
+   "veera"
+  ],
+  "Khubsoorat|1980|hindi": [
+   "hasya",
+   "shringara"
+  ],
+  "Khuda Gawah|1992|hindi": [
+   "veera",
+   "shringara",
+   "karuna"
   ],
   "Khufiya|2023|hindi": [
    "bhayanaka",
@@ -721,8 +817,16 @@
    "veera",
    "hasya"
   ],
+  "Lajja|2001|hindi": [
+   "karuna",
+   "raudra"
+  ],
   "Lakshya|2004|hindi": [
    "veera"
+  ],
+  "Lamhe|1991|hindi": [
+   "shringara",
+   "karuna"
   ],
   "Lapachhapi|2017|marathi": [
    "bhayanaka",
@@ -750,6 +854,11 @@
    "adbhuta",
    "shringara"
   ],
+  "Mahanadi|1994|tamil": [
+   "karuna",
+   "raudra",
+   "bibhatsa"
+  ],
   "Maharaja|2024|tamil": [
    "raudra",
    "karuna",
@@ -776,6 +885,10 @@
    "bhayanaka",
    "bibhatsa"
   ],
+  "Manthan|1976|hindi": [
+   "veera",
+   "karuna"
+  ],
   "Maqbool|2003|hindi": [
    "karuna",
    "raudra",
@@ -794,6 +907,11 @@
   "Masoom|1983|hindi": [
    "karuna"
   ],
+  "Mathilukal|1990|malayalam": [
+   "shringara",
+   "shanta",
+   "karuna"
+  ],
   "Maya|2015|tamil": [
    "bhayanaka"
   ],
@@ -809,6 +927,14 @@
   "Michael Madana Kama Rajan|1990|tamil": [
    "hasya",
    "adbhuta"
+  ],
+  "Mili|1975|hindi": [
+   "karuna",
+   "shringara"
+  ],
+  "Minsara Kanavu|1997|tamil": [
+   "shringara",
+   "hasya"
   ],
   "Mission Majnu|2023|hindi": [
    "veera",
@@ -837,6 +963,11 @@
    "hasya",
    "shringara"
   ],
+  "Mrityudand|1997|hindi": [
+   "raudra",
+   "veera",
+   "karuna"
+  ],
   "Mudhalvan|1999|tamil": [
    "veera",
    "raudra"
@@ -859,6 +990,10 @@
    "raudra",
    "shringara"
   ],
+  "Mullum Malarum|1978|tamil": [
+   "karuna",
+   "raudra"
+  ],
   "Mumbai Police|2013|malayalam": [
    "bhayanaka"
   ],
@@ -878,6 +1013,15 @@
   "Nadodikkattu|1987|malayalam": [
    "hasya"
   ],
+  "Nagina|1986|hindi": [
+   "adbhuta",
+   "shringara",
+   "bhayanaka"
+  ],
+  "Namak Haraam|1973|hindi": [
+   "karuna",
+   "raudra"
+  ],
   "Natpe Thunai|2019|tamil": [
    "veera",
    "hasya"
@@ -893,6 +1037,10 @@
    "karuna",
    "veera",
    "raudra"
+  ],
+  "New Delhi|1987|malayalam": [
+   "raudra",
+   "bhayanaka"
   ],
   "Newton|2017|hindi": [
    "hasya",
@@ -1023,6 +1171,10 @@
    "bibhatsa",
    "raudra"
   ],
+  "Pukar|2000|hindi": [
+   "veera",
+   "shringara"
+  ],
   "Punjabi House|1998|malayalam": [
    "hasya",
    "karuna"
@@ -1031,6 +1183,10 @@
    "hasya",
    "shringara",
    "adbhuta"
+  ],
+  "Pyaar To Hona Hi Tha|1998|hindi": [
+   "shringara",
+   "hasya"
   ],
   "Pyaasa|1957|hindi": [
    "karuna",
@@ -1065,6 +1221,10 @@
    "shringara",
    "hasya"
   ],
+  "Raincoat|2004|hindi": [
+   "karuna",
+   "shringara"
+  ],
   "Rakta Charitra|2010|telugu": [
    "raudra",
    "bibhatsa"
@@ -1080,6 +1240,10 @@
    "veera",
    "raudra",
    "karuna"
+  ],
+  "Rangeela|1995|hindi": [
+   "shringara",
+   "hasya"
   ],
   "Ratsasan|2018|tamil": [
    "bhayanaka",
@@ -1111,6 +1275,10 @@
    "raudra"
   ],
   "Saathiya|2002|hindi": [
+   "shringara"
+  ],
+  "Sadma|1983|hindi": [
+   "karuna",
    "shringara"
   ],
   "Sagara Sangamam|1983|telugu": [
@@ -1159,6 +1327,10 @@
   "Sathi Leelavathi|1995|tamil": [
    "hasya"
   ],
+  "Satyakam|1969|hindi": [
+   "karuna",
+   "veera"
+  ],
   "Satyam Shivam Sundaram|1978|hindi": [
    "shringara",
    "adbhuta"
@@ -1171,6 +1343,10 @@
   "Shanghai|2012|hindi": [
    "bibhatsa",
    "bhayanaka"
+  ],
+  "Shatranj Ke Khilari|1977|hindi": [
+   "hasya",
+   "karuna"
   ],
   "Shershaah|2021|hindi": [
    "veera",
@@ -1242,6 +1418,15 @@
   "Talvar|2015|hindi": [
    "bhayanaka",
    "karuna"
+  ],
+  "Tanhaji: The Unsung Warrior|2020|hindi": [
+   "veera",
+   "raudra"
+  ],
+  "Tezaab|1988|hindi": [
+   "raudra",
+   "shringara",
+   "veera"
   ],
   "Thadam|2019|tamil": [
    "bhayanaka"
@@ -1329,6 +1514,10 @@
    "veera",
    "hasya"
   ],
+  "Vanaprastham|1999|malayalam": [
+   "karuna",
+   "shringara"
+  ],
   "Varane Avashyamund|2020|malayalam": [
    "shanta",
    "hasya",
@@ -1336,6 +1525,16 @@
   ],
   "Veer-Zaara|2004|hindi": [
    "shringara",
+   "karuna"
+  ],
+  "Vidheyan|1994|malayalam": [
+   "bhayanaka",
+   "raudra",
+   "bibhatsa"
+  ],
+  "Viduthalai: Part II|2024|tamil": [
+   "raudra",
+   "veera",
    "karuna"
   ],
   "Vijeta|1982|hindi": [
@@ -1373,6 +1572,10 @@
    "veera",
    "raudra",
    "shringara"
+  ],
+  "Zanjeer|1973|hindi": [
+   "raudra",
+   "veera"
   ]
  }
 }
