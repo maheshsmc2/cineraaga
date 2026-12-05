@@ -38,6 +38,8 @@ non-existent element is one `<div>` away from going live again.
 - `data/lists/*.json` + `index.json` — ranked lists. `count` in the index is a
   hand-maintained mirror and drifts; **count real `entries` arrays**, never the
   index field.
+- A list with `"ranked": false` is in release order: no position numbers on the
+  page or in search, never the featured banner. Don't word it as a ranking.
 - `data/film-db.json` — generated: one TMDb match per listed film. **After adding
   or editing list entries run `python3 scripts/build-film-db.py`**; settle doubtful
   films (`docs/FILM_MATCHES_TO_REVIEW.md`) in `scripts/film-overrides.json`, with

@@ -651,3 +651,20 @@ every item in it upcoming; check the date yourself.
 - Review order used month-only dates, so two reviews in one month would sort by
   file position. Weekly publishing needs a full date.
 - Anything added only by JavaScript is invisible to link previews.
+
+## 2026-12-05 — 16 lists added (33 lists in all)
+
+**What happened.** The drafted actor, actress, director and theme lists went into
+`data/lists/` as unranked, release-order lists. Search, the list page, the
+featured banner and the Mood page learned to treat them that way.
+
+**Concept.** An order that is not a judgment must not look like one: every place
+that printed or rewarded a position had to be told the list has none.
+
+**Traps.**
+- Adding a film to a list removed it from the Mood page's extra films, which
+  would have dropped its rasas. `mood.js` now falls back to `mood-extra.json`,
+  and `build-mood-extra.py` keeps those entries.
+- The same film spelled two ways (title or year) becomes two films. Reuse the
+  spelling already in `film-db.json`.
+- 47 newly listed films have no rasas yet, so they are not on the Mood page.

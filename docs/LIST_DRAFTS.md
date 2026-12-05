@@ -1,8 +1,6 @@
-# New list drafts — not published
+# The 16 added lists
 
-Selected with AI help at the editor's request (2026-11-29). Every film credit was checked against TMDb; the choice of films is a suggestion. Films are in order of release, **not ranked**. Nothing here is on the website.
-
-To change a list, say for example "Kajol: remove Dushman, add Gupt". To publish, say "approve lists" (or name the ones you approve).
+Selected with AI help at the editor's request (2026-11-29) and added at the editor's request on 2026-12-05. Every film credit was checked against TMDb; the choice of films was a suggestion. Films are in order of release, **not ranked**. The live data is now `frontend/navras/data/lists/`; edit there. This sheet and `docs/list-drafts/` are the original drafts.
 
 ## Actresses
 
