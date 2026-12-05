@@ -3,8 +3,175 @@
  "title": "Best Modern Malayalam Films (2010s–2020s)",
  "description": "Malayalam cinema's quiet revolution — the films that led it.",
  "category": "language",
- "count": 0,
- "updated_at": "2026-08-07",
+ "count": 15,
+ "updated_at": "2026-12-05",
  "intro": "For a decade running, Malayalam has been Indian cinema's most consistently interesting industry.",
- "entries": []
+ "entries": [
+  {
+   "rank": 1,
+   "film": {
+    "title": "Traffic",
+    "year": 2011,
+    "language": "malayalam",
+    "tmdb_id": 142948,
+    "color": null
+   },
+   "blurb": "Directed by Rajesh Pillai"
+  },
+  {
+   "rank": 2,
+   "film": {
+    "title": "Drishyam",
+    "year": 2013,
+    "language": "malayalam",
+    "tmdb_id": 244049,
+    "color": null
+   },
+   "blurb": "Directed by Jeethu Joseph"
+  },
+  {
+   "rank": 3,
+   "film": {
+    "title": "Bangalore Days",
+    "year": 2014,
+    "language": "malayalam",
+    "tmdb_id": 268660,
+    "color": null
+   },
+   "blurb": "Directed by Anjali Menon"
+  },
+  {
+   "rank": 4,
+   "film": {
+    "title": "Premam",
+    "year": 2015,
+    "language": "malayalam",
+    "tmdb_id": 341895,
+    "color": null
+   },
+   "blurb": "Directed by Alphonse Puthren"
+  },
+  {
+   "rank": 5,
+   "film": {
+    "title": "Maheshinte Prathikaaram",
+    "year": 2016,
+    "language": "malayalam",
+    "tmdb_id": 381691,
+    "color": null
+   },
+   "blurb": "Directed by Dileesh Pothan"
+  },
+  {
+   "rank": 6,
+   "film": {
+    "title": "Take Off",
+    "year": 2017,
+    "language": "malayalam",
+    "tmdb_id": 430521,
+    "color": null
+   },
+   "blurb": "Directed by Mahesh Narayanan"
+  },
+  {
+   "rank": 7,
+   "film": {
+    "title": "Thondimuthalum Driksakshiyum",
+    "year": 2017,
+    "language": "malayalam",
+    "tmdb_id": 459719,
+    "color": null
+   },
+   "blurb": "Directed by Dileesh Pothan"
+  },
+  {
+   "rank": 8,
+   "film": {
+    "title": "Sudani from Nigeria",
+    "year": 2018,
+    "language": "malayalam",
+    "tmdb_id": 504314,
+    "color": null
+   },
+   "blurb": "Directed by Zakariya Mohammed"
+  },
+  {
+   "rank": 9,
+   "film": {
+    "title": "Ee.Ma.Yau.",
+    "year": 2018,
+    "language": "malayalam",
+    "tmdb_id": 490078,
+    "color": null
+   },
+   "blurb": "Directed by Lijo Jose Pellissery"
+  },
+  {
+   "rank": 10,
+   "film": {
+    "title": "Kumbalangi Nights",
+    "year": 2019,
+    "language": "malayalam",
+    "tmdb_id": 575351,
+    "color": null
+   },
+   "blurb": "Directed by Madhu C. Narayanan"
+  },
+  {
+   "rank": 11,
+   "film": {
+    "title": "Jallikattu",
+    "year": 2019,
+    "language": "malayalam",
+    "tmdb_id": 564704,
+    "color": null
+   },
+   "blurb": "Directed by Lijo Jose Pellissery"
+  },
+  {
+   "rank": 12,
+   "film": {
+    "title": "Nayattu",
+    "year": 2021,
+    "language": "malayalam",
+    "tmdb_id": 753946,
+    "color": null
+   },
+   "blurb": "Directed by Martin Prakkat"
+  },
+  {
+   "rank": 13,
+   "film": {
+    "title": "The Great Indian Kitchen",
+    "year": 2021,
+    "language": "malayalam",
+    "tmdb_id": 786064,
+    "color": null
+   },
+   "blurb": "Directed by Jeo Baby"
+  },
+  {
+   "rank": 14,
+   "film": {
+    "title": "Nanpakal Nerathu Mayakkam",
+    "year": 2023,
+    "language": "malayalam",
+    "tmdb_id": 876845,
+    "color": null
+   },
+   "blurb": "Directed by Lijo Jose Pellissery"
+  },
+  {
+   "rank": 15,
+   "film": {
+    "title": "Manjummel Boys",
+    "year": 2024,
+    "language": "malayalam",
+    "tmdb_id": 1069945,
+    "color": null
+   },
+   "blurb": "Directed by Chidambaram"
+  }
+ ],
+ "ranked": false
 }

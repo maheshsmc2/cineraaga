@@ -1,0 +1,144 @@
+{
+ "slug": "best-of-aishwarya-rai",
+ "title": "The Best of Aishwarya Rai",
+ "category": "actor",
+ "description": "12 films with Aishwarya Rai, in order of release.",
+ "intro": "",
+ "ranked": false,
+ "count": 12,
+ "updated_at": "2026-12-05",
+ "entries": [
+  {
+   "rank": 1,
+   "film": {
+    "title": "Iruvar",
+    "year": 1997,
+    "language": "tamil",
+    "tmdb_id": 49032,
+    "color": null
+   },
+   "blurb": "Directed by Mani Ratnam"
+  },
+  {
+   "rank": 2,
+   "film": {
+    "title": "Jeans",
+    "year": 1998,
+    "language": "tamil",
+    "tmdb_id": 30086,
+    "color": null
+   },
+   "blurb": "Directed by Shankar"
+  },
+  {
+   "rank": 3,
+   "film": {
+    "title": "Hum Dil De Chuke Sanam",
+    "year": 1999,
+    "language": "hindi",
+    "tmdb_id": 5319,
+    "color": null
+   },
+   "blurb": "Directed by Sanjay Leela Bhansali"
+  },
+  {
+   "rank": 4,
+   "film": {
+    "title": "Taal",
+    "year": 1999,
+    "language": "hindi",
+    "tmdb_id": 20929,
+    "color": null
+   },
+   "blurb": "Directed by Subhash Ghai"
+  },
+  {
+   "rank": 5,
+   "film": {
+    "title": "Kandukondain Kandukondain",
+    "year": 2000,
+    "language": "tamil",
+    "tmdb_id": 69426,
+    "color": null
+   },
+   "blurb": "Directed by Rajiv Menon"
+  },
+  {
+   "rank": 6,
+   "film": {
+    "title": "Devdas",
+    "year": 2002,
+    "language": "hindi",
+    "tmdb_id": 15917,
+    "color": null
+   },
+   "blurb": "Directed by Sanjay Leela Bhansali"
+  },
+  {
+   "rank": 7,
+   "film": {
+    "title": "Chokher Bali",
+    "year": 2003,
+    "language": "bengali",
+    "tmdb_id": 185357,
+    "color": null
+   },
+   "blurb": "Directed by Rituparno Ghosh"
+  },
+  {
+   "rank": 8,
+   "film": {
+    "title": "Raincoat",
+    "year": 2004,
+    "language": "hindi",
+    "tmdb_id": 41252,
+    "color": null
+   },
+   "blurb": "Directed by Rituparno Ghosh"
+  },
+  {
+   "rank": 9,
+   "film": {
+    "title": "Guru",
+    "year": 2007,
+    "language": "hindi",
+    "tmdb_id": 15772,
+    "color": null
+   },
+   "blurb": "Directed by Mani Ratnam"
+  },
+  {
+   "rank": 10,
+   "film": {
+    "title": "Jodhaa Akbar",
+    "year": 2008,
+    "language": "hindi",
+    "tmdb_id": 14073,
+    "color": null
+   },
+   "blurb": "Directed by Ashutosh Gowariker"
+  },
+  {
+   "rank": 11,
+   "film": {
+    "title": "Guzaarish",
+    "year": 2010,
+    "language": "hindi",
+    "tmdb_id": 41518,
+    "color": null
+   },
+   "blurb": "Directed by Sanjay Leela Bhansali"
+  },
+  {
+   "rank": 12,
+   "film": {
+    "title": "Ponniyin Selvan: Part I",
+    "year": 2022,
+    "language": "tamil",
+    "tmdb_id": 660046,
+    "color": null
+   },
+   "blurb": "Directed by Mani Ratnam"
+  }
+ ]
+}

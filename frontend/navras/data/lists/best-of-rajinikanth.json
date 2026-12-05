@@ -1,0 +1,144 @@
+{
+ "slug": "best-of-rajinikanth",
+ "title": "The Best of Rajinikanth",
+ "category": "actor",
+ "description": "12 films with Rajinikanth, in order of release.",
+ "intro": "",
+ "ranked": false,
+ "count": 12,
+ "updated_at": "2026-12-05",
+ "entries": [
+  {
+   "rank": 1,
+   "film": {
+    "title": "Mullum Malarum",
+    "year": 1978,
+    "language": "tamil",
+    "tmdb_id": 66319,
+    "color": null
+   },
+   "blurb": "Directed by J. Mahendran"
+  },
+  {
+   "rank": 2,
+   "film": {
+    "title": "Thillu Mullu",
+    "year": 1981,
+    "language": "tamil",
+    "tmdb_id": 66402,
+    "color": null
+   },
+   "blurb": "Directed by K. Balachander"
+  },
+  {
+   "rank": 3,
+   "film": {
+    "title": "Thalapathi",
+    "year": 1991,
+    "language": "tamil",
+    "tmdb_id": 29811,
+    "color": null
+   },
+   "blurb": "Directed by Mani Ratnam"
+  },
+  {
+   "rank": 4,
+   "film": {
+    "title": "Annamalai",
+    "year": 1992,
+    "language": "tamil",
+    "tmdb_id": 48757,
+    "color": null
+   },
+   "blurb": "Directed by Suresh Krissna"
+  },
+  {
+   "rank": 5,
+   "film": {
+    "title": "Baasha",
+    "year": 1995,
+    "language": "tamil",
+    "tmdb_id": 49074,
+    "color": null
+   },
+   "blurb": "Directed by Suresh Krissna"
+  },
+  {
+   "rank": 6,
+   "film": {
+    "title": "Muthu",
+    "year": 1995,
+    "language": "tamil",
+    "tmdb_id": 66247,
+    "color": null
+   },
+   "blurb": "Directed by K. S. Ravikumar"
+  },
+  {
+   "rank": 7,
+   "film": {
+    "title": "Padayappa",
+    "year": 1999,
+    "language": "tamil",
+    "tmdb_id": 47940,
+    "color": null
+   },
+   "blurb": "Directed by K. S. Ravikumar"
+  },
+  {
+   "rank": 8,
+   "film": {
+    "title": "Chandramukhi",
+    "year": 2005,
+    "language": "tamil",
+    "tmdb_id": 53122,
+    "color": null
+   },
+   "blurb": "Directed by P. Vasu"
+  },
+  {
+   "rank": 9,
+   "film": {
+    "title": "Sivaji: The Boss",
+    "year": 2007,
+    "language": "tamil",
+    "tmdb_id": 24049,
+    "color": null
+   },
+   "blurb": "Directed by Shankar"
+  },
+  {
+   "rank": 10,
+   "film": {
+    "title": "Enthiran",
+    "year": 2010,
+    "language": "tamil",
+    "tmdb_id": 148284,
+    "color": null
+   },
+   "blurb": "Directed by Shankar"
+  },
+  {
+   "rank": 11,
+   "film": {
+    "title": "Kabali",
+    "year": 2016,
+    "language": "tamil",
+    "tmdb_id": 366080,
+    "color": null
+   },
+   "blurb": "Directed by Pa. Ranjith"
+  },
+  {
+   "rank": 12,
+   "film": {
+    "title": "Jailer",
+    "year": 2023,
+    "language": "tamil",
+    "tmdb_id": 937020,
+    "color": null
+   },
+   "blurb": "Directed by Nelson"
+  }
+ ]
+}

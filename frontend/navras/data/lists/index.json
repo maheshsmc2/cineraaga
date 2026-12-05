@@ -20,8 +20,8 @@
   "title": "Best Village-Set Indian Films",
   "description": "Indian cinema at its most rooted — films where the village itself is a character.",
   "category": "setting",
-  "count": 0,
-  "updated_at": "2026-08-07"
+  "count": 15,
+  "updated_at": "2026-12-05"
  },
  {
   "slug": "great-indian-thrillers",
@@ -36,8 +36,8 @@
   "title": "The Best of Mani Ratnam",
   "description": "From Nayakan to Ponniyin Selvan — the auteur's finest across four decades.",
   "category": "director",
-  "count": 0,
-  "updated_at": "2026-08-07"
+  "count": 12,
+  "updated_at": "2026-12-05"
  },
  {
   "slug": "best-indian-sports-films",
@@ -52,8 +52,8 @@
   "title": "Best Modern Malayalam Films (2010s–2020s)",
   "description": "Malayalam cinema's quiet revolution — the films that led it.",
   "category": "language",
-  "count": 0,
-  "updated_at": "2026-08-07"
+  "count": 15,
+  "updated_at": "2026-12-05"
  },
  {
   "slug": "best-indian-family-dramas",
@@ -66,10 +66,10 @@
  {
   "slug": "best-of-vetrimaaran",
   "title": "The Best of Vetrimaaran",
-  "description": "Tamil cinema's most uncompromising director — his films, ranked.",
+  "description": "Tamil cinema's most uncompromising director — his films, in order of release.",
   "category": "director",
-  "count": 0,
-  "updated_at": "2026-08-07"
+  "count": 7,
+  "updated_at": "2026-12-05"
  },
  {
   "slug": "best-indian-coming-of-age-films",
@@ -166,5 +166,101 @@
   "category": "director",
   "count": 7,
   "updated_at": "2026-09-07"
+ },
+ {
+  "slug": "best-of-kajol",
+  "title": "The Best of Kajol",
+  "description": "12 films with Kajol, in order of release.",
+  "category": "actor",
+  "count": 12,
+  "updated_at": "2026-12-05"
+ },
+ {
+  "slug": "best-of-aishwarya-rai",
+  "title": "The Best of Aishwarya Rai",
+  "description": "12 films with Aishwarya Rai, in order of release.",
+  "category": "actor",
+  "count": 12,
+  "updated_at": "2026-12-05"
+ },
+ {
+  "slug": "best-of-sridevi",
+  "title": "The Best of Sridevi",
+  "description": "12 films with Sridevi, in order of release.",
+  "category": "actor",
+  "count": 12,
+  "updated_at": "2026-12-05"
+ },
+ {
+  "slug": "best-of-madhuri-dixit",
+  "title": "The Best of Madhuri Dixit",
+  "description": "12 films with Madhuri Dixit, in order of release.",
+  "category": "actor",
+  "count": 12,
+  "updated_at": "2026-12-05"
+ },
+ {
+  "slug": "best-of-aamir-khan",
+  "title": "The Best of Aamir Khan",
+  "description": "12 films with Aamir Khan, in order of release.",
+  "category": "actor",
+  "count": 12,
+  "updated_at": "2026-12-05"
+ },
+ {
+  "slug": "best-of-amitabh-bachchan",
+  "title": "The Best of Amitabh Bachchan",
+  "description": "12 films with Amitabh Bachchan, in order of release.",
+  "category": "actor",
+  "count": 12,
+  "updated_at": "2026-12-05"
+ },
+ {
+  "slug": "best-of-kamal-haasan",
+  "title": "The Best of Kamal Haasan",
+  "description": "12 films with Kamal Haasan, in order of release.",
+  "category": "actor",
+  "count": 12,
+  "updated_at": "2026-12-05"
+ },
+ {
+  "slug": "best-of-rajinikanth",
+  "title": "The Best of Rajinikanth",
+  "description": "12 films with Rajinikanth, in order of release.",
+  "category": "actor",
+  "count": 12,
+  "updated_at": "2026-12-05"
+ },
+ {
+  "slug": "best-of-mohanlal",
+  "title": "The Best of Mohanlal",
+  "description": "12 films with Mohanlal, in order of release.",
+  "category": "actor",
+  "count": 12,
+  "updated_at": "2026-12-05"
+ },
+ {
+  "slug": "best-of-mammootty",
+  "title": "The Best of Mammootty",
+  "description": "12 films with Mammootty, in order of release.",
+  "category": "actor",
+  "count": 12,
+  "updated_at": "2026-12-05"
+ },
+ {
+  "slug": "best-of-satyajit-ray",
+  "title": "The Best of Satyajit Ray",
+  "description": "12 films directed by Satyajit Ray, in order of release.",
+  "category": "director",
+  "count": 12,
+  "updated_at": "2026-12-05"
+ },
+ {
+  "slug": "best-of-hrishikesh-mukherjee",
+  "title": "The Best of Hrishikesh Mukherjee",
+  "description": "12 films directed by Hrishikesh Mukherjee, in order of release.",
+  "category": "director",
+  "count": 12,
+  "updated_at": "2026-12-05"
  }
 ]

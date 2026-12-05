@@ -1,0 +1,144 @@
+{
+ "slug": "best-of-mammootty",
+ "title": "The Best of Mammootty",
+ "category": "actor",
+ "description": "12 films with Mammootty, in order of release.",
+ "intro": "",
+ "ranked": false,
+ "count": 12,
+ "updated_at": "2026-12-05",
+ "entries": [
+  {
+   "rank": 1,
+   "film": {
+    "title": "New Delhi",
+    "year": 1987,
+    "language": "malayalam",
+    "tmdb_id": 277992,
+    "color": null
+   },
+   "blurb": "Directed by Joshiy"
+  },
+  {
+   "rank": 2,
+   "film": {
+    "title": "Oru Vadakkan Veeragatha",
+    "year": 1989,
+    "language": "malayalam",
+    "tmdb_id": 151662,
+    "color": null
+   },
+   "blurb": "Directed by T Hariharan"
+  },
+  {
+   "rank": 3,
+   "film": {
+    "title": "Mathilukal",
+    "year": 1990,
+    "language": "malayalam",
+    "tmdb_id": 255607,
+    "color": null
+   },
+   "blurb": "Directed by Adoor Gopalakrishnan"
+  },
+  {
+   "rank": 4,
+   "film": {
+    "title": "Amaram",
+    "year": 1991,
+    "language": "malayalam",
+    "tmdb_id": 237725,
+    "color": null
+   },
+   "blurb": "Directed by Bharathan"
+  },
+  {
+   "rank": 5,
+   "film": {
+    "title": "Thalapathi",
+    "year": 1991,
+    "language": "tamil",
+    "tmdb_id": 29811,
+    "color": null
+   },
+   "blurb": "Directed by Mani Ratnam"
+  },
+  {
+   "rank": 6,
+   "film": {
+    "title": "Vidheyan",
+    "year": 1994,
+    "language": "malayalam",
+    "tmdb_id": 256212,
+    "color": null
+   },
+   "blurb": "Directed by Adoor Gopalakrishnan"
+  },
+  {
+   "rank": 7,
+   "film": {
+    "title": "Kaazhcha",
+    "year": 2004,
+    "language": "malayalam",
+    "tmdb_id": 152784,
+    "color": null
+   },
+   "blurb": "Directed by Blessy"
+  },
+  {
+   "rank": 8,
+   "film": {
+    "title": "Pranchiyettan & The Saint",
+    "year": 2010,
+    "language": "malayalam",
+    "tmdb_id": 79897,
+    "color": null
+   },
+   "blurb": "Directed by Ranjith"
+  },
+  {
+   "rank": 9,
+   "film": {
+    "title": "Peranbu",
+    "year": 2018,
+    "language": "tamil",
+    "tmdb_id": 412865,
+    "color": null
+   },
+   "blurb": "Directed by Ram"
+  },
+  {
+   "rank": 10,
+   "film": {
+    "title": "Nanpakal Nerathu Mayakkam",
+    "year": 2023,
+    "language": "malayalam",
+    "tmdb_id": 876845,
+    "color": null
+   },
+   "blurb": "Directed by Lijo Jose Pellissery"
+  },
+  {
+   "rank": 11,
+   "film": {
+    "title": "Kaathal - The Core",
+    "year": 2023,
+    "language": "malayalam",
+    "tmdb_id": 1029947,
+    "color": null
+   },
+   "blurb": "Directed by Jeo Baby"
+  },
+  {
+   "rank": 12,
+   "film": {
+    "title": "Bramayugam",
+    "year": 2024,
+    "language": "malayalam",
+    "tmdb_id": 1166133,
+    "color": null
+   },
+   "blurb": "Directed by Rahul Sadasivan"
+  }
+ ]
+}

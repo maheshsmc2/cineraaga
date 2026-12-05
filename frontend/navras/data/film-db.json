@@ -27,6 +27,34 @@
    "Horror"
   ]
  },
+ "16 Vayathinile|1977|tamil": {
+  "title": "16 Vayathinile",
+  "year": 1977,
+  "language": "tamil",
+  "tmdb_id": 66332,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "16 Vayathinile",
+  "release_date": "1977-09-15",
+  "poster_path": "/kwDvZcHkVwGEcPWwdHGWSUiwL4k.jpg",
+  "backdrop_path": "/eGvjorY2D0TEi2U7v6uSEFWPYdI.jpg",
+  "runtime": 139,
+  "director": [
+   "Bharathiraja"
+  ],
+  "cast": [
+   "Kamal Haasan",
+   "Sridevi",
+   "Rajinikanth",
+   "Gandhimathi",
+   "Sathyajith",
+   "Goundamani"
+  ],
+  "genres": [
+   "Romance",
+   "Drama"
+  ]
+ },
  "1971|2007|hindi": {
   "title": "1971",
   "year": 2007,
@@ -221,6 +249,35 @@
   "genres": [
    "Drama",
    "Family"
+  ]
+ },
+ "Aadukalam|2011|tamil": {
+  "title": "Aadukalam",
+  "year": 2011,
+  "language": "tamil",
+  "tmdb_id": 68016,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Aadukalam",
+  "release_date": "2011-01-14",
+  "poster_path": "/3l8ui3koSPXfVKNgmQYN3aEwBZ0.jpg",
+  "backdrop_path": "/6IhmwXgHKmYZoIV9PZxKWQtXAet.jpg",
+  "runtime": 160,
+  "director": [
+   "Vetrimaaran"
+  ],
+  "cast": [
+   "Dhanush",
+   "Kishore",
+   "V. I. S. Jayapalan",
+   "Aadukalam Naren",
+   "Taapsee Pannu",
+   "Meenal"
+  ],
+  "genres": [
+   "Action",
+   "Drama",
+   "Thriller"
   ]
  },
  "Aamis|2019|assamese": {
@@ -481,6 +538,33 @@
    "Music"
   ]
  },
+ "Agantuk|1991|bengali": {
+  "title": "Agantuk",
+  "year": 1991,
+  "language": "bengali",
+  "tmdb_id": 41781,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "The Stranger",
+  "release_date": "1991-05-07",
+  "poster_path": "/uNYlRzs8PBGCvJO5O9NO3Hx7L3x.jpg",
+  "backdrop_path": "/k2985gSbHlV4DqWokzjOB8wsUt8.jpg",
+  "runtime": 114,
+  "director": [
+   "Satyajit Ray"
+  ],
+  "cast": [
+   "Utpal Dutt",
+   "Dipankar Dey",
+   "Mamata Shankar",
+   "Bikram Bhattacharya",
+   "Rabi Ghosh",
+   "Dhritiman Chatterjee"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
  "Agent Sai Srinivasa Athreya|2019|telugu": {
   "title": "Agent Sai Srinivasa Athreya",
   "year": 2019,
@@ -625,6 +709,64 @@
    "Drama"
   ]
  },
+ "Amar Akbar Anthony|1977|hindi": {
+  "title": "Amar Akbar Anthony",
+  "year": 1977,
+  "language": "hindi",
+  "tmdb_id": 38022,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Amar Akbar Anthony",
+  "release_date": "1977-05-27",
+  "poster_path": "/lMJ3UBvck9bCesdIZpcv3CMkCcw.jpg",
+  "backdrop_path": "/j5HwSEW5j2Vj0NrCHa4992LpxdH.jpg",
+  "runtime": 184,
+  "director": [
+   "Manmohan Desai"
+  ],
+  "cast": [
+   "Vinod Khanna",
+   "Rishi Kapoor",
+   "Amitabh Bachchan",
+   "Parveen Babi",
+   "Shabana Azmi",
+   "Neetu Singh"
+  ],
+  "genres": [
+   "Action",
+   "Comedy",
+   "Drama",
+   "Music",
+   "Crime"
+  ]
+ },
+ "Amaram|1991|malayalam": {
+  "title": "Amaram",
+  "year": 1991,
+  "language": "malayalam",
+  "tmdb_id": 237725,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Amaram",
+  "release_date": "1991-02-01",
+  "poster_path": "/1Lszw3GArY4v1NaPnwqOYM4KXRa.jpg",
+  "backdrop_path": "/khE3sMQBy4bfh4f70Wk81iI0Flw.jpg",
+  "runtime": 136,
+  "director": [
+   "Bharathan"
+  ],
+  "cast": [
+   "Mammootty",
+   "Maathu",
+   "Murali",
+   "Ashokan",
+   "KPAC Lalitha",
+   "Balan K Nair"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
  "Anand|1971|hindi": {
   "title": "Anand",
   "year": 1971,
@@ -650,6 +792,35 @@
   ],
   "genres": [
    "Drama"
+  ]
+ },
+ "Anari|1959|hindi": {
+  "title": "Anari",
+  "year": 1959,
+  "language": "hindi",
+  "tmdb_id": 395044,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Anari",
+  "release_date": "1959-01-16",
+  "poster_path": "/vs6vrTNNfc71PrzcrHSdBV6teex.jpg",
+  "backdrop_path": "/hKOO0B6v8Jz7nSyUjfrSOct3m9V.jpg",
+  "runtime": 156,
+  "director": [
+   "Hrishikesh Mukherjee"
+  ],
+  "cast": [
+   "Raj Kapoor",
+   "Nutan",
+   "Lalita Pawar",
+   "Shubha Khote",
+   "Motilal",
+   "Mukri"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Music"
   ]
  },
  "Anbe Sivam|2003|tamil": {
@@ -824,6 +995,62 @@
    "Mystery"
   ]
  },
+ "Anjali|1990|tamil": {
+  "title": "Anjali",
+  "year": 1990,
+  "language": "tamil",
+  "tmdb_id": 223365,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Anjali",
+  "release_date": "1990-07-12",
+  "poster_path": "/sCIqLX6yNBmFgI4OSLklVJP0Umh.jpg",
+  "backdrop_path": "/6IcgPtqOBQXp158CZxr3iGm9G2b.jpg",
+  "runtime": 150,
+  "director": [
+   "Mani Ratnam"
+  ],
+  "cast": [
+   "Shamili",
+   "Tarun",
+   "Shruthi",
+   "Revathi",
+   "Raghuvaran",
+   "Chethan Cheenu"
+  ],
+  "genres": [
+   "Drama",
+   "Family"
+  ]
+ },
+ "Annamalai|1992|tamil": {
+  "title": "Annamalai",
+  "year": 1992,
+  "language": "tamil",
+  "tmdb_id": 48757,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Annamalai",
+  "release_date": "1992-06-27",
+  "poster_path": "/e96hSrmolvJ2SiaxlDNs3Ye2WEo.jpg",
+  "backdrop_path": "/r6IqWqTZiGzOyaa8ebXVf08qEn0.jpg",
+  "runtime": 180,
+  "director": [
+   "Suresh Krissna"
+  ],
+  "cast": [
+   "Rajinikanth",
+   "Sarath Babu",
+   "Khusbhu Sundar",
+   "Rekha",
+   "Radha Ravi",
+   "Janagaraj"
+  ],
+  "genres": [
+   "Drama",
+   "Romance"
+  ]
+ },
  "Anniyan|2005|tamil": {
   "title": "Anniyan",
   "year": 2005,
@@ -880,6 +1107,89 @@
   "genres": [
    "Thriller",
    "Mystery"
+  ]
+ },
+ "Anupama|1966|hindi": {
+  "title": "Anupama",
+  "year": 1966,
+  "language": "hindi",
+  "tmdb_id": 209943,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Anupama",
+  "release_date": "1966-01-06",
+  "poster_path": "/ojTUDpCurFHFEURK5OUKbGOyXks.jpg",
+  "backdrop_path": "/2Yce7TIH3enTsrZuzeaDRxHVEbz.jpg",
+  "runtime": 148,
+  "director": [
+   "Hrishikesh Mukherjee"
+  ],
+  "cast": [
+   "Dharmendra",
+   "Sharmila Tagore",
+   "Shashikala",
+   "Deven Verma",
+   "Durga Khote",
+   "David Abraham Cheulkar"
+  ],
+  "genres": [
+   "Family",
+   "Drama"
+  ]
+ },
+ "Aparajito|1956|bengali": {
+  "title": "Aparajito",
+  "year": 1956,
+  "language": "bengali",
+  "tmdb_id": 897,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Aparajito",
+  "release_date": "1956-10-11",
+  "poster_path": "/qvR2Qs42WHwCEcuwhQnterU3gVY.jpg",
+  "backdrop_path": "/qDEZmaaAGhEso6kvB5kk1CROPwG.jpg",
+  "runtime": 110,
+  "director": [
+   "Satyajit Ray"
+  ],
+  "cast": [
+   "Pinaki Sengupta",
+   "Smaran Ghosal",
+   "Kanu Bannerjee",
+   "Karuna Banerjee",
+   "Ramani Ranjan Sengupta",
+   "Charuprakash Ghosh"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
+ "Apoorva Sagodharargal|1989|tamil": {
+  "title": "Apoorva Sagodharargal",
+  "year": 1989,
+  "language": "tamil",
+  "tmdb_id": 66365,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Apoorva Sagodharargal",
+  "release_date": "1989-04-14",
+  "poster_path": "/jqhffaAgfjNf5TlHUwqdTHVx3Cz.jpg",
+  "backdrop_path": "/q0nzZlJzGezhALWMJkMtRhsoz0U.jpg",
+  "runtime": 150,
+  "director": [
+   "Singeetham Srinivasa Rao"
+  ],
+  "cast": [
+   "Kamal Haasan",
+   "Jaishankar",
+   "Nagesh",
+   "Srividya",
+   "Gautami Tadimalla",
+   "Manorama"
+  ],
+  "genres": [
+   "Action",
+   "Comedy"
   ]
  },
  "Appula Appa Rao|1991|telugu": {
@@ -991,6 +1301,34 @@
    "Sunil Barve"
   ],
   "genres": [
+   "Drama"
+  ]
+ },
+ "Asuran|2019|tamil": {
+  "title": "Asuran",
+  "year": 2019,
+  "language": "tamil",
+  "tmdb_id": 576928,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Asuran",
+  "release_date": "2019-10-02",
+  "poster_path": "/Elnp3XrAlMM30dil8rbL7D9XeP.jpg",
+  "backdrop_path": "/oxl1w7sICYDJfaD9PM06HfPUmOi.jpg",
+  "runtime": 141,
+  "director": [
+   "Vetrimaaran"
+  ],
+  "cast": [
+   "Dhanush",
+   "Manju Warrier",
+   "Ken Karunaas",
+   "Teejay",
+   "Pasupathy",
+   "Prakash Raj"
+  ],
+  "genres": [
+   "Action",
    "Drama"
   ]
  },
@@ -1163,6 +1501,34 @@
    "Action",
    "Adventure",
    "Fantasy"
+  ]
+ },
+ "Baasha|1995|tamil": {
+  "title": "Baasha",
+  "year": 1995,
+  "language": "tamil",
+  "tmdb_id": 49074,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Baasha",
+  "release_date": "1995-01-12",
+  "poster_path": "/xPSw9PLzYFKTVphw9ErZcBPKUsd.jpg",
+  "backdrop_path": "/hh2bBmgqzJEY1J7enMKqTsziVRO.jpg",
+  "runtime": 145,
+  "director": [
+   "Suresh Krissna"
+  ],
+  "cast": [
+   "Rajinikanth",
+   "Nagma",
+   "Raghuvaran",
+   "Janagaraj",
+   "Devan",
+   "Vijayakumar"
+  ],
+  "genres": [
+   "Action",
+   "Crime"
   ]
  },
  "Baazigar|1993|hindi": {
@@ -1534,6 +1900,35 @@
    "Romance"
   ]
  },
+ "Bawarchi|1972|hindi": {
+  "title": "Bawarchi",
+  "year": 1972,
+  "language": "hindi",
+  "tmdb_id": 60389,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Bawarchi",
+  "release_date": "1972-04-07",
+  "poster_path": "/34zBSGpu8MnUlIF74PcWfrZZAG1.jpg",
+  "backdrop_path": "/gMin6gU1hyAgqV6J1Q86cJdmUer.jpg",
+  "runtime": 130,
+  "director": [
+   "Hrishikesh Mukherjee"
+  ],
+  "cast": [
+   "Rajesh Khanna",
+   "Jaya Bachchan",
+   "Usha Kiran",
+   "Harindranath Chattopadhyay",
+   "A.K. Hangal",
+   "Durga Khote"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Family"
+  ]
+ },
  "Bell Bottom|2021|hindi": {
   "title": "Bell Bottom",
   "year": 2021,
@@ -1560,6 +1955,34 @@
   "genres": [
    "Action",
    "Thriller"
+  ]
+ },
+ "Beta|1992|hindi": {
+  "title": "Beta",
+  "year": 1992,
+  "language": "hindi",
+  "tmdb_id": 107747,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Beta",
+  "release_date": "1992-04-03",
+  "poster_path": "/1RUOf9MCf8PsKxrefcwFqb0JCKL.jpg",
+  "backdrop_path": "/dq10OfEaeTg2FXkClEV6SuerK5T.jpg",
+  "runtime": 155,
+  "director": [
+   "Indra Kumar"
+  ],
+  "cast": [
+   "Anil Kapoor",
+   "Madhuri Dixit",
+   "Aruna Irani",
+   "Laxmikant Berde",
+   "Priya Arun Berde",
+   "Kunickaa Sadanand"
+  ],
+  "genres": [
+   "Drama",
+   "Family"
   ]
  },
  "Bhaag Milkha Bhaag|2013|hindi": {
@@ -1697,6 +2120,33 @@
   ],
   "genres": [
    "Crime",
+   "Drama"
+  ]
+ },
+ "Black|2005|hindi": {
+  "title": "Black",
+  "year": 2005,
+  "language": "hindi",
+  "tmdb_id": 31977,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Black",
+  "release_date": "2005-02-04",
+  "poster_path": "/cFICDU9erHYmlAyCZzbb1adNMgh.jpg",
+  "backdrop_path": "/x2EwZsBJY0NxQl64JeNXI0xPLgQ.jpg",
+  "runtime": 124,
+  "director": [
+   "Sanjay Leela Bhansali"
+  ],
+  "cast": [
+   "Amitabh Bachchan",
+   "Rani Mukerji",
+   "Ayesha Kapoor",
+   "Shernaz Patel",
+   "Dhritiman Chatterjee",
+   "Nandana Sen"
+  ],
+  "genres": [
    "Drama"
   ]
  },
@@ -1982,6 +2432,35 @@
    "Action"
   ]
  },
+ "ChaalBaaz|1989|hindi": {
+  "title": "ChaalBaaz",
+  "year": 1989,
+  "language": "hindi",
+  "tmdb_id": 168430,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Chaalbaaz",
+  "release_date": "1989-12-08",
+  "poster_path": "/asSQBeKnyxXewX2eMYoFAXQuHwz.jpg",
+  "backdrop_path": "/3AB1oujBAoA0WgChhEr57lLG5wF.jpg",
+  "runtime": 155,
+  "director": [
+   "Pankaj Parashar"
+  ],
+  "cast": [
+   "Sridevi",
+   "Sunny Deol",
+   "Rajinikanth",
+   "Anupam Kher",
+   "Rohini Hattangadi",
+   "Annu Kapoor"
+  ],
+  "genres": [
+   "Action",
+   "Comedy",
+   "Drama"
+  ]
+ },
  "Chak De! India|2007|hindi": {
   "title": "Chak De! India",
   "year": 2007,
@@ -2031,6 +2510,63 @@
    "Waheeda Rehman",
    "Sushma Seth",
    "Mita Vashisht"
+  ],
+  "genres": [
+   "Drama",
+   "Romance"
+  ]
+ },
+ "Chandramukhi|2005|tamil": {
+  "title": "Chandramukhi",
+  "year": 2005,
+  "language": "tamil",
+  "tmdb_id": 53122,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Chandramukhi",
+  "release_date": "2005-04-14",
+  "poster_path": "/ro3TcXw9v542zIaOyelysYj3Gi5.jpg",
+  "backdrop_path": "/zmn7qWSs4JqLAUzxNojS1Lq7ThB.jpg",
+  "runtime": 164,
+  "director": [
+   "P. Vasu"
+  ],
+  "cast": [
+   "Jyothika",
+   "Rajinikanth",
+   "Prabhu",
+   "Nassar",
+   "Vadivelu",
+   "Avinash"
+  ],
+  "genres": [
+   "Comedy",
+   "Horror",
+   "Drama"
+  ]
+ },
+ "Charulata|1964|bengali": {
+  "title": "Charulata",
+  "year": 1964,
+  "language": "bengali",
+  "tmdb_id": 35790,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Charulata",
+  "release_date": "1964-04-17",
+  "poster_path": "/ei2YaCcnUBudyc6BQSc6mpCSJTx.jpg",
+  "backdrop_path": "/hXYf2k0igWcfReM98949EVTfSgP.jpg",
+  "runtime": 117,
+  "director": [
+   "Satyajit Ray"
+  ],
+  "cast": [
+   "Madhabi Mukherjee",
+   "Soumitra Chatterjee",
+   "Shailen Mukherjee",
+   "Shyamal Ghoshal",
+   "Gitali Roy",
+   "Subrata Sensharma"
   ],
   "genres": [
    "Drama",
@@ -2091,6 +2627,62 @@
   "genres": [
    "Romance",
    "Drama"
+  ]
+ },
+ "Chithram|1988|malayalam": {
+  "title": "Chithram",
+  "year": 1988,
+  "language": "malayalam",
+  "tmdb_id": 191335,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Chithram",
+  "release_date": "1988-12-22",
+  "poster_path": "/4Ajkl9RZLXR8dYqUTeOKptdUgOE.jpg",
+  "backdrop_path": "/1L7OBxA3OJsVVCtp44giSvuafjP.jpg",
+  "runtime": 159,
+  "director": [
+   "Priyadarshan"
+  ],
+  "cast": [
+   "Mohanlal",
+   "Ranjini",
+   "Nedumudi Venu",
+   "Poornam Viswanathan",
+   "Sreenivasan",
+   "Lissy"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama"
+  ]
+ },
+ "Chokher Bali|2003|bengali": {
+  "title": "Chokher Bali",
+  "year": 2003,
+  "language": "bengali",
+  "tmdb_id": 185357,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Chokher Bali",
+  "release_date": "2003-08-09",
+  "poster_path": "/izErrnZhCWHOaDUjRnpbqW4gU63.jpg",
+  "backdrop_path": "/ns2741hZmzZQDHH3DeK2fNmRNdJ.jpg",
+  "runtime": 167,
+  "director": [
+   "Rituparno Ghosh"
+  ],
+  "cast": [
+   "Prosenjit Chatterjee",
+   "Tota Roy Chowdhury",
+   "Aishwarya Rai Bachchan",
+   "Raima Sen",
+   "Lily Chakravarty",
+   "Shuchita Raychaudhuri"
+  ],
+  "genres": [
+   "Drama",
+   "Romance"
   ]
  },
  "Chup Chup Ke|2006|hindi": {
@@ -2346,6 +2938,35 @@
    "Romance"
   ]
  },
+ "Dedh Ishqiya|2014|hindi": {
+  "title": "Dedh Ishqiya",
+  "year": 2014,
+  "language": "hindi",
+  "tmdb_id": 248698,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Dedh Ishqiya",
+  "release_date": "2014-01-10",
+  "poster_path": "/r6KLehJgkGUBFBS1geBOZIlPozm.jpg",
+  "backdrop_path": "/9FHjaErnsIi6sGRgsj5EkBsnm6E.jpg",
+  "runtime": 152,
+  "director": [
+   "Abhishek Chaubey"
+  ],
+  "cast": [
+   "Naseeruddin Shah",
+   "Madhuri Dixit",
+   "Arshad Warsi",
+   "Huma Qureshi",
+   "Vijay Raaz",
+   "Manoj Pahwa"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ]
+ },
  "Deewaar|1975|hindi": {
   "title": "Deewaar",
   "year": 1975,
@@ -2428,6 +3049,33 @@
   "genres": [
    "Drama",
    "Romance"
+  ]
+ },
+ "Devi|1960|bengali": {
+  "title": "Devi",
+  "year": 1960,
+  "language": "bengali",
+  "tmdb_id": 43031,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Devi",
+  "release_date": "1960-02-19",
+  "poster_path": "/Uf7HhrqrGVFmI3Ec5w9skBDIqC.jpg",
+  "backdrop_path": "/1bOTY8SZwO9MYBy6swM8Fq84npx.jpg",
+  "runtime": 99,
+  "director": [
+   "Satyajit Ray"
+  ],
+  "cast": [
+   "Sharmila Tagore",
+   "Soumitra Chatterjee",
+   "Chhabi Biswas",
+   "Karuna Banerjee",
+   "Purnendu Mukherjee",
+   "Arpan Chowdhury"
+  ],
+  "genres": [
+   "Drama"
   ]
  },
  "Deyyam|1996|telugu": {
@@ -2599,6 +3247,35 @@
    "Romance"
   ]
  },
+ "Dil To Pagal Hai|1997|hindi": {
+  "title": "Dil To Pagal Hai",
+  "year": 1997,
+  "language": "hindi",
+  "tmdb_id": 13986,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Dil To Pagal Hai",
+  "release_date": "1997-10-30",
+  "poster_path": "/lG5WCNmlYQ9xleK1QJZA1u5xIwL.jpg",
+  "backdrop_path": "/2hzAcCYXTYP29NEmnYQHqL9ksiZ.jpg",
+  "runtime": 179,
+  "director": [
+   "Yash Chopra"
+  ],
+  "cast": [
+   "Shah Rukh Khan",
+   "Madhuri Dixit",
+   "Karisma Kapoor",
+   "Akshay Kumar",
+   "Farida Jalal",
+   "Deven Verma"
+  ],
+  "genres": [
+   "Drama",
+   "Romance",
+   "Comedy"
+  ]
+ },
  "Dilwale Dulhania Le Jayenge|1995|hindi": {
   "title": "Dilwale Dulhania Le Jayenge",
   "year": 1995,
@@ -2625,6 +3302,35 @@
   "genres": [
    "Comedy",
    "Drama",
+   "Romance"
+  ]
+ },
+ "Dil|1990|hindi": {
+  "title": "Dil",
+  "year": 1990,
+  "language": "hindi",
+  "tmdb_id": 65683,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Dil",
+  "release_date": "1990-06-22",
+  "poster_path": "/aecBFir2aF59MOflpYimaFu7hnI.jpg",
+  "backdrop_path": "/1Z9MVVGopIu0NAvzO9pQCQO2WLn.jpg",
+  "runtime": 172,
+  "director": [
+   "Indra Kumar"
+  ],
+  "cast": [
+   "Aamir Khan",
+   "Madhuri Dixit",
+   "Saeed Jaffrey",
+   "Anupam Kher",
+   "Padmarani",
+   "Shammi"
+  ],
+  "genres": [
+   "Drama",
+   "Comedy",
    "Romance"
   ]
  },
@@ -2680,6 +3386,37 @@
   ],
   "genres": [
    "Action",
+   "Thriller"
+  ]
+ },
+ "Don|1978|hindi": {
+  "title": "Don",
+  "year": 1978,
+  "language": "hindi",
+  "tmdb_id": 33104,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Don",
+  "release_date": "1978-05-12",
+  "poster_path": "/cLxX1pmZitRXGdxtmbLuPBq53Y9.jpg",
+  "backdrop_path": "/1jMZUfDCLY3ytKlziU88jqe9KLK.jpg",
+  "runtime": 166,
+  "director": [
+   "Chandra Barot"
+  ],
+  "cast": [
+   "Amitabh Bachchan",
+   "Zeenat Aman",
+   "Pran",
+   "Iftekhar",
+   "Om Shivpuri",
+   "Satyendra Kapoor"
+  ],
+  "genres": [
+   "Action",
+   "Adventure",
+   "Comedy",
+   "Crime",
    "Thriller"
   ]
  },
@@ -2769,6 +3506,62 @@
    "Thriller",
    "Crime",
    "Drama"
+  ]
+ },
+ "Dushman|1998|hindi": {
+  "title": "Dushman",
+  "year": 1998,
+  "language": "hindi",
+  "tmdb_id": 165068,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Dushman",
+  "release_date": "1998-07-13",
+  "poster_path": "/bUgHLNNz5jz8M9otUA2msVVn10J.jpg",
+  "backdrop_path": "/8BVJJjXoq7IbacR6YnUe9rGrUq7.jpg",
+  "runtime": 145,
+  "director": [
+   "Tanuja Chandra"
+  ],
+  "cast": [
+   "Sanjay Dutt",
+   "Kajol",
+   "Ashutosh Rana",
+   "Jas Arora",
+   "Tanvi Azmi",
+   "Kunal Kemmu"
+  ],
+  "genres": [
+   "Action",
+   "Thriller"
+  ]
+ },
+ "Ee.Ma.Yau.|2018|malayalam": {
+  "title": "Ee.Ma.Yau.",
+  "year": 2018,
+  "language": "malayalam",
+  "tmdb_id": 490078,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Ee.Ma.Yau.",
+  "release_date": "2018-05-04",
+  "poster_path": "/8NfC32RyRkgAFzQuW42PW3TigDv.jpg",
+  "backdrop_path": "/7GZ8JfiUZlbjL6cpfgcDd0Q5k9P.jpg",
+  "runtime": 120,
+  "director": [
+   "Lijo Jose Pellissery"
+  ],
+  "cast": [
+   "Kainakary Thankaraj",
+   "Chemban Vinod Jose",
+   "Vinayakan",
+   "Dileesh Pothan",
+   "Pauly Valsan",
+   "Bitto Davis"
+  ],
+  "genres": [
+   "Drama",
+   "Comedy"
   ]
  },
  "Eega|2012|telugu": {
@@ -2996,6 +3789,36 @@
   ],
   "genres": [
    "Horror",
+   "Thriller"
+  ]
+ },
+ "Fanaa|2006|hindi": {
+  "title": "Fanaa",
+  "year": 2006,
+  "language": "hindi",
+  "tmdb_id": 8453,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Fanaa",
+  "release_date": "2006-05-26",
+  "poster_path": "/4A17fF6K6WAvv4Ces0CgpMZRee4.jpg",
+  "backdrop_path": "/r0gZkk6h3eXGv8l7dCy1HrzQwmd.jpg",
+  "runtime": 168,
+  "director": [
+   "Kunal Kohli"
+  ],
+  "cast": [
+   "Aamir Khan",
+   "Kajol",
+   "Rishi Kapoor",
+   "Kirron Kher",
+   "Sanaya Irani",
+   "Shiney Ahuja"
+  ],
+  "genres": [
+   "Action",
+   "Drama",
+   "Romance",
    "Thriller"
   ]
  },
@@ -3230,6 +4053,35 @@
    "Thriller"
   ]
  },
+ "Ghajini|2008|hindi": {
+  "title": "Ghajini",
+  "year": 2008,
+  "language": "hindi",
+  "tmdb_id": 14070,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Ghajini",
+  "release_date": "2008-12-25",
+  "poster_path": "/vBhm6UIfelgHzTNxecQFwzromYS.jpg",
+  "backdrop_path": "/rwywuA4irKO1zoMLBhJJaiUHv3U.jpg",
+  "runtime": 186,
+  "director": [
+   "A. R. Murugadoss"
+  ],
+  "cast": [
+   "Aamir Khan",
+   "Asin Thottumkal",
+   "Jiah Khan",
+   "Pradeep Ram Singh Rawat",
+   "Riyaz Khan",
+   "Khalid Siddiqui"
+  ],
+  "genres": [
+   "Action",
+   "Romance",
+   "Thriller"
+  ]
+ },
  "Ghayal|1990|hindi": {
   "title": "Ghayal",
   "year": 1990,
@@ -3371,6 +4223,66 @@
    "Crime"
   ]
  },
+ "Goopy Gyne Bagha Byne|1969|bengali": {
+  "title": "Goopy Gyne Bagha Byne",
+  "year": 1969,
+  "language": "bengali",
+  "tmdb_id": 135092,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Goopy Gyne Bagha Byne",
+  "release_date": "1969-05-08",
+  "poster_path": "/7CtaNb9v7UAkx8eZ1tC1ODKbVse.jpg",
+  "backdrop_path": "/6HLHtth6BBD2PLtITHoHhCHWGQS.jpg",
+  "runtime": 129,
+  "director": [
+   "Satyajit Ray"
+  ],
+  "cast": [
+   "Tapan Chatterjee",
+   "Rabi Ghosh",
+   "Santosh Dutta",
+   "Harindranath Chattopadhyay",
+   "Ajoy Bandyopadhyay",
+   "Iva Banerjee"
+  ],
+  "genres": [
+   "Comedy",
+   "Music",
+   "Fantasy",
+   "Adventure",
+   "Family"
+  ]
+ },
+ "Guddi|1971|hindi": {
+  "title": "Guddi",
+  "year": 1971,
+  "language": "hindi",
+  "tmdb_id": 231449,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Guddi",
+  "release_date": "1971-09-24",
+  "poster_path": "/iidwFEgZ0yroFQJSOSXggGpSqpe.jpg",
+  "backdrop_path": "/gSvFmuWP6Durg7svkv5h8oKC5R8.jpg",
+  "runtime": 121,
+  "director": [
+   "Hrishikesh Mukherjee"
+  ],
+  "cast": [
+   "Dharmendra",
+   "Jaya Bachchan",
+   "Sumita Sanyal",
+   "Utpal Dutt",
+   "Vijay Sharma",
+   "Samit Bhanja"
+  ],
+  "genres": [
+   "Family",
+   "Drama",
+   "Comedy"
+  ]
+ },
  "Guide|1965|hindi": {
   "title": "Guide",
   "year": 1965,
@@ -3427,6 +4339,92 @@
    "Drama"
   ]
  },
+ "Guna|1991|tamil": {
+  "title": "Guna",
+  "year": 1991,
+  "language": "tamil",
+  "tmdb_id": 66359,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Gunaa",
+  "release_date": "1991-11-05",
+  "poster_path": "/ifSabca6z8WY2MnGJ7S4vec6cWt.jpg",
+  "backdrop_path": "/g3jsyK0UCQRt3fMzAYXE829389n.jpg",
+  "runtime": 167,
+  "director": [
+   "Santhana Bharathi"
+  ],
+  "cast": [
+   "Kamal Haasan",
+   "Roshini",
+   "Rekha",
+   "Janagaraj",
+   "S. P. Balasubramaniam",
+   "Girish Karnad"
+  ],
+  "genres": [
+   "Romance",
+   "Thriller",
+   "Drama"
+  ]
+ },
+ "Gupt: The Hidden Truth|1997|hindi": {
+  "title": "Gupt: The Hidden Truth",
+  "year": 1997,
+  "language": "hindi",
+  "tmdb_id": 21906,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Gupt: The Hidden Truth",
+  "release_date": "1997-07-04",
+  "poster_path": "/tMEDfqBRQTbRHMcnH7pMkQaSbPI.jpg",
+  "backdrop_path": "/7CutQU7NVKT93rfdqq3EljuR1GV.jpg",
+  "runtime": 155,
+  "director": [
+   "Rajiv Rai"
+  ],
+  "cast": [
+   "Bobby Deol",
+   "Kajol",
+   "Manisha Koirala",
+   "Raj Babbar",
+   "Om Puri",
+   "Sadashiv Amrapurkar"
+  ],
+  "genres": [
+   "Thriller",
+   "Action",
+   "Romance"
+  ]
+ },
+ "Guru|2007|hindi": {
+  "title": "Guru",
+  "year": 2007,
+  "language": "hindi",
+  "tmdb_id": 15772,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Guru",
+  "release_date": "2007-01-12",
+  "poster_path": "/xX2BJ5sn3ElTZqhnOEod8ZXsCQg.jpg",
+  "backdrop_path": "/kvPC6aN10MJVZh5L4BSzhB3iYh5.jpg",
+  "runtime": 166,
+  "director": [
+   "Mani Ratnam"
+  ],
+  "cast": [
+   "Abhishek Bachchan",
+   "Aishwarya Rai Bachchan",
+   "Mithun Chakraborty",
+   "R. Madhavan",
+   "Vidya Balan",
+   "Arya Babbar"
+  ],
+  "genres": [
+   "Drama",
+   "Romance"
+  ]
+ },
  "Guru|2017|telugu": {
   "title": "Guru",
   "year": 2017,
@@ -3453,6 +4451,34 @@
   "genres": [
    "Drama",
    "Action"
+  ]
+ },
+ "Guzaarish|2010|hindi": {
+  "title": "Guzaarish",
+  "year": 2010,
+  "language": "hindi",
+  "tmdb_id": 41518,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Guzaarish",
+  "release_date": "2010-11-16",
+  "poster_path": "/uQgjtBBZ9se2Kcir9xQ9xY2kzyl.jpg",
+  "backdrop_path": "/ne9l7T6whDCfdwehphf6Z35GKMv.jpg",
+  "runtime": 126,
+  "director": [
+   "Sanjay Leela Bhansali"
+  ],
+  "cast": [
+   "Hrithik Roshan",
+   "Aishwarya Rai Bachchan",
+   "Shernaz Patel",
+   "Aditya Roy Kapur",
+   "Suhel Seth",
+   "Nafisa Ali"
+  ],
+  "genres": [
+   "Drama",
+   "Romance"
   ]
  },
  "Happy Days|2007|telugu": {
@@ -3567,6 +4593,35 @@
    "Crime"
   ]
  },
+ "Hey Ram|2000|tamil": {
+  "title": "Hey Ram",
+  "year": 2000,
+  "language": "tamil",
+  "tmdb_id": 60579,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Hey Ram",
+  "release_date": "2000-02-18",
+  "poster_path": "/v7MM2hogZ6XwPaoHFC66g8g26Mo.jpg",
+  "backdrop_path": "/874CuWTcoT5reU8OgQ41DWg9Cxw.jpg",
+  "runtime": 199,
+  "director": [
+   "Kamal Haasan"
+  ],
+  "cast": [
+   "Kamal Haasan",
+   "Shah Rukh Khan",
+   "Hema Malini",
+   "Rani Mukerji",
+   "Vasundhara Das",
+   "Girish Karnad"
+  ],
+  "genres": [
+   "History",
+   "Drama",
+   "Crime"
+  ]
+ },
  "Hip Hip Hurray|1984|hindi": {
   "title": "Hip Hip Hurray",
   "year": 1984,
@@ -3650,6 +4705,35 @@
    "Romance",
    "Music",
    "Family"
+  ]
+ },
+ "Hum Dil De Chuke Sanam|1999|hindi": {
+  "title": "Hum Dil De Chuke Sanam",
+  "year": 1999,
+  "language": "hindi",
+  "tmdb_id": 5319,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Hum Dil De Chuke Sanam",
+  "release_date": "1999-06-18",
+  "poster_path": "/kuoJvw45TobVp5QcyV16nK26NFx.jpg",
+  "backdrop_path": "/wEOnz2zzrc8XP3mXs6Ud64EuTWu.jpg",
+  "runtime": 178,
+  "director": [
+   "Sanjay Leela Bhansali"
+  ],
+  "cast": [
+   "Aishwarya Rai Bachchan",
+   "Ajay Devgn",
+   "Salman Khan",
+   "Vikram Gokhale",
+   "Smita Jaykar",
+   "Zohra Sehgal"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
   ]
  },
  "Indian|1996|tamil": {
@@ -3823,6 +4907,35 @@
    "Romance"
   ]
  },
+ "Jagadeka Veerudu Athiloka Sundari|1990|telugu": {
+  "title": "Jagadeka Veerudu Athiloka Sundari",
+  "year": 1990,
+  "language": "telugu",
+  "tmdb_id": 77031,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Jagadeka Veerudu Athiloka Sundari",
+  "release_date": "1990-05-09",
+  "poster_path": "/q1B0XgJmzlSP6sujx95ny2tSwrK.jpg",
+  "backdrop_path": null,
+  "runtime": 150,
+  "director": [
+   "K Raghavendra Rao"
+  ],
+  "cast": [
+   "Chiranjeevi",
+   "Sridevi",
+   "Amrish Puri",
+   "Prabhakar",
+   "Allu Ramalingaiah",
+   "Rami Reddy"
+  ],
+  "genres": [
+   "Action",
+   "Comedy",
+   "Fantasy"
+  ]
+ },
  "Jagte Raho|1956|hindi": {
   "title": "Jagte Raho",
   "year": 1956,
@@ -3882,6 +4995,91 @@
    "History"
   ]
  },
+ "Jailer|2023|tamil": {
+  "title": "Jailer",
+  "year": 2023,
+  "language": "tamil",
+  "tmdb_id": 937020,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Jailer",
+  "release_date": "2023-08-10",
+  "poster_path": "/pTmMxAHqX4vsIDE6HPPxOR0Q6TN.jpg",
+  "backdrop_path": "/ownDZBS9ecoPbWjW5V5L8jknGF.jpg",
+  "runtime": 165,
+  "director": [
+   "Nelson"
+  ],
+  "cast": [
+   "Rajinikanth",
+   "Vinayakan",
+   "Vasanth Ravi",
+   "Yogi Babu",
+   "Ramya Krishnan",
+   "Mirnaa"
+  ],
+  "genres": [
+   "Action",
+   "Comedy"
+  ]
+ },
+ "Jallikattu|2019|malayalam": {
+  "title": "Jallikattu",
+  "year": 2019,
+  "language": "malayalam",
+  "tmdb_id": 564704,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Jallikattu",
+  "release_date": "2019-10-04",
+  "poster_path": "/8pEsTp9bS6yjr9P9K43vPP8mw1v.jpg",
+  "backdrop_path": "/x8zNhrr2jKMv7jPLyySYyvruTPX.jpg",
+  "runtime": 95,
+  "director": [
+   "Lijo Jose Pellissery"
+  ],
+  "cast": [
+   "Antony Varghese",
+   "Chemban Vinod Jose",
+   "Sabumon Abdusamad",
+   "Santhy Balachandran",
+   "Jaffer Idukki",
+   "Vinod Kozhikode"
+  ],
+  "genres": [
+   "Action",
+   "Thriller",
+   "Crime"
+  ]
+ },
+ "Jalsaghar|1958|bengali": {
+  "title": "Jalsaghar",
+  "year": 1958,
+  "language": "bengali",
+  "tmdb_id": 822,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "The Music Room",
+  "release_date": "1958-10-10",
+  "poster_path": "/1coINFn9GDeFr09QtkzjgTUbev5.jpg",
+  "backdrop_path": "/mh4WEd1A3iYtu6uPgsiGboCkRFb.jpg",
+  "runtime": 100,
+  "director": [
+   "Satyajit Ray"
+  ],
+  "cast": [
+   "Chhabi Biswas",
+   "Gangapada Basu",
+   "Kali Sarkar",
+   "Tulsi Lahiri",
+   "Padmadevi",
+   "Pinaki Sengupta"
+  ],
+  "genres": [
+   "Drama",
+   "Music"
+  ]
+ },
  "Jana Gana Mana|2022|malayalam": {
   "title": "Jana Gana Mana",
   "year": 2022,
@@ -3937,6 +5135,36 @@
   "genres": [
    "Action",
    "Thriller"
+  ]
+ },
+ "Jeans|1998|tamil": {
+  "title": "Jeans",
+  "year": 1998,
+  "language": "tamil",
+  "tmdb_id": 30086,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Jeans",
+  "release_date": "1998-04-24",
+  "poster_path": "/uICyDD1FuQIjAm0M0gL6wq5RgPZ.jpg",
+  "backdrop_path": "/fQZXSRTvK2vd8WMOhP6VrjWPPdD.jpg",
+  "runtime": 175,
+  "director": [
+   "Shankar"
+  ],
+  "cast": [
+   "Prashanth",
+   "Aishwarya Rai Bachchan",
+   "Nassar",
+   "Lakshmi",
+   "Raju Sundaram",
+   "Radhika Sarathkumar"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance",
+   "Music"
   ]
  },
  "Jersey|2019|telugu": {
@@ -4019,6 +5247,35 @@
    "Aditya Lakhia"
   ],
   "genres": [
+   "Drama"
+  ]
+ },
+ "Jodhaa Akbar|2008|hindi": {
+  "title": "Jodhaa Akbar",
+  "year": 2008,
+  "language": "hindi",
+  "tmdb_id": 14073,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Jodhaa Akbar",
+  "release_date": "2008-02-13",
+  "poster_path": "/gPjgeywFNTlh9IUuXWy85nn4h8J.jpg",
+  "backdrop_path": "/dwdH8HykILUADCIupGsqjcq1ygv.jpg",
+  "runtime": 213,
+  "director": [
+   "Ashutosh Gowariker"
+  ],
+  "cast": [
+   "Hrithik Roshan",
+   "Aishwarya Rai Bachchan",
+   "Sonu Sood",
+   "Kulbhushan Kharbanda",
+   "Suhasini Mulay",
+   "Raza Murad"
+  ],
+  "genres": [
+   "Romance",
+   "History",
    "Drama"
   ]
  },
@@ -4268,6 +5525,89 @@
    "Huma Qureshi",
    "Samuthirakani",
    "Anjali Patil"
+  ],
+  "genres": [
+   "Action",
+   "Crime",
+   "Drama"
+  ]
+ },
+ "Kaathal - The Core|2023|malayalam": {
+  "title": "Kaathal - The Core",
+  "year": 2023,
+  "language": "malayalam",
+  "tmdb_id": 1029947,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Kaathal - The Core",
+  "release_date": "2023-11-23",
+  "poster_path": "/uPtqA6uwGqL19gXjzSlmQ31XFn.jpg",
+  "backdrop_path": "/otwvq063nQCWVIBFg2kyHHcm2AP.jpg",
+  "runtime": 112,
+  "director": [
+   "Jeo Baby"
+  ],
+  "cast": [
+   "Mammootty",
+   "Jyothika",
+   "R. S. Panicker",
+   "Anagha Maya Ravi",
+   "Sudhi Kozhikode",
+   "Alister Alex"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
+ "Kaazhcha|2004|malayalam": {
+  "title": "Kaazhcha",
+  "year": 2004,
+  "language": "malayalam",
+  "tmdb_id": 152784,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Kaazhcha",
+  "release_date": "2004-08-27",
+  "poster_path": "/5G2kSiEpgTu1s0t24KmiiuAKuxq.jpg",
+  "backdrop_path": null,
+  "runtime": 138,
+  "director": [
+   "Blessy"
+  ],
+  "cast": [
+   "Mammootty",
+   "Yash Gawli",
+   "Padmapriya Janakiraman",
+   "Sanusha Santhosh",
+   "Manoj K Jayan",
+   "Innocent"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
+ "Kabali|2016|tamil": {
+  "title": "Kabali",
+  "year": 2016,
+  "language": "tamil",
+  "tmdb_id": 366080,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Kabali",
+  "release_date": "2016-07-22",
+  "poster_path": "/va0M1xhP3sUUERWfHeSKGVhtJHW.jpg",
+  "backdrop_path": "/12DJjwUO8rr3ds2CAXpPNwhPet6.jpg",
+  "runtime": 150,
+  "director": [
+   "Pa. Ranjith"
+  ],
+  "cast": [
+   "Rajinikanth",
+   "Radhika Apte",
+   "Sai Dhanshika",
+   "Winston Chao Wen-hsuan",
+   "Kishore",
+   "V R Dinesh"
   ],
   "genres": [
    "Action",
@@ -4532,6 +5872,91 @@
    "Drama"
   ]
  },
+ "Kandukondain Kandukondain|2000|tamil": {
+  "title": "Kandukondain Kandukondain",
+  "year": 2000,
+  "language": "tamil",
+  "tmdb_id": 69426,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Kandukondain Kandukondain",
+  "release_date": "2000-05-05",
+  "poster_path": "/fA4oMpZpLc487DrtZGBeNnGGtoi.jpg",
+  "backdrop_path": "/scdsMR9iYakMGtydouJBT76iRpa.jpg",
+  "runtime": 157,
+  "director": [
+   "Rajiv Menon"
+  ],
+  "cast": [
+   "Ajith Kumar",
+   "Mammootty",
+   "Tabu",
+   "Aishwarya Rai Bachchan",
+   "Abbas",
+   "Raghuvaran"
+  ],
+  "genres": [
+   "Drama",
+   "Romance"
+  ]
+ },
+ "Kannathil Muthamittal|2002|tamil": {
+  "title": "Kannathil Muthamittal",
+  "year": 2002,
+  "language": "tamil",
+  "tmdb_id": 40998,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Kannathil Muthamittal",
+  "release_date": "2002-02-14",
+  "poster_path": "/eypuf9fEWnTH6cSx6Pm82QGqp4r.jpg",
+  "backdrop_path": "/wwjEDqlzZ7V6pVORhvuHiiSqh7Z.jpg",
+  "runtime": 137,
+  "director": [
+   "Mani Ratnam"
+  ],
+  "cast": [
+   "Keerthana Parthiepan",
+   "R. Madhavan",
+   "Simran",
+   "Nandita Das",
+   "Delhi Kumar",
+   "Suraj"
+  ],
+  "genres": [
+   "Drama",
+   "War"
+  ]
+ },
+ "Kantara|2022|kannada": {
+  "title": "Kantara",
+  "year": 2022,
+  "language": "kannada",
+  "tmdb_id": 858485,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Kantara",
+  "release_date": "2022-09-30",
+  "poster_path": "/jIsKmkxMzdCZ0Ux1GVSnu8m6Na6.jpg",
+  "backdrop_path": "/kXElm7wt2kAXEVwJqW4cFhP43nW.jpg",
+  "runtime": 147,
+  "director": [
+   "Rishab Shetty"
+  ],
+  "cast": [
+   "Rishab Shetty",
+   "Sapthami Gowda",
+   "Kishore",
+   "Achyuth Kumar",
+   "Pramod Shetty",
+   "Prakash Thuminad"
+  ],
+  "genres": [
+   "Action",
+   "Adventure",
+   "Thriller"
+  ]
+ },
  "Kapoor & Sons|2016|hindi": {
   "title": "Kapoor & Sons",
   "year": 2016,
@@ -4560,6 +5985,121 @@
    "Romance",
    "Comedy",
    "Family"
+  ]
+ },
+ "Karan Arjun|1995|hindi": {
+  "title": "Karan Arjun",
+  "year": 1995,
+  "language": "hindi",
+  "tmdb_id": 93519,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Karan Arjun",
+  "release_date": "1995-01-13",
+  "poster_path": "/uYhjsC9gCKhxiG2enkCJgdLOXjB.jpg",
+  "backdrop_path": "/c8JIJqFggXhluAru8J9lPelVTeo.jpg",
+  "runtime": 175,
+  "director": [
+   "Rakesh Roshan"
+  ],
+  "cast": [
+   "Shah Rukh Khan",
+   "Salman Khan",
+   "Rakhee Gulzar",
+   "Kajol",
+   "Mamta Kulkarni",
+   "Amrish Puri"
+  ],
+  "genres": [
+   "Action",
+   "Thriller"
+  ]
+ },
+ "Khalnayak|1993|hindi": {
+  "title": "Khalnayak",
+  "year": 1993,
+  "language": "hindi",
+  "tmdb_id": 32295,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Khal Nayak",
+  "release_date": "1993-08-06",
+  "poster_path": "/4mKDbADQt7kN1TEwH3ZDGZ29m0i.jpg",
+  "backdrop_path": "/1t7cw6mrDHGPxrIB3o5VsunOLsR.jpg",
+  "runtime": 190,
+  "director": [
+   "Subhash Ghai"
+  ],
+  "cast": [
+   "Sanjay Dutt",
+   "Madhuri Dixit",
+   "Jackie Shroff",
+   "Anupam Kher",
+   "Ramya Krishnan",
+   "Sushmita Mukherjee"
+  ],
+  "genres": [
+   "Action",
+   "Music"
+  ]
+ },
+ "Khubsoorat|1980|hindi": {
+  "title": "Khubsoorat",
+  "year": 1980,
+  "language": "hindi",
+  "tmdb_id": 60730,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Khubsoorat",
+  "release_date": "1980-02-26",
+  "poster_path": "/cnW2iSpsI7VqoRfb9bKQ8tdc9Bu.jpg",
+  "backdrop_path": "/h9q6IW3ayeTnwz0QDs6lHt9HBdY.jpg",
+  "runtime": 126,
+  "director": [
+   "Hrishikesh Mukherjee"
+  ],
+  "cast": [
+   "Rekha",
+   "Dina Pathak",
+   "Ashok Kumar",
+   "Rakesh Roshan",
+   "Shashikala",
+   "Aradhana"
+  ],
+  "genres": [
+   "Drama",
+   "Family",
+   "Romance",
+   "Comedy"
+  ]
+ },
+ "Khuda Gawah|1992|hindi": {
+  "title": "Khuda Gawah",
+  "year": 1992,
+  "language": "hindi",
+  "tmdb_id": 51725,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Khuda Gawah",
+  "release_date": "1992-05-08",
+  "poster_path": "/uUvUFpWfGXlgOzXgkIYwqpchh0f.jpg",
+  "backdrop_path": "/5FzWfd6jhcsbwD0moOI8wLOvhaG.jpg",
+  "runtime": 193,
+  "director": [
+   "Mukul Anand"
+  ],
+  "cast": [
+   "Amitabh Bachchan",
+   "Sridevi",
+   "Shilpa Shirodkar",
+   "Kiran Kumar",
+   "Danny Denzongpa",
+   "Anjana Mumtaz"
+  ],
+  "genres": [
+   "Romance",
+   "Action",
+   "Adventure"
   ]
  },
  "Khufiya|2023|hindi": {
@@ -5010,6 +6550,34 @@
    "History"
   ]
  },
+ "Lajja|2001|hindi": {
+  "title": "Lajja",
+  "year": 2001,
+  "language": "hindi",
+  "tmdb_id": 56317,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Lajja",
+  "release_date": "2001-08-31",
+  "poster_path": "/xFvCS5h3TyixKaBintDoVjYGyVZ.jpg",
+  "backdrop_path": "/b1UHZGlTZFJOrZ13Zh5XO3wcmQi.jpg",
+  "runtime": 185,
+  "director": [
+   "Rajkumar Santoshi"
+  ],
+  "cast": [
+   "Manisha Koirala",
+   "Madhuri Dixit",
+   "Rekha",
+   "Mahima Chaudhry",
+   "Anil Kapoor",
+   "Ajay Devgn"
+  ],
+  "genres": [
+   "Drama",
+   "Crime"
+  ]
+ },
  "Lakshya|2004|hindi": {
   "title": "Lakshya",
   "year": 2004,
@@ -5036,6 +6604,34 @@
   "genres": [
    "War",
    "Action",
+   "Drama",
+   "Romance"
+  ]
+ },
+ "Lamhe|1991|hindi": {
+  "title": "Lamhe",
+  "year": 1991,
+  "language": "hindi",
+  "tmdb_id": 64879,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Lamhe",
+  "release_date": "1991-11-04",
+  "poster_path": "/cPO3btLrT5EpxwrhppqVEybaoZr.jpg",
+  "backdrop_path": "/hDBR0US0Uk7gxy0vyJXkHsksHh9.jpg",
+  "runtime": 187,
+  "director": [
+   "Yash Chopra"
+  ],
+  "cast": [
+   "Anil Kapoor",
+   "Sridevi",
+   "Waheeda Rehman",
+   "Anupam Kher",
+   "Lalit Tiwari",
+   "Manohar Singh"
+  ],
+  "genres": [
    "Drama",
    "Romance"
   ]
@@ -5092,6 +6688,35 @@
    "Richa Gangopadhyay"
   ],
   "genres": [
+   "Drama",
+   "Romance"
+  ]
+ },
+ "Lost Ladies|2024|hindi": {
+  "title": "Lost Ladies",
+  "year": 2024,
+  "language": "hindi",
+  "tmdb_id": 1163194,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Lost Ladies",
+  "release_date": "2024-03-01",
+  "poster_path": "/yXt07MYeiyQRzS69PMHy0BPjCGP.jpg",
+  "backdrop_path": "/uUVXEEyMsyWxrcbmAppUCYg6egV.jpg",
+  "runtime": 123,
+  "director": [
+   "Kiran Rao"
+  ],
+  "cast": [
+   "Nitanshi Goel",
+   "Pratibha Ranta",
+   "Sparsh Shrivastava",
+   "Ravi Kishan",
+   "Chhaya Kadam",
+   "Geeta Agrawal Sharma"
+  ],
+  "genres": [
+   "Comedy",
    "Drama",
    "Romance"
   ]
@@ -5238,6 +6863,62 @@
    "Drama"
   ]
  },
+ "Mahanadi|1994|tamil": {
+  "title": "Mahanadi",
+  "year": 1994,
+  "language": "tamil",
+  "tmdb_id": 66353,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Mahanadhi",
+  "release_date": "1994-01-14",
+  "poster_path": "/2tfkpsl73EpKlBQygbKiYqtfpg5.jpg",
+  "backdrop_path": "/5DG7DNebo8lTSGa8BBTNy8Q3j2J.jpg",
+  "runtime": 162,
+  "director": [
+   "Santhana Bharathi"
+  ],
+  "cast": [
+   "Kamal Haasan",
+   "Poornam Viswanathan",
+   "S. N. Lakshmi",
+   "Cochin Haneefa",
+   "Sukanya",
+   "Mahanadhi Shobana"
+  ],
+  "genres": [
+   "Drama",
+   "Family",
+   "Crime"
+  ]
+ },
+ "Mahanagar|1963|bengali": {
+  "title": "Mahanagar",
+  "year": 1963,
+  "language": "bengali",
+  "tmdb_id": 60567,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "The Big City",
+  "release_date": "1963-09-27",
+  "poster_path": "/hPDMRWqb5WzXKa4qJCgcnvxAkO6.jpg",
+  "backdrop_path": "/cDxkqKumuTe9q5MoC98tRXGW50o.jpg",
+  "runtime": 136,
+  "director": [
+   "Satyajit Ray"
+  ],
+  "cast": [
+   "Madhabi Mukherjee",
+   "Anil Chatterjee",
+   "Haren Chatterjee",
+   "Haradhan Bandyopadhyay",
+   "Vicky Redwood",
+   "Jaya Bachchan"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
  "Maharaja|2024|tamil": {
   "title": "Maharaja",
   "year": 2024,
@@ -5265,6 +6946,34 @@
    "Action",
    "Thriller",
    "Mystery"
+  ]
+ },
+ "Maheshinte Prathikaaram|2016|malayalam": {
+  "title": "Maheshinte Prathikaaram",
+  "year": 2016,
+  "language": "malayalam",
+  "tmdb_id": 381691,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Maheshinte Prathikaaram",
+  "release_date": "2016-02-05",
+  "poster_path": "/hmK9QUWpOaSs1H7tarzlMNqT60H.jpg",
+  "backdrop_path": "/58m1VAHe27SkqRnNdR2rxkqVnWS.jpg",
+  "runtime": 121,
+  "director": [
+   "Dileesh Pothan"
+  ],
+  "cast": [
+   "Fahadh Faasil",
+   "Anusree Nair",
+   "Aparna Balamurali",
+   "Alencier Ley Lopez",
+   "Jaffer Idukki",
+   "Dileesh Pothan"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama"
   ]
  },
  "Mandela|2021|tamil": {
@@ -5352,6 +7061,35 @@
    "Family"
   ]
  },
+ "Manjummel Boys|2024|malayalam": {
+  "title": "Manjummel Boys",
+  "year": 2024,
+  "language": "malayalam",
+  "tmdb_id": 1069945,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Manjummel Boys",
+  "release_date": "2024-02-22",
+  "poster_path": "/bswrtewwthpsh6nABiqKevU4UBI.jpg",
+  "backdrop_path": "/zGsHpuMN412VyzJZZnQeq4lMdjF.jpg",
+  "runtime": 135,
+  "director": [
+   "Chidambaram"
+  ],
+  "cast": [
+   "Soubin Shahir",
+   "Sreenath Bhasi",
+   "Balu Varghese",
+   "Ganapathi S. Poduval",
+   "Lal Jr.",
+   "Deepak Parambol"
+  ],
+  "genres": [
+   "Adventure",
+   "Thriller",
+   "Drama"
+  ]
+ },
  "Manmadhudu|2002|telugu": {
   "title": "Manmadhudu",
   "year": 2002,
@@ -5407,6 +7145,33 @@
    "Thriller",
    "Crime",
    "Mystery",
+   "Drama"
+  ]
+ },
+ "Manthan|1976|hindi": {
+  "title": "Manthan",
+  "year": 1976,
+  "language": "hindi",
+  "tmdb_id": 242826,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Manthan",
+  "release_date": "1976-10-01",
+  "poster_path": "/eg53TVO1gdcl3QFKQOVcfPOMpka.jpg",
+  "backdrop_path": "/yil0bvLs4pX4rw2buPzzwztz4jo.jpg",
+  "runtime": 134,
+  "director": [
+   "Shyam Benegal"
+  ],
+  "cast": [
+   "Girish Karnad",
+   "Smita Patil",
+   "Naseeruddin Shah",
+   "Kulbhushan Kharbanda",
+   "Amrish Puri",
+   "Mohan Agashe"
+  ],
+  "genres": [
    "Drama"
   ]
  },
@@ -5549,6 +7314,34 @@
    "Family"
   ]
  },
+ "Mathilukal|1990|malayalam": {
+  "title": "Mathilukal",
+  "year": 1990,
+  "language": "malayalam",
+  "tmdb_id": 255607,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Mathilukal",
+  "release_date": "1990-05-18",
+  "poster_path": "/gPZDmGkzOvJSRaHK3LF8Fb7kPX.jpg",
+  "backdrop_path": "/qH5csXNM6ji8YaTM139fCHWAorc.jpg",
+  "runtime": 120,
+  "director": [
+   "Adoor Gopalakrishnan"
+  ],
+  "cast": [
+   "Mammootty",
+   "Murali",
+   "Ravi Vallathol",
+   "Thilakan",
+   "Sreenath",
+   "Karamana Janardanan Nair"
+  ],
+  "genres": [
+   "Romance",
+   "Drama"
+  ]
+ },
  "Maya|2015|tamil": {
   "title": "Maya",
   "year": 2015,
@@ -5662,6 +7455,63 @@
    "Comedy"
   ]
  },
+ "Mili|1975|hindi": {
+  "title": "Mili",
+  "year": 1975,
+  "language": "hindi",
+  "tmdb_id": 199798,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Mili",
+  "release_date": "1975-06-20",
+  "poster_path": "/iYklpvGph1FDCmKvVHg3rOzvc5m.jpg",
+  "backdrop_path": "/tJo7fsNhfWVzSH1ztPhrs0iytLH.jpg",
+  "runtime": 115,
+  "director": [
+   "Hrishikesh Mukherjee"
+  ],
+  "cast": [
+   "Amitabh Bachchan",
+   "Jaya Bachchan",
+   "Ashok Kumar",
+   "Usha Kiran",
+   "Shubha Khote",
+   "Suresh Chatwal"
+  ],
+  "genres": [
+   "Romance",
+   "Drama"
+  ]
+ },
+ "Minsara Kanavu|1997|tamil": {
+  "title": "Minsara Kanavu",
+  "year": 1997,
+  "language": "tamil",
+  "tmdb_id": 79328,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Minsara Kanavu",
+  "release_date": "1997-01-14",
+  "poster_path": "/h7a3GSQdt0r1dfQKw9CAkXfEiTk.jpg",
+  "backdrop_path": "/em2X6JSHaioKsRS3StUO3hpbuVg.jpg",
+  "runtime": 145,
+  "director": [
+   "Rajiv Menon"
+  ],
+  "cast": [
+   "Arvind Swamy",
+   "Prabhu Deva",
+   "Kajol",
+   "V. K. Ramasamy",
+   "Girish Karnad",
+   "Nassar"
+  ],
+  "genres": [
+   "Comedy",
+   "Romance",
+   "Drama"
+  ]
+ },
  "Mission Majnu|2023|hindi": {
   "title": "Mission Majnu",
   "year": 2023,
@@ -5715,6 +7565,35 @@
   "genres": [
    "Drama",
    "Family"
+  ]
+ },
+ "Mom|2017|hindi": {
+  "title": "Mom",
+  "year": 2017,
+  "language": "hindi",
+  "tmdb_id": 404604,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Mom",
+  "release_date": "2017-07-07",
+  "poster_path": "/3aZhDbPRMPUZd2mCCeETnxZq1On.jpg",
+  "backdrop_path": "/cCV4rIBtBjSDmAbP1SFaRz7CZV4.jpg",
+  "runtime": 147,
+  "director": [
+   "Ravi Udyawar"
+  ],
+  "cast": [
+   "Sridevi",
+   "Nawazuddin Siddiqui",
+   "Sajal Ali",
+   "Adnan Siddiqui",
+   "Akshaye Khanna",
+   "Adarsh Gourav"
+  ],
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
   ]
  },
  "Moondram Pirai|1982|tamil": {
@@ -5826,6 +7705,63 @@
   "genres": [
    "Comedy",
    "Romance",
+   "Drama"
+  ]
+ },
+ "Mr. India|1987|hindi": {
+  "title": "Mr. India",
+  "year": 1987,
+  "language": "hindi",
+  "tmdb_id": 41903,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Mr. India",
+  "release_date": "1987-05-25",
+  "poster_path": "/x7n1K9xyCwCXyMutVKPre4raJy8.jpg",
+  "backdrop_path": "/uM0yXriGYhPGiqLQF13PFKnlUjX.jpg",
+  "runtime": 179,
+  "director": [
+   "Shekhar Kapur"
+  ],
+  "cast": [
+   "Anil Kapoor",
+   "Sridevi",
+   "Amrish Puri",
+   "Satish Kaushik",
+   "Annu Kapoor",
+   "Sharat Saxena"
+  ],
+  "genres": [
+   "Action",
+   "Science Fiction",
+   "Drama"
+  ]
+ },
+ "Mrityudand|1997|hindi": {
+  "title": "Mrityudand",
+  "year": 1997,
+  "language": "hindi",
+  "tmdb_id": 272565,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Mrityudand",
+  "release_date": "1997-07-11",
+  "poster_path": "/dJzMhRtENu0TJEG7uJGQkSDQSfJ.jpg",
+  "backdrop_path": "/7zl7opLj6xmf81pJd0gpWknb7jx.jpg",
+  "runtime": 150,
+  "director": [
+   "Prakash Jha"
+  ],
+  "cast": [
+   "Madhuri Dixit",
+   "Shabana Azmi",
+   "Ayub Khan",
+   "Shilpa Shirodkar",
+   "Om Puri",
+   "Mohan Agashe"
+  ],
+  "genres": [
+   "Action",
    "Drama"
   ]
  },
@@ -5966,6 +7902,33 @@
    "Drama"
   ]
  },
+ "Mullum Malarum|1978|tamil": {
+  "title": "Mullum Malarum",
+  "year": 1978,
+  "language": "tamil",
+  "tmdb_id": 66319,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Mullum Malarum",
+  "release_date": "1978-08-15",
+  "poster_path": "/ArldlE3LPlACZpzM6WFmfT16S82.jpg",
+  "backdrop_path": "/kYq8IbSg5QUyRUgJXHIU4BYsv4i.jpg",
+  "runtime": 135,
+  "director": [
+   "J. Mahendran"
+  ],
+  "cast": [
+   "Rajinikanth",
+   "Shoba",
+   "Sarath Babu",
+   "Fatafat Jayalakshmi",
+   "Venniradai Moorthy",
+   "Samikannu"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
  "Mumbai Police|2013|malayalam": {
   "title": "Mumbai Police",
   "year": 2013,
@@ -6023,6 +7986,35 @@
    "Comedy",
    "Drama",
    "Romance"
+  ]
+ },
+ "Muthu|1995|tamil": {
+  "title": "Muthu",
+  "year": 1995,
+  "language": "tamil",
+  "tmdb_id": 66247,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Muthu",
+  "release_date": "1995-10-23",
+  "poster_path": "/fespJv8tkg9sWnG0DlB2zjnOpFQ.jpg",
+  "backdrop_path": "/z7GDWAyLbPVJnY9a4wxsqAfYQR9.jpg",
+  "runtime": 165,
+  "director": [
+   "K. S. Ravikumar"
+  ],
+  "cast": [
+   "Rajinikanth",
+   "Meena",
+   "Sarath Babu",
+   "Radha Ravi",
+   "Senthil",
+   "Vadivelu"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Action"
   ]
  },
  "My Name Is Khan|2010|hindi": {
@@ -6106,6 +8098,94 @@
   "genres": [
    "Action",
    "Comedy"
+  ]
+ },
+ "Nagina|1986|hindi": {
+  "title": "Nagina",
+  "year": 1986,
+  "language": "hindi",
+  "tmdb_id": 143889,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Nagina",
+  "release_date": "1986-10-15",
+  "poster_path": "/zzv7ZAwTEDyVgcmbEOZMjqBpG9F.jpg",
+  "backdrop_path": "/5XIrFvk1ovwC2SMxFj0r9BmSCQb.jpg",
+  "runtime": 138,
+  "director": [
+   "Harmesh Malhotra"
+  ],
+  "cast": [
+   "Sridevi",
+   "Rishi Kapoor",
+   "Prem Chopra",
+   "Amrish Puri",
+   "Sushma Seth",
+   "Rupini"
+  ],
+  "genres": [
+   "Romance",
+   "Fantasy",
+   "Action",
+   "Horror",
+   "Mystery"
+  ]
+ },
+ "Namak Haraam|1973|hindi": {
+  "title": "Namak Haraam",
+  "year": 1973,
+  "language": "hindi",
+  "tmdb_id": 160148,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Namak Haraam",
+  "release_date": "1973-11-19",
+  "poster_path": "/bxWROB2onweG7ykCccyVVIf4OGp.jpg",
+  "backdrop_path": "/dZip5p8b7w2nQ0Z7CYfSs3R1DHt.jpg",
+  "runtime": 146,
+  "director": [
+   "Hrishikesh Mukherjee"
+  ],
+  "cast": [
+   "Rajesh Khanna",
+   "Amitabh Bachchan",
+   "Simi Garewal",
+   "Rekha",
+   "Asrani",
+   "A.K. Hangal"
+  ],
+  "genres": [
+   "Drama",
+   "Action"
+  ]
+ },
+ "Nanpakal Nerathu Mayakkam|2023|malayalam": {
+  "title": "Nanpakal Nerathu Mayakkam",
+  "year": 2023,
+  "language": "malayalam",
+  "tmdb_id": 876845,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Nanpakal Nerathu Mayakkam",
+  "release_date": "2023-01-19",
+  "poster_path": "/29lETTae7slJPteKkLt6Rdu5g7y.jpg",
+  "backdrop_path": "/yPu9JixqlAWAYQdZPvtUvjZNvAE.jpg",
+  "runtime": 107,
+  "director": [
+   "Lijo Jose Pellissery"
+  ],
+  "cast": [
+   "Mammootty",
+   "Ramya Suvi",
+   "Ramya Pandian",
+   "Ashokan",
+   "'Poo' Ram",
+   "Devaki"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Fantasy"
   ]
  },
  "Natpe Thunai|2019|tamil": {
@@ -6217,6 +8297,88 @@
   "genres": [
    "Drama",
    "Crime"
+  ]
+ },
+ "Nayak|1966|bengali": {
+  "title": "Nayak",
+  "year": 1966,
+  "language": "bengali",
+  "tmdb_id": 112999,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "The Hero",
+  "release_date": "1966-05-06",
+  "poster_path": "/fXWxCRJwmw3NQYRpQHvwsrzaqfU.jpg",
+  "backdrop_path": "/55hrsQbqKh6yYTKthEQRBSBbW15.jpg",
+  "runtime": 118,
+  "director": [
+   "Satyajit Ray"
+  ],
+  "cast": [
+   "Uttam Kumar",
+   "Sharmila Tagore",
+   "Bireswar Sen",
+   "Kamu Mukherjee",
+   "Susmita Mukherjee",
+   "Jamuna Sinha"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
+ "Nayattu|2021|malayalam": {
+  "title": "Nayattu",
+  "year": 2021,
+  "language": "malayalam",
+  "tmdb_id": 753946,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Nayattu",
+  "release_date": "2021-04-08",
+  "poster_path": "/t1BC6XuqEGAAH0AAWXko0LUle1A.jpg",
+  "backdrop_path": "/qoQlyVqDiKTHMvjDUrA1m3m6QJ0.jpg",
+  "runtime": 124,
+  "director": [
+   "Martin Prakkat"
+  ],
+  "cast": [
+   "Kunchacko Boban",
+   "Joju George",
+   "Nimisha Sajayan",
+   "Jaffer Idukki",
+   "Yama Gilgamesh",
+   "Anil Nedumangad"
+  ],
+  "genres": [
+   "Thriller",
+   "Drama"
+  ]
+ },
+ "New Delhi|1987|malayalam": {
+  "title": "New Delhi",
+  "year": 1987,
+  "language": "malayalam",
+  "tmdb_id": 277992,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "New Delhi",
+  "release_date": "1987-06-24",
+  "poster_path": "/kLlqnlmYZHY8YxzQ4A1573uC0tW.jpg",
+  "backdrop_path": null,
+  "runtime": 143,
+  "director": [
+   "Joshiy"
+  ],
+  "cast": [
+   "Mammootty",
+   "Sumalatha",
+   "Urvashi",
+   "Suresh Gopi",
+   "Thyagarajan",
+   "Vijayaraghavan"
+  ],
+  "genres": [
+   "Thriller"
   ]
  },
  "Newton|2017|hindi": {
@@ -6476,6 +8638,63 @@
    "Drama"
   ]
  },
+ "Oru Vadakkan Veeragatha|1989|malayalam": {
+  "title": "Oru Vadakkan Veeragatha",
+  "year": 1989,
+  "language": "malayalam",
+  "tmdb_id": 151662,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Oru Vadakkan Veeragatha",
+  "release_date": "1989-04-14",
+  "poster_path": "/zAHyfIpg9dLCfxCtZYTUyUjoCLb.jpg",
+  "backdrop_path": "/4xaZvC6vgor1tm2zJ73C0abgIFW.jpg",
+  "runtime": 168,
+  "director": [
+   "T Hariharan"
+  ],
+  "cast": [
+   "Mammootty",
+   "Balan K Nair",
+   "Madhavi",
+   "Suresh Gopi",
+   "Captain Raju",
+   "Geetha"
+  ],
+  "genres": [
+   "Drama",
+   "Action"
+  ]
+ },
+ "PK|2014|hindi": {
+  "title": "PK",
+  "year": 2014,
+  "language": "hindi",
+  "tmdb_id": 297222,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "PK",
+  "release_date": "2014-12-18",
+  "poster_path": "/z2x2Y4tncefsIU7h82gmUM5vnBJ.jpg",
+  "backdrop_path": "/gxfvtq5eYiClS2X7hxAAPBNrbWA.jpg",
+  "runtime": 153,
+  "director": [
+   "Rajkumar Hirani"
+  ],
+  "cast": [
+   "Aamir Khan",
+   "Anushka Sharma",
+   "Saurabh Shukla",
+   "Boman Irani",
+   "Sushant Singh Rajput",
+   "Sanjay Dutt"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Science Fiction"
+  ]
+ },
  "Paan Singh Tomar|2012|hindi": {
   "title": "Paan Singh Tomar",
   "year": 2012,
@@ -6502,6 +8721,34 @@
   "genres": [
    "Crime",
    "Drama"
+  ]
+ },
+ "Padayappa|1999|tamil": {
+  "title": "Padayappa",
+  "year": 1999,
+  "language": "tamil",
+  "tmdb_id": 47940,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Padayappa",
+  "release_date": "1999-04-10",
+  "poster_path": "/8PSYF0AtpLbSlTDneCUo7zP4qL1.jpg",
+  "backdrop_path": "/c4GW20T51X7xxBlCuJPSzxXuLTp.jpg",
+  "runtime": 172,
+  "director": [
+   "K. S. Ravikumar"
+  ],
+  "cast": [
+   "Sivaji Ganesan",
+   "Rajinikanth",
+   "Ramya Krishnan",
+   "Soundarya",
+   "Lakshmi",
+   "Sithara"
+  ],
+  "genres": [
+   "Drama",
+   "Action"
   ]
  },
  "Padosan|1968|hindi": {
@@ -6705,6 +8952,35 @@
    "Mystery"
   ]
  },
+ "Paruthiveeran|2007|tamil": {
+  "title": "Paruthiveeran",
+  "year": 2007,
+  "language": "tamil",
+  "tmdb_id": 69598,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Paruthiveeran",
+  "release_date": "2007-02-23",
+  "poster_path": "/otDs2Cfi2MPZ5DmsH7QaN8clEpR.jpg",
+  "backdrop_path": "/AnXOePSXCGC65veq1dkWwitF6H9.jpg",
+  "runtime": 160,
+  "director": [
+   "Ameer"
+  ],
+  "cast": [
+   "Karthi",
+   "Priyamani",
+   "Ponvannan",
+   "Saravanan",
+   "Sujatha Sivakumar",
+   "Ganja Karuppu"
+  ],
+  "genres": [
+   "Drama",
+   "Romance",
+   "Action"
+  ]
+ },
  "Pathaan|2023|hindi": {
   "title": "Pathaan",
   "year": 2023,
@@ -6760,6 +9036,34 @@
   "genres": [
    "Drama",
    "History"
+  ]
+ },
+ "Peepli Live|2010|hindi": {
+  "title": "Peepli Live",
+  "year": 2010,
+  "language": "hindi",
+  "tmdb_id": 44549,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Peepli Live",
+  "release_date": "2010-08-13",
+  "poster_path": "/zJ1e7pmyJ8an6ZxhhjwVNvqHe7t.jpg",
+  "backdrop_path": "/mrF9kujimogn0ltPCX6wxVCpotq.jpg",
+  "runtime": 110,
+  "director": [
+   "Anusha Rizvi"
+  ],
+  "cast": [
+   "Omkar Das Manikpuri",
+   "Raghubir Yadav",
+   "Malaika Shenoy",
+   "Nawazuddin Siddiqui",
+   "Sitaram Panchal",
+   "Shalini Vatsa"
+  ],
+  "genres": [
+   "Drama",
+   "Comedy"
   ]
  },
  "Peranbu|2018|tamil": {
@@ -6933,6 +9237,35 @@
    "Drama"
   ]
  },
+ "Ponniyin Selvan: Part I|2022|tamil": {
+  "title": "Ponniyin Selvan: Part I",
+  "year": 2022,
+  "language": "tamil",
+  "tmdb_id": 660046,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Ponniyin Selvan: Part I",
+  "release_date": "2022-09-30",
+  "poster_path": "/zSNyZUeqDdii0doQ9970E90kCkb.jpg",
+  "backdrop_path": "/nrVpYaBw0kqm2ySiwbxo33LnRkr.jpg",
+  "runtime": 167,
+  "director": [
+   "Mani Ratnam"
+  ],
+  "cast": [
+   "Vikram",
+   "Aishwarya Rai Bachchan",
+   "Ravi Mohan",
+   "Karthi",
+   "Trisha Krishnan",
+   "Jayaram"
+  ],
+  "genres": [
+   "Action",
+   "Adventure",
+   "History"
+  ]
+ },
  "Por Thozhil|2023|tamil": {
   "title": "Por Thozhil",
   "year": 2023,
@@ -6960,6 +9293,34 @@
    "Crime",
    "Thriller",
    "Action"
+  ]
+ },
+ "Pranchiyettan & The Saint|2010|malayalam": {
+  "title": "Pranchiyettan & The Saint",
+  "year": 2010,
+  "language": "malayalam",
+  "tmdb_id": 79897,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Pranchiyettan & The Saint",
+  "release_date": "2010-09-10",
+  "poster_path": "/lUuvRncu2qopplvguE7IdXVbU9R.jpg",
+  "backdrop_path": "/mekK9e3Qh3cvEuosDtUjkMm5z6t.jpg",
+  "runtime": 147,
+  "director": [
+   "Ranjith"
+  ],
+  "cast": [
+   "Mammootty",
+   "Innocent",
+   "Ganapathi S. Poduval",
+   "Priyamani",
+   "Sasi Kalinga",
+   "Siddique"
+  ],
+  "genres": [
+   "Comedy",
+   "Family"
   ]
  },
  "Prasthanam|2010|telugu": {
@@ -7076,6 +9437,36 @@
    "Crime"
   ]
  },
+ "Pukar|2000|hindi": {
+  "title": "Pukar",
+  "year": 2000,
+  "language": "hindi",
+  "tmdb_id": 41381,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Pukar",
+  "release_date": "2000-02-04",
+  "poster_path": "/6CYvGwb1hmIQcBWjfpec599v7X4.jpg",
+  "backdrop_path": "/vlZrenRAefRLjukTerw1rXbwcjm.jpg",
+  "runtime": 165,
+  "director": [
+   "Rajkumar Santoshi"
+  ],
+  "cast": [
+   "Anil Kapoor",
+   "Madhuri Dixit",
+   "Danny Denzongpa",
+   "Namrata Shirodkar",
+   "Sudhir Joshi",
+   "Farida Jalal"
+  ],
+  "genres": [
+   "Action",
+   "Drama",
+   "Thriller",
+   "Romance"
+  ]
+ },
  "Punjabi House|1998|malayalam": {
   "title": "Punjabi House",
   "year": 1998,
@@ -7132,6 +9523,34 @@
   "genres": [
    "Comedy",
    "Drama",
+   "Romance"
+  ]
+ },
+ "Pyaar To Hona Hi Tha|1998|hindi": {
+  "title": "Pyaar To Hona Hi Tha",
+  "year": 1998,
+  "language": "hindi",
+  "tmdb_id": 60397,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Pyaar To Hona Hi Tha",
+  "release_date": "1998-07-15",
+  "poster_path": "/7AxLqNWoZIzvqdNAyb62JwDHr4W.jpg",
+  "backdrop_path": "/hk6wswC5CCH4h7l84TMYouSb7Kr.jpg",
+  "runtime": 156,
+  "director": [
+   "Anees Bazmee"
+  ],
+  "cast": [
+   "Ajay Devgn",
+   "Kajol",
+   "Kashmera Shah",
+   "Om Puri",
+   "Tiku Talsania",
+   "Reema Lagoo"
+  ],
+  "genres": [
+   "Comedy",
    "Romance"
   ]
  },
@@ -7363,6 +9782,34 @@
    "Romance"
   ]
  },
+ "Raincoat|2004|hindi": {
+  "title": "Raincoat",
+  "year": 2004,
+  "language": "hindi",
+  "tmdb_id": 41252,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Raincoat",
+  "release_date": "2004-12-24",
+  "poster_path": "/doz7H7x8MA7NBJdlqg8P0xCeK6R.jpg",
+  "backdrop_path": "/wATxrmSllujUHc67YJV5Daql1Aq.jpg",
+  "runtime": 120,
+  "director": [
+   "Rituparno Ghosh"
+  ],
+  "cast": [
+   "Aishwarya Rai Bachchan",
+   "Ajay Devgn",
+   "Annu Kapoor",
+   "Mouli Ganguly",
+   "Pradip Adhikari",
+   "Kailash Koppikar"
+  ],
+  "genres": [
+   "Drama",
+   "Romance"
+  ]
+ },
  "Rakta Charitra|2010|telugu": {
   "title": "Rakta Charitra",
   "year": 2010,
@@ -7506,6 +9953,62 @@
    "Comedy",
    "Drama",
    "History",
+   "Romance"
+  ]
+ },
+ "Rangasthalam|2018|telugu": {
+  "title": "Rangasthalam",
+  "year": 2018,
+  "language": "telugu",
+  "tmdb_id": 461126,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Rangasthalam",
+  "release_date": "2018-03-29",
+  "poster_path": "/yiEzDgBBFC25Zd6z0r7sMngn5vr.jpg",
+  "backdrop_path": "/6JdOkSgd8wkAQbT6Ncib4DrnyiS.jpg",
+  "runtime": 179,
+  "director": [
+   "Sukumar"
+  ],
+  "cast": [
+   "Ram Charan",
+   "Aadhi Pinisetty",
+   "Samantha Ruth Prabhu",
+   "Jagapati Babu",
+   "Prakash Raj",
+   "Anasuya Bharadwaj"
+  ],
+  "genres": [
+   "Action",
+   "Drama"
+  ]
+ },
+ "Rangeela|1995|hindi": {
+  "title": "Rangeela",
+  "year": 1995,
+  "language": "hindi",
+  "tmdb_id": 21570,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Rangeela",
+  "release_date": "1995-09-08",
+  "poster_path": "/tUGVpmgWhsg9rZCDNSUW7MJWSKf.jpg",
+  "backdrop_path": "/na4Wmp6FBtA0ZM55daq2c7RzILp.jpg",
+  "runtime": 175,
+  "director": [
+   "Ram Gopal Varma"
+  ],
+  "cast": [
+   "Urmila Matondkar",
+   "Aamir Khan",
+   "Jackie Shroff",
+   "Gulshan Grover",
+   "Avtar Gill",
+   "Reema Lagoo"
+  ],
+  "genres": [
+   "Drama",
    "Romance"
   ]
  },
@@ -7733,6 +10236,34 @@
   "genres": [
    "Romance",
    "Drama"
+  ]
+ },
+ "Sadma|1983|hindi": {
+  "title": "Sadma",
+  "year": 1983,
+  "language": "hindi",
+  "tmdb_id": 54357,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Sadma",
+  "release_date": "1983-07-08",
+  "poster_path": "/5XJpcUUM3uN2QyGJowL1awY4mTX.jpg",
+  "backdrop_path": "/nAHVbVYr2ZziJVXvlcNi7FOg3d3.jpg",
+  "runtime": 141,
+  "director": [
+   "Balu Mahendra"
+  ],
+  "cast": [
+   "Kamal Haasan",
+   "Sridevi",
+   "Silk Smitha",
+   "Gulshan Grover",
+   "Kanwarjeet Paintal",
+   "Arvind Deshpande"
+  ],
+  "genres": [
+   "Drama",
+   "Romance"
   ]
  },
  "Sagara Sangamam|1983|telugu": {
@@ -7963,6 +10494,34 @@
    "Drama"
   ]
  },
+ "Sarfarosh|1999|hindi": {
+  "title": "Sarfarosh",
+  "year": 1999,
+  "language": "hindi",
+  "tmdb_id": 31524,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Sarfarosh",
+  "release_date": "1999-04-30",
+  "poster_path": "/uO8QoA7LS1Q2nr6iK7PSz7xR1um.jpg",
+  "backdrop_path": "/zQwmXzP0isT4qAKVu47X4HrSecA.jpg",
+  "runtime": 174,
+  "director": [
+   "John Mathew Matthan"
+  ],
+  "cast": [
+   "Aamir Khan",
+   "Naseeruddin Shah",
+   "Sonali Bendre",
+   "Mukesh Rishi",
+   "Akash Khurana",
+   "Smita Jaykar"
+  ],
+  "genres": [
+   "Action",
+   "Drama"
+  ]
+ },
  "Sarkar|2005|hindi": {
   "title": "Sarkar",
   "year": 2005,
@@ -8046,6 +10605,33 @@
   ],
   "genres": [
    "Comedy",
+   "Drama"
+  ]
+ },
+ "Satyakam|1969|hindi": {
+  "title": "Satyakam",
+  "year": 1969,
+  "language": "hindi",
+  "tmdb_id": 48930,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Satyakam",
+  "release_date": "1969-01-02",
+  "poster_path": "/m2H46TuVZ8vdIK9dexqfUJEkQxF.jpg",
+  "backdrop_path": "/8u5zCu67Re0STnno3GPQx0cA9Xh.jpg",
+  "runtime": 175,
+  "director": [
+   "Hrishikesh Mukherjee"
+  ],
+  "cast": [
+   "Dharmendra",
+   "Sharmila Tagore",
+   "Ashok Kumar",
+   "Sanjeev Kumar",
+   "Rabi Ghosh",
+   "Sarika"
+  ],
+  "genres": [
    "Drama"
   ]
  },
@@ -8133,6 +10719,33 @@
    "Thriller",
    "Crime",
    "Mystery"
+  ]
+ },
+ "Shatranj Ke Khilari|1977|hindi": {
+  "title": "Shatranj Ke Khilari",
+  "year": 1977,
+  "language": "hindi",
+  "tmdb_id": 80556,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "The Chess Players",
+  "release_date": "1977-10-02",
+  "poster_path": "/vP5gBD45qi61jpjYo6GAIQ1y8SA.jpg",
+  "backdrop_path": "/cmWX4yGhcr0VKIHsrnYU0F9Ac4V.jpg",
+  "runtime": 129,
+  "director": [
+   "Satyajit Ray"
+  ],
+  "cast": [
+   "Sanjeev Kumar",
+   "Saeed Jaffrey",
+   "Amjad Khan",
+   "Shabana Azmi",
+   "Farida Jalal",
+   "Veena"
+  ],
+  "genres": [
+   "Drama"
   ]
  },
  "Shershaah|2021|hindi": {
@@ -8246,6 +10859,61 @@
   ],
   "genres": [
    "Drama"
+  ]
+ },
+ "Sivaji: The Boss|2007|tamil": {
+  "title": "Sivaji: The Boss",
+  "year": 2007,
+  "language": "tamil",
+  "tmdb_id": 24049,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Sivaji: The Boss",
+  "release_date": "2007-06-08",
+  "poster_path": "/t5oPb8q91gdClkyJG2hxyebEglv.jpg",
+  "backdrop_path": "/vpVF5tPI5v7h9knuwnwpPSaRToW.jpg",
+  "runtime": 189,
+  "director": [
+   "Shankar"
+  ],
+  "cast": [
+   "Rajinikanth",
+   "Vivek",
+   "Suman",
+   "Shriya Saran",
+   "Manivannan",
+   "Vadivukarasi"
+  ],
+  "genres": [
+   "Action",
+   "Drama"
+  ]
+ },
+ "Sonar Kella|1974|bengali": {
+  "title": "Sonar Kella",
+  "year": 1974,
+  "language": "bengali",
+  "tmdb_id": 164990,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "The Golden Fortress",
+  "release_date": "1974-12-27",
+  "poster_path": "/8OP0YahUZTyJV6OuSm17QgCWcKp.jpg",
+  "backdrop_path": "/tkDruUs0xEXkRjl747kWuQLU9xk.jpg",
+  "runtime": 135,
+  "director": [
+   "Satyajit Ray"
+  ],
+  "cast": [
+   "Soumitra Chatterjee",
+   "Santosh Dutta",
+   "Siddhartha Chatterjee",
+   "Kushal Chakraborty",
+   "Shailen Mukherjee",
+   "Ajoy Bandyopadhyay"
+  ],
+  "genres": [
+   "Mystery"
   ]
  },
  "Sonchiriya|2019|hindi": {
@@ -8530,6 +11198,62 @@
    "Romance"
   ]
  },
+ "Taare Zameen Par|2007|hindi": {
+  "title": "Taare Zameen Par",
+  "year": 2007,
+  "language": "hindi",
+  "tmdb_id": 7508,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Like Stars on Earth",
+  "release_date": "2007-12-20",
+  "poster_path": "/puHRt6Raovm5ujGCdwLWvRv4NHU.jpg",
+  "backdrop_path": "/bPwdy3zaNnMdZ22u0WCcYu0xxgt.jpg",
+  "runtime": 162,
+  "director": [
+   "Aamir Khan"
+  ],
+  "cast": [
+   "Darsheel Safary",
+   "Aamir Khan",
+   "Tisca Chopra",
+   "Vipin Sharma",
+   "Tanay Chheda",
+   "Sachet Engineer"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
+ "Take Off|2017|malayalam": {
+  "title": "Take Off",
+  "year": 2017,
+  "language": "malayalam",
+  "tmdb_id": 430521,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Take Off",
+  "release_date": "2017-03-24",
+  "poster_path": "/t8Sp0gyC0dLdzrHoZ4Knh78p5GE.jpg",
+  "backdrop_path": "/dTSrcKddv7O4BRZyQYxMvWa2JZj.jpg",
+  "runtime": 139,
+  "director": [
+   "Mahesh Narayanan"
+  ],
+  "cast": [
+   "Kunchacko Boban",
+   "Parvathy Thiruvothu",
+   "Fahadh Faasil",
+   "Divya Prabha",
+   "Prakash Belawadi",
+   "Eric Zachariah"
+  ],
+  "genres": [
+   "Drama",
+   "Thriller",
+   "War"
+  ]
+ },
  "Talaash|2012|hindi": {
   "title": "Talaash",
   "year": 2012,
@@ -8586,6 +11310,62 @@
    "Thriller",
    "Drama",
    "Mystery"
+  ]
+ },
+ "Tanhaji: The Unsung Warrior|2020|hindi": {
+  "title": "Tanhaji: The Unsung Warrior",
+  "year": 2020,
+  "language": "hindi",
+  "tmdb_id": 584850,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Tanhaji: The Unsung Warrior",
+  "release_date": "2020-01-10",
+  "poster_path": "/fZhgcUVwV7ocglL5XDq4ygsfXqD.jpg",
+  "backdrop_path": "/tLdcFrsniNWrGCwkwcRcH79WAVh.jpg",
+  "runtime": 135,
+  "director": [
+   "Om Raut"
+  ],
+  "cast": [
+   "Ajay Devgn",
+   "Saif Ali Khan",
+   "Kajol",
+   "Sharad Kelkar",
+   "Reyhna Malhotra",
+   "Luke Kenny"
+  ],
+  "genres": [
+   "Action",
+   "Drama",
+   "History"
+  ]
+ },
+ "Tezaab|1988|hindi": {
+  "title": "Tezaab",
+  "year": 1988,
+  "language": "hindi",
+  "tmdb_id": 61271,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Tezaab",
+  "release_date": "1988-11-11",
+  "poster_path": "/6AQ0dIsxNKGlFlV4zhCdS9pp6Ij.jpg",
+  "backdrop_path": "/opbsQApZHcXl6R2swKZC3sHJYXA.jpg",
+  "runtime": 174,
+  "director": [
+   "N. Chandra"
+  ],
+  "cast": [
+   "Anil Kapoor",
+   "Madhuri Dixit",
+   "Chunky Panday",
+   "Anupam Kher",
+   "Kiran Kumar",
+   "Suparna Anand"
+  ],
+  "genres": [
+   "Drama"
   ]
  },
  "Thadam|2019|tamil": {
@@ -8668,6 +11448,33 @@
    "Rohini",
    "Padmapriya Janakiraman",
    "Lizzie Antony"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
+ "Thanmathra|2005|malayalam": {
+  "title": "Thanmathra",
+  "year": 2005,
+  "language": "malayalam",
+  "tmdb_id": 81168,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Thanmathra",
+  "release_date": "2005-12-16",
+  "poster_path": "/v8Z4PlXRvhc56LFVHvq5nMBLjAS.jpg",
+  "backdrop_path": "/kr21ymqbnQsU6a6BpjQ4RgASMIW.jpg",
+  "runtime": 160,
+  "director": [
+   "Blessy"
+  ],
+  "cast": [
+   "Mohanlal",
+   "Meera Vasudevan",
+   "Arjun Lal",
+   "Nedumudi Venu",
+   "Jagathy Sreekumar",
+   "Seetha"
   ],
   "genres": [
    "Drama"
@@ -8788,6 +11595,60 @@
    "Romance"
   ]
  },
+ "The World of Apu|1959|bengali": {
+  "title": "The World of Apu",
+  "year": 1959,
+  "language": "bengali",
+  "tmdb_id": 896,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "The World of Apu",
+  "release_date": "1959-05-01",
+  "poster_path": "/6Tz1Q69o2n3Zwb0ZffzPL0nFt2T.jpg",
+  "backdrop_path": "/d3RW7jRsBCHfC9QZaUF9FpzJrh8.jpg",
+  "runtime": 107,
+  "director": [
+   "Satyajit Ray"
+  ],
+  "cast": [
+   "Soumitra Chatterjee",
+   "Sharmila Tagore",
+   "Alok Chakravarty",
+   "Swapan Mukherjee",
+   "Sefalika Devi",
+   "Dhiresh Majumdar"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
+ "Thevar Magan|1992|tamil": {
+  "title": "Thevar Magan",
+  "year": 1992,
+  "language": "tamil",
+  "tmdb_id": 66362,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Thevar Magan",
+  "release_date": "1992-10-25",
+  "poster_path": "/wL6DTw3fNDXFnWRdZyvJWpGQaeY.jpg",
+  "backdrop_path": "/gUJ3sZKLySRxUlvId3j0NKHh5G8.jpg",
+  "runtime": 160,
+  "director": [
+   "Bharathan"
+  ],
+  "cast": [
+   "Kamal Haasan",
+   "Sivaji Ganesan",
+   "Nassar",
+   "Revathi",
+   "Gautami Tadimalla",
+   "Kallapart Natarajan"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
  "Thillu Mullu|1981|tamil": {
   "title": "Thillu Mullu",
   "year": 1981,
@@ -8816,6 +11677,34 @@
    "Romance"
   ]
  },
+ "Thithi|2016|kannada": {
+  "title": "Thithi",
+  "year": 2016,
+  "language": "kannada",
+  "tmdb_id": 355786,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Thithi",
+  "release_date": "2016-05-06",
+  "poster_path": "/7M5LZMjTiDay94bfY8no8UL2qzM.jpg",
+  "backdrop_path": "/aRV1oCudtxTvqzSIuw1dI9ZxZ0H.jpg",
+  "runtime": 123,
+  "director": [
+   "Raam Reddy"
+  ],
+  "cast": [
+   "Singri Gowda",
+   "Channe Gowda",
+   "Thamme Gowda",
+   "Abhishek H N",
+   "Pooja S M",
+   "Shanthamma"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama"
+  ]
+ },
  "Thondimuthalum Driksakshiyum|2017|malayalam": {
   "title": "Thondimuthalum Driksakshiyum",
   "year": 2017,
@@ -8841,6 +11730,63 @@
   ],
   "genres": [
    "Comedy",
+   "Drama",
+   "Thriller"
+  ]
+ },
+ "Thoovanathumbikal|1987|malayalam": {
+  "title": "Thoovanathumbikal",
+  "year": 1987,
+  "language": "malayalam",
+  "tmdb_id": 210492,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Thoovanathumbikal",
+  "release_date": "1987-01-03",
+  "poster_path": "/oErJKCcv93enXavRSdQOLtcl3s.jpg",
+  "backdrop_path": "/hEo94T3jCtAQMUBOedHHIWfj29G.jpg",
+  "runtime": 151,
+  "director": [
+   "P. Padmarajan"
+  ],
+  "cast": [
+   "Mohanlal",
+   "Sumalatha",
+   "Parvathi",
+   "Ashokan",
+   "Babu Namboothiri",
+   "Sreenath"
+  ],
+  "genres": [
+   "Drama",
+   "Romance"
+  ]
+ },
+ "Thudarum|2025|malayalam": {
+  "title": "Thudarum",
+  "year": 2025,
+  "language": "malayalam",
+  "tmdb_id": 1261125,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Thudarum",
+  "release_date": "2025-04-23",
+  "poster_path": "/uOTDBabtxHA6szYKQNQe9Y7rFlv.jpg",
+  "backdrop_path": "/q6tHgBlYpesjUL9NumNoGpePaGT.jpg",
+  "runtime": 164,
+  "director": [
+   "Tharun Moorthy"
+  ],
+  "cast": [
+   "Mohanlal",
+   "Shobana",
+   "Prakash Varma",
+   "Maniyanpilla Raju",
+   "Farhaan Faasil",
+   "Binu Pappu"
+  ],
+  "genres": [
+   "Action",
    "Drama",
    "Thriller"
   ]
@@ -8927,6 +11873,33 @@
   "genres": [
    "Romance",
    "Comedy"
+  ]
+ },
+ "Traffic|2011|malayalam": {
+  "title": "Traffic",
+  "year": 2011,
+  "language": "malayalam",
+  "tmdb_id": 142948,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Traffic",
+  "release_date": "2011-01-07",
+  "poster_path": "/3ficNeBPB03vUZ9N7okWftKpyr9.jpg",
+  "backdrop_path": "/legXlaonlFs8WSC5M7Kl7Us3uJx.jpg",
+  "runtime": 122,
+  "director": [
+   "Rajesh Pillai"
+  ],
+  "cast": [
+   "Sreenivasan",
+   "Kunchacko Boban",
+   "Rahman",
+   "Anoop Menon",
+   "Asif Ali",
+   "Vineeth Sreenivasan"
+  ],
+  "genres": [
+   "Thriller"
   ]
  },
  "Tumbbad|2018|hindi": {
@@ -9157,6 +12130,35 @@
    "Drama"
   ]
  },
+ "Vada Chennai|2018|tamil": {
+  "title": "Vada Chennai",
+  "year": 2018,
+  "language": "tamil",
+  "tmdb_id": 410331,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Vada Chennai",
+  "release_date": "2018-10-17",
+  "poster_path": "/tl3WcNY41um1OOsjr3z6eqK31yN.jpg",
+  "backdrop_path": "/wSdXGpSmQBoPXtYRZsafUSGKC8N.jpg",
+  "runtime": 166,
+  "director": [
+   "Vetrimaaran"
+  ],
+  "cast": [
+   "Dhanush",
+   "Andrea Jeremiah",
+   "Ameer",
+   "Aishwarya Rajesh",
+   "Samuthirakani",
+   "Daniel Balaji"
+  ],
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ]
+ },
  "Vallinam|2014|tamil": {
   "title": "Vallinam",
   "year": 2014,
@@ -9182,6 +12184,33 @@
   ],
   "genres": [
    "Action",
+   "Drama"
+  ]
+ },
+ "Vanaprastham|1999|malayalam": {
+  "title": "Vanaprastham",
+  "year": 1999,
+  "language": "malayalam",
+  "tmdb_id": 207649,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Vanaprastham",
+  "release_date": "1999-05-13",
+  "poster_path": "/mj9PWZDB3fhyRfeckdAatYwnQ7P.jpg",
+  "backdrop_path": "/fbdgaXlMGmKc1ROdpm1b9WFjySs.jpg",
+  "runtime": 119,
+  "director": [
+   "Shaji N. Karun"
+  ],
+  "cast": [
+   "Mohanlal",
+   "Suhasini Maniratnam",
+   "Kalamandalam Gopi",
+   "Cuckoo Parameswaran",
+   "Mattannoor Sankarankutty",
+   "Venmani Haridas"
+  ],
+  "genres": [
    "Drama"
   ]
  },
@@ -9242,6 +12271,91 @@
    "Romance"
   ]
  },
+ "Vidheyan|1994|malayalam": {
+  "title": "Vidheyan",
+  "year": 1994,
+  "language": "malayalam",
+  "tmdb_id": 256212,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Vidheyan",
+  "release_date": "1994-01-27",
+  "poster_path": "/joWXgPgCi6y172IxcYaowO6zAIo.jpg",
+  "backdrop_path": "/hnv93Trwxip51M3F6vp2l1BKJFy.jpg",
+  "runtime": 112,
+  "director": [
+   "Adoor Gopalakrishnan"
+  ],
+  "cast": [
+   "M R Gopakumar",
+   "Mammootty",
+   "Sabitha Anand",
+   "Tanvi Azmi",
+   "Babu Namboothiri",
+   "K. P. A. C. Azeez"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
+ "Viduthalai: Part II|2024|tamil": {
+  "title": "Viduthalai: Part II",
+  "year": 2024,
+  "language": "tamil",
+  "tmdb_id": 1020354,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Viduthalai: Part II",
+  "release_date": "2024-12-20",
+  "poster_path": "/l2LVYzhCuwfPfN80v6lic55DIAc.jpg",
+  "backdrop_path": "/223v5btruh9KfS0m4eVj9BnEWBn.jpg",
+  "runtime": 172,
+  "director": [
+   "Vetrimaaran"
+  ],
+  "cast": [
+   "Vijay Sethupathi",
+   "Soori",
+   "Manju Warrier",
+   "Kishore",
+   "Bhavani Sre",
+   "Gautham Vasudev Menon"
+  ],
+  "genres": [
+   "Action",
+   "Thriller",
+   "Drama"
+  ]
+ },
+ "Viduthalai: Part I|2023|tamil": {
+  "title": "Viduthalai: Part I",
+  "year": 2023,
+  "language": "tamil",
+  "tmdb_id": 786345,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Viduthalai: Part I",
+  "release_date": "2023-03-30",
+  "poster_path": "/oTxPji8PY3PL0SK9e4mkt2laJKg.jpg",
+  "backdrop_path": "/zHcOppWpmIfbmbuvF98xTnqf4jk.jpg",
+  "runtime": 146,
+  "director": [
+   "Vetrimaaran"
+  ],
+  "cast": [
+   "Soori",
+   "Bhavani Sre",
+   "Chetan",
+   "Gautham Vasudev Menon",
+   "Rajiv Menon",
+   "Ilavarasu"
+  ],
+  "genres": [
+   "Action",
+   "Thriller",
+   "Drama"
+  ]
+ },
  "Vijeta|1982|hindi": {
   "title": "Vijeta",
   "year": 1982,
@@ -9298,6 +12412,33 @@
    "Thriller"
   ]
  },
+ "Village Rockstars|2018|assamese": {
+  "title": "Village Rockstars",
+  "year": 2018,
+  "language": "assamese",
+  "tmdb_id": 473320,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Village Rockstars",
+  "release_date": "2018-10-28",
+  "poster_path": "/kUMHHbNTBTvB7twXTibDlwPWE9F.jpg",
+  "backdrop_path": "/p43XCRS8Bvdfk36hl7q8cxLhas9.jpg",
+  "runtime": 87,
+  "director": [
+   "Rima Das"
+  ],
+  "cast": [
+   "Bhanita Das",
+   "Basanti Das",
+   "Manabendra Das",
+   "Boloram Das",
+   "Rinku Das",
+   "Bishnu Kalita"
+  ],
+  "genres": [
+   "Drama"
+  ]
+ },
  "Vinnaithaandi Varuvaayaa|2010|tamil": {
   "title": "Vinnaithaandi Varuvaayaa",
   "year": 2010,
@@ -9324,6 +12465,34 @@
   "genres": [
    "Drama",
    "Romance"
+  ]
+ },
+ "Virumaandi|2004|tamil": {
+  "title": "Virumaandi",
+  "year": 2004,
+  "language": "tamil",
+  "tmdb_id": 66340,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Virumaandi",
+  "release_date": "2004-01-14",
+  "poster_path": "/iV24YxRf7JohgzhK7jw9CpSNFaX.jpg",
+  "backdrop_path": "/9bFOkZPI0Qf2rCKqc83ugJZuCwd.jpg",
+  "runtime": 175,
+  "director": [
+   "Kamal Haasan"
+  ],
+  "cast": [
+   "Kamal Haasan",
+   "Pasupathy",
+   "Napoleon",
+   "Abhirami",
+   "Rohini",
+   "Nassar"
+  ],
+  "genres": [
+   "Drama",
+   "Action"
   ]
  },
  "Virupaksha|2023|telugu": {
@@ -9353,6 +12522,35 @@
    "Horror",
    "Mystery",
    "Thriller"
+  ]
+ },
+ "Visaranai|2016|tamil": {
+  "title": "Visaranai",
+  "year": 2016,
+  "language": "tamil",
+  "tmdb_id": 372226,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Visaranai",
+  "release_date": "2016-02-04",
+  "poster_path": "/3Mkx7h2NqMHFKezc0uuZUxqeiwD.jpg",
+  "backdrop_path": "/oqHhm3GPIPVw4Pip2TgREJ9WmlA.jpg",
+  "runtime": 118,
+  "director": [
+   "Vetrimaaran"
+  ],
+  "cast": [
+   "V R Dinesh",
+   "Samuthirakani",
+   "Anandhi",
+   "Aadukalam Murugadoss",
+   "Kishore",
+   "Misha Ghoshal"
+  ],
+  "genres": [
+   "Thriller",
+   "Crime",
+   "Drama"
   ]
  },
  "Vishwaroopam|2013|tamil": {
@@ -9467,6 +12665,36 @@
   "genres": [
    "Drama",
    "Crime"
+  ]
+ },
+ "Zanjeer|1973|hindi": {
+  "title": "Zanjeer",
+  "year": 1973,
+  "language": "hindi",
+  "tmdb_id": 103236,
+  "match": "pinned",
+  "fetched_at": "2026-12-05",
+  "tmdb_title": "Zanjeer",
+  "release_date": "1973-05-11",
+  "poster_path": "/durMAVvVETtevu1EDv3VIcNs7gO.jpg",
+  "backdrop_path": "/ml7DVvcqByPTLZew8pQZ556Epzm.jpg",
+  "runtime": 146,
+  "director": [
+   "Prakash Mehra"
+  ],
+  "cast": [
+   "Amitabh Bachchan",
+   "Jaya Bachchan",
+   "Pran",
+   "Om Prakash",
+   "Ajit Khan",
+   "Bindu"
+  ],
+  "genres": [
+   "Action",
+   "Drama",
+   "Crime",
+   "Thriller"
   ]
  }
 }

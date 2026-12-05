@@ -1,10 +1,82 @@
 {
  "slug": "best-of-vetrimaaran",
  "title": "The Best of Vetrimaaran",
- "description": "Tamil cinema's most uncompromising director — his films, ranked.",
+ "description": "Tamil cinema's most uncompromising director — his films, in order of release.",
  "category": "director",
- "count": 0,
- "updated_at": "2026-08-07",
+ "count": 7,
+ "updated_at": "2026-12-05",
  "intro": "Vetrimaaran doesn't make comfortable films. That's the point.",
- "entries": []
+ "entries": [
+  {
+   "rank": 1,
+   "film": {
+    "title": "Polladhavan",
+    "year": 2007,
+    "language": "tamil",
+    "tmdb_id": 69516,
+    "color": null
+   }
+  },
+  {
+   "rank": 2,
+   "film": {
+    "title": "Aadukalam",
+    "year": 2011,
+    "language": "tamil",
+    "tmdb_id": 68016,
+    "color": null
+   }
+  },
+  {
+   "rank": 3,
+   "film": {
+    "title": "Visaranai",
+    "year": 2016,
+    "language": "tamil",
+    "tmdb_id": 372226,
+    "color": null
+   }
+  },
+  {
+   "rank": 4,
+   "film": {
+    "title": "Vada Chennai",
+    "year": 2018,
+    "language": "tamil",
+    "tmdb_id": 410331,
+    "color": null
+   }
+  },
+  {
+   "rank": 5,
+   "film": {
+    "title": "Asuran",
+    "year": 2019,
+    "language": "tamil",
+    "tmdb_id": 576928,
+    "color": null
+   }
+  },
+  {
+   "rank": 6,
+   "film": {
+    "title": "Viduthalai: Part I",
+    "year": 2023,
+    "language": "tamil",
+    "tmdb_id": 786345,
+    "color": null
+   }
+  },
+  {
+   "rank": 7,
+   "film": {
+    "title": "Viduthalai: Part II",
+    "year": 2024,
+    "language": "tamil",
+    "tmdb_id": 1020354,
+    "color": null
+   }
+  }
+ ],
+ "ranked": false
 }

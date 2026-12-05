@@ -3,8 +3,130 @@
  "title": "The Best of Mani Ratnam",
  "description": "From Nayakan to Ponniyin Selvan — the auteur's finest across four decades.",
  "category": "director",
- "count": 0,
- "updated_at": "2026-08-07",
+ "count": 12,
+ "updated_at": "2026-12-05",
  "intro": "Few Indian directors have shaped their industry the way Mani Ratnam shaped Tamil and Hindi cinema.",
- "entries": []
+ "entries": [
+  {
+   "rank": 1,
+   "film": {
+    "title": "Mouna Ragam",
+    "year": 1986,
+    "language": "tamil",
+    "tmdb_id": 82124,
+    "color": null
+   }
+  },
+  {
+   "rank": 2,
+   "film": {
+    "title": "Nayakan",
+    "year": 1987,
+    "language": "tamil",
+    "tmdb_id": 29971,
+    "color": null
+   }
+  },
+  {
+   "rank": 3,
+   "film": {
+    "title": "Geethanjali",
+    "year": 1989,
+    "language": "telugu",
+    "tmdb_id": 148808,
+    "color": null
+   }
+  },
+  {
+   "rank": 4,
+   "film": {
+    "title": "Anjali",
+    "year": 1990,
+    "language": "tamil",
+    "tmdb_id": 223365,
+    "color": null
+   }
+  },
+  {
+   "rank": 5,
+   "film": {
+    "title": "Thalapathi",
+    "year": 1991,
+    "language": "tamil",
+    "tmdb_id": 29811,
+    "color": null
+   }
+  },
+  {
+   "rank": 6,
+   "film": {
+    "title": "Roja",
+    "year": 1992,
+    "language": "tamil",
+    "tmdb_id": 21463,
+    "color": null
+   }
+  },
+  {
+   "rank": 7,
+   "film": {
+    "title": "Bombay",
+    "year": 1995,
+    "language": "tamil",
+    "tmdb_id": 26247,
+    "color": null
+   }
+  },
+  {
+   "rank": 8,
+   "film": {
+    "title": "Iruvar",
+    "year": 1997,
+    "language": "tamil",
+    "tmdb_id": 49032,
+    "color": null
+   }
+  },
+  {
+   "rank": 9,
+   "film": {
+    "title": "Dil Se..",
+    "year": 1998,
+    "language": "hindi",
+    "tmdb_id": 21210,
+    "color": null
+   }
+  },
+  {
+   "rank": 10,
+   "film": {
+    "title": "Alaipayuthey",
+    "year": 2000,
+    "language": "tamil",
+    "tmdb_id": 49035,
+    "color": null
+   }
+  },
+  {
+   "rank": 11,
+   "film": {
+    "title": "Kannathil Muthamittal",
+    "year": 2002,
+    "language": "tamil",
+    "tmdb_id": 40998,
+    "color": null
+   }
+  },
+  {
+   "rank": 12,
+   "film": {
+    "title": "Ponniyin Selvan: Part I",
+    "year": 2022,
+    "language": "tamil",
+    "tmdb_id": 660046,
+    "color": null
+   }
+  }
+ ],
+ "ranked": false
 }

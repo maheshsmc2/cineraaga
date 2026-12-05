@@ -1,0 +1,144 @@
+{
+ "slug": "best-of-kamal-haasan",
+ "title": "The Best of Kamal Haasan",
+ "category": "actor",
+ "description": "12 films with Kamal Haasan, in order of release.",
+ "intro": "",
+ "ranked": false,
+ "count": 12,
+ "updated_at": "2026-12-05",
+ "entries": [
+  {
+   "rank": 1,
+   "film": {
+    "title": "Moondram Pirai",
+    "year": 1982,
+    "language": "tamil",
+    "tmdb_id": 66389,
+    "color": null
+   },
+   "blurb": "Directed by Balu Mahendra"
+  },
+  {
+   "rank": 2,
+   "film": {
+    "title": "Sagara Sangamam",
+    "year": 1983,
+    "language": "telugu",
+    "tmdb_id": 30153,
+    "color": null
+   },
+   "blurb": "Directed by K. Viswanath"
+  },
+  {
+   "rank": 3,
+   "film": {
+    "title": "Nayakan",
+    "year": 1987,
+    "language": "tamil",
+    "tmdb_id": 29971,
+    "color": null
+   },
+   "blurb": "Directed by Mani Ratnam"
+  },
+  {
+   "rank": 4,
+   "film": {
+    "title": "Apoorva Sagodharargal",
+    "year": 1989,
+    "language": "tamil",
+    "tmdb_id": 66365,
+    "color": null
+   },
+   "blurb": "Directed by Singeetham Srinivasa Rao"
+  },
+  {
+   "rank": 5,
+   "film": {
+    "title": "Michael Madana Kama Rajan",
+    "year": 1990,
+    "language": "tamil",
+    "tmdb_id": 14445,
+    "color": null
+   },
+   "blurb": "Directed by Singeetham Srinivasa Rao"
+  },
+  {
+   "rank": 6,
+   "film": {
+    "title": "Guna",
+    "year": 1991,
+    "language": "tamil",
+    "tmdb_id": 66359,
+    "color": null
+   },
+   "blurb": "Directed by Santhana Bharathi"
+  },
+  {
+   "rank": 7,
+   "film": {
+    "title": "Thevar Magan",
+    "year": 1992,
+    "language": "tamil",
+    "tmdb_id": 66362,
+    "color": null
+   },
+   "blurb": "Directed by Bharathan"
+  },
+  {
+   "rank": 8,
+   "film": {
+    "title": "Mahanadi",
+    "year": 1994,
+    "language": "tamil",
+    "tmdb_id": 66353,
+    "color": null
+   },
+   "blurb": "Directed by Santhana Bharathi"
+  },
+  {
+   "rank": 9,
+   "film": {
+    "title": "Hey Ram",
+    "year": 2000,
+    "language": "tamil",
+    "tmdb_id": 60579,
+    "color": null
+   },
+   "blurb": "Directed by Kamal Haasan"
+  },
+  {
+   "rank": 10,
+   "film": {
+    "title": "Anbe Sivam",
+    "year": 2003,
+    "language": "tamil",
+    "tmdb_id": 26910,
+    "color": null
+   },
+   "blurb": "Directed by Sundar C"
+  },
+  {
+   "rank": 11,
+   "film": {
+    "title": "Virumaandi",
+    "year": 2004,
+    "language": "tamil",
+    "tmdb_id": 66340,
+    "color": null
+   },
+   "blurb": "Directed by Kamal Haasan"
+  },
+  {
+   "rank": 12,
+   "film": {
+    "title": "Vikram",
+    "year": 2022,
+    "language": "tamil",
+    "tmdb_id": 743563,
+    "color": null
+   },
+   "blurb": "Directed by Lokesh Kanagaraj"
+  }
+ ]
+}

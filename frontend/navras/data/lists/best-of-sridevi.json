@@ -1,0 +1,144 @@
+{
+ "slug": "best-of-sridevi",
+ "title": "The Best of Sridevi",
+ "category": "actor",
+ "description": "12 films with Sridevi, in order of release.",
+ "intro": "",
+ "ranked": false,
+ "count": 12,
+ "updated_at": "2026-12-05",
+ "entries": [
+  {
+   "rank": 1,
+   "film": {
+    "title": "16 Vayathinile",
+    "year": 1977,
+    "language": "tamil",
+    "tmdb_id": 66332,
+    "color": null
+   },
+   "blurb": "Directed by Bharathiraja"
+  },
+  {
+   "rank": 2,
+   "film": {
+    "title": "Moondram Pirai",
+    "year": 1982,
+    "language": "tamil",
+    "tmdb_id": 66389,
+    "color": null
+   },
+   "blurb": "Directed by Balu Mahendra"
+  },
+  {
+   "rank": 3,
+   "film": {
+    "title": "Sadma",
+    "year": 1983,
+    "language": "hindi",
+    "tmdb_id": 54357,
+    "color": null
+   },
+   "blurb": "Directed by Balu Mahendra"
+  },
+  {
+   "rank": 4,
+   "film": {
+    "title": "Nagina",
+    "year": 1986,
+    "language": "hindi",
+    "tmdb_id": 143889,
+    "color": null
+   },
+   "blurb": "Directed by Harmesh Malhotra"
+  },
+  {
+   "rank": 5,
+   "film": {
+    "title": "Mr. India",
+    "year": 1987,
+    "language": "hindi",
+    "tmdb_id": 41903,
+    "color": null
+   },
+   "blurb": "Directed by Shekhar Kapur"
+  },
+  {
+   "rank": 6,
+   "film": {
+    "title": "Chandni",
+    "year": 1989,
+    "language": "hindi",
+    "tmdb_id": 32680,
+    "color": null
+   },
+   "blurb": "Directed by Yash Chopra"
+  },
+  {
+   "rank": 7,
+   "film": {
+    "title": "ChaalBaaz",
+    "year": 1989,
+    "language": "hindi",
+    "tmdb_id": 168430,
+    "color": null
+   },
+   "blurb": "Directed by Pankaj Parashar"
+  },
+  {
+   "rank": 8,
+   "film": {
+    "title": "Jagadeka Veerudu Athiloka Sundari",
+    "year": 1990,
+    "language": "telugu",
+    "tmdb_id": 77031,
+    "color": null
+   },
+   "blurb": "Directed by K Raghavendra Rao"
+  },
+  {
+   "rank": 9,
+   "film": {
+    "title": "Lamhe",
+    "year": 1991,
+    "language": "hindi",
+    "tmdb_id": 64879,
+    "color": null
+   },
+   "blurb": "Directed by Yash Chopra"
+  },
+  {
+   "rank": 10,
+   "film": {
+    "title": "Khuda Gawah",
+    "year": 1992,
+    "language": "hindi",
+    "tmdb_id": 51725,
+    "color": null
+   },
+   "blurb": "Directed by Mukul Anand"
+  },
+  {
+   "rank": 11,
+   "film": {
+    "title": "English Vinglish",
+    "year": 2012,
+    "language": "hindi",
+    "tmdb_id": 118628,
+    "color": null
+   },
+   "blurb": "Directed by Gauri Shinde"
+  },
+  {
+   "rank": 12,
+   "film": {
+    "title": "Mom",
+    "year": 2017,
+    "language": "hindi",
+    "tmdb_id": 404604,
+    "color": null
+   },
+   "blurb": "Directed by Ravi Udyawar"
+  }
+ ]
+}
