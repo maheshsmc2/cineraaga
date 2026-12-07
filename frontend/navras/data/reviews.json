@@ -1,5 +1,25 @@
 [
   {
+    "slug": "ene-repeat-2026",
+    "added": "2026-12-07",
+    "title": "ENE Repeat",
+    "language": "Telugu",
+    "year": 2026,
+    "tmdb_id": 1505644,
+    "navras_score": 78,
+    "score_class": "amber",
+    "tagline": "The light, breezy, enjoyable comedy of the year.",
+    "published": "2026-12",
+    "verdict": "The light, breezy, enjoyable comedy of the year.",
+    "watch_with": {
+      "who": "",
+      "caution": ""
+    },
+    "rasas": [
+      "hasya"
+    ]
+  },
+  {
     "slug": "ramayana-rise-of-a-legend-2026",
     "added": "2026-11-27",
     "title": "Ramayana: Rise of a Legend",

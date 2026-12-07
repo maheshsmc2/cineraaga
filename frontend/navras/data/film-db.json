@@ -3536,6 +3536,34 @@
    "Thriller"
   ]
  },
+ "ENE Repeat|2026|telugu": {
+  "title": "ENE Repeat",
+  "year": 2026,
+  "language": "telugu",
+  "tmdb_id": 1505644,
+  "match": "pinned",
+  "fetched_at": "2026-12-07",
+  "tmdb_title": "ENE Repeat",
+  "release_date": "2026-11-18",
+  "poster_path": "/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
+  "backdrop_path": "/emoRIi1MdtinzkHBGxCZoQRmRh.jpg",
+  "runtime": 155,
+  "director": [
+   "Tharun Bhascker"
+  ],
+  "cast": [
+   "Vishwak Sen",
+   "Abhinav Gomatam",
+   "Venkatesh Kakumanu",
+   "Maganti Srinath",
+   "Anisha Ambrose",
+   "Shivathmika"
+  ],
+  "genres": [
+   "Comedy",
+   "Drama"
+  ]
+ },
  "Ee.Ma.Yau.|2018|malayalam": {
   "title": "Ee.Ma.Yau.",
   "year": 2018,
