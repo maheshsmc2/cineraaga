@@ -691,3 +691,19 @@ label in a tooltip or a comment does not count; the reader sees the badge.
 - TMDb's `now_playing` keeps a film for weeks after it starts streaming. Only the
   five platforms we query are excluded, so a film on another app can still show.
 - Still open on the film page: "Rate this film" and "Watchlist" save nothing.
+
+## 2026-12-24 — "What to watch tonight" replaces "New on OTT"
+
+**What happened.** Mahe pointed out that the OTT row showed what every app shows
+on its own home screen. It gave way to a picker: choose a feeling, get four films
+from our lists and reviews with the reason, the app and any Navras Score.
+
+**Concept.** Show what only this site has. The platforms own their catalogues;
+we own the reasons and the feelings, and can recommend across all of them.
+
+**Traps.**
+- The first version recommended Dhamaal 4 (42) because it is reviewed and funny.
+  Being covered is not being recommended; reviews under 70 are left out.
+- TMDb lists add-on channels ("... Amazon Channel") as providers. They need a
+  second subscription, so they are not shown as Prime Video.
+- A few `why_it_ranks` lines talk about "the list"; they are skipped here.

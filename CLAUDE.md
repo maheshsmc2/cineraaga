@@ -83,11 +83,15 @@ non-existent element is one `<div>` away from going live again.
   from `data/reviews.json`; don't hand-edit that block.
 - `data/coming_to_ott.json` — hand-maintained, seeded empty. TMDb can't source
   upcoming OTT dates.
-- `data/new_on_ott.json` — hand-maintained *supplement* to a live query. Films
-  first released inside the 60-day window and streaming in India come straight
-  from TMDb (`/discover/movie` + `watch_region=IN`); the file adds what that
-  can't prove: older theatrical releases that just reached OTT, and series.
-  Verify a platform with `/movie/{id}/watch/providers`, never an aggregator.
+- **"What to watch tonight"** (`js/watch-tonight.js`) replaced "New on OTT" on
+  2026-12-24: Mahe's point was that every OTT app already shows its own new
+  arrivals. It picks by feeling across all apps, from list films with a written
+  `why_it_ranks` and reviews scoring 70+. Platforms come live from
+  `/movie/{id}/watch/providers`; the JustWatch credit under the cards is required.
+  Keep the "suggestions" note until `rasa-films.json` is `approved`.
+- `data/new_on_ott.json` — now only keeps films out of "In cinemas now" when TMDb
+  doesn't yet show them streaming. Verify a platform with
+  `/movie/{id}/watch/providers`, never an aggregator.
 - TMDb `with_original_language`: pipe (`hi|ta|te`) is OR; a comma list silently
   returns nothing.
 - `pages/review-template.html` — locked structure (changed 2026-11 at Mahe's
