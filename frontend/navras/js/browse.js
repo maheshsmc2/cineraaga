@@ -62,9 +62,7 @@ function renderCard(film) {
   // A film with a CineRaaga review links to it and shows its Navras Score
   // instead of TMDb's audience rating.
   const review = publishedReviews.find(r => r.tmdb_id === film.id);
-  const score = review ? review.navras_score : TMDB.audienceRating(film.vote_average, film.vote_count);
-  const scoreColor = TMDB.scoreColor(score);
-  const dotClass = TMDB.scoreDotClass(score);
+  const stars = TMDB.audienceStars(film.vote_average, film.vote_count);
   const rasas = TMDB.genreTags(film.genre_ids?.map(id => ({ id })) || film.genres || []);
   const lang = film.original_language;
   const langName = langNames[lang] || lang?.toUpperCase() || '';
@@ -81,11 +79,8 @@ function renderCard(film) {
         }
         ${langName ? `<div class="bc-lang-badge">${langName}</div>` : ''}
         ${isNew ? `<div class="bc-new-badge">NEW</div>` : ''}
-        ${score ? `
-          <div class="bc-score-badge">
-            <span class="sdot ${dotClass}"></span>
-            <span style="color:${scoreColor}">${score}</span>
-          </div>` : ''}
+        ${review ? `<div class="bc-score-badge navras ${review.score_class}">${review.navras_score} Navras</div>`
+          : stars ? `<div class="bc-score-badge" title="TMDb audience rating">${stars}</div>` : ''}
       </div>
       <div class="browse-card-info">
         <div class="bc-title">${film.title || film.name || 'Unknown'}</div>

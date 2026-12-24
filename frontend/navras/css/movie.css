@@ -185,9 +185,8 @@
   box-shadow: 0 4px 16px rgba(0,0,0,0.3);
 }
 
-.audience-score-big.green { background: #1A7A3C; }
-.audience-score-big.amber { background: #C47A00; }
-.audience-score-big.red { background: #C0392B; }
+.audience-score-big { background: rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.25); }
+.audience-score-big .nsb-num { font-size: 24px; }
 
 .nsb-num { font-size: 32px; font-weight: 700; line-height: 1; }
 .nsb-label { font-size: 8px; font-weight: 700; opacity: 0.85; margin-top: 3px; letter-spacing: 0.06em; }
@@ -409,9 +408,7 @@
   padding: 2px 6px; border-radius: 4px;
 }
 
-.similar-score.green { background: #1A7A3C; }
-.similar-score.amber { background: #C47A00; }
-.similar-score.red { background: #C0392B; }
+.similar-score { background: rgba(0,0,0,0.78); }
 
 .similar-title {
   font-size: 11px; font-weight: 500; color: var(--text);

@@ -42,8 +42,6 @@ function audienceRating(avg, count) {
   return Math.round(avg * 10);
 }
 
-function scoreClass(s) { return s>=75?'green':s>=55?'amber':'red'; }
-function scoreHex(s) { return s>=75?'#1A7A3C':s>=55?'#C47A00':'#C0392B'; }
 
 /* ---- Get film ID from URL ---- */
 function getFilmId() {
@@ -93,7 +91,6 @@ function renderPage(film, credits, videos, similar) {
   document.getElementById('movieContent').style.display = 'block';
 
   const score = audienceRating(film.vote_average, film.vote_count);
-  const sc = scoreClass(score);
   const lang = film.original_language;
   const langName = langNames[lang] || lang?.toUpperCase() || '';
   const industry = industryNames[lang] || 'World Cinema';
@@ -160,18 +157,10 @@ function renderPage(film, credits, videos, similar) {
   if (score) {
     const scoreEl = document.getElementById('audienceScoreNum');
     const scoreBadge = document.getElementById('audienceScoreBadge');
-    if (scoreEl) scoreEl.textContent = score;
-    if (scoreBadge) {
-      scoreBadge.className = `audience-score-big ${sc}`;
-    }
+    if (scoreEl) scoreEl.textContent = `★ ${film.vote_average.toFixed(1)}`;
+    if (scoreBadge) scoreBadge.className = 'audience-score-big';
     const audienceVoteCount = document.getElementById('audienceNum');
     if (audienceVoteCount) audienceVoteCount.textContent = film.vote_count?.toLocaleString();
-  }
-
-  // Certified hit badge
-  if (score >= 85) {
-    const hitBadge = document.getElementById('certifiedHit');
-    if (hitBadge) hitBadge.style.display = 'inline-block';
   }
 
   // Genre tags — NOT rasas. A real rasa strip (with icon, meaning, and a
@@ -235,7 +224,7 @@ function renderPage(film, credits, videos, similar) {
         <a href="movie.html?id=${f.id}" class="similar-card">
           <div class="similar-poster" style="${!p?'background:var(--ink3);':''}">
             ${p?`<img src="${p}" alt="${f.title}" loading="lazy" />`:''}
-            ${s?`<div class="similar-score ${scoreClass(s)}">${s}</div>`:''}
+            ${s && f.vote_count >= 5 ? `<div class="similar-score">★ ${f.vote_average.toFixed(1)}</div>` : ''}
           </div>
           <div class="similar-title">${f.title||f.name}</div>
           <div class="similar-year">${yr}</div>

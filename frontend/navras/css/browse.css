@@ -137,6 +137,11 @@
   display: flex; align-items: center; gap: 4px;
 }
 
+.bc-score-badge { color: #fff; }
+.bc-score-badge.navras.green { background: #1A7A3C; }
+.bc-score-badge.navras.amber { background: #C47A00; }
+.bc-score-badge.navras.red { background: #C0392B; }
+
 .bc-lang-badge {
   position: absolute; top: 8px; left: 8px;
   background: rgba(0,0,0,0.7); border-radius: 4px;

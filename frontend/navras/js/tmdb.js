@@ -97,6 +97,13 @@ const TMDB = {
     return Math.round(voteAvg * 10);
   },
 
+  // How an audience rating is shown on cards: "★ 7.6", out of ten and in a
+  // neutral colour, so it can't be mistaken for a Navras Score. Hidden below
+  // five votes, where the number means very little.
+  audienceStars(voteAvg, voteCount) {
+    return voteAvg && voteCount >= 5 ? `★ ${Number(voteAvg).toFixed(1)}` : null;
+  },
+
   scoreColor(score) {
     if (!score) return '#A09890';
     if (score >= 85) return '#1A7A3C';
