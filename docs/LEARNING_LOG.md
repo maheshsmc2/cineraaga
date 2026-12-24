@@ -690,7 +690,8 @@ label in a tooltip or a comment does not count; the reader sees the badge.
 - "Top rated Indian series" was the popularity list again, cut to four.
 - TMDb's `now_playing` keeps a film for weeks after it starts streaming. Only the
   five platforms we query are excluded, so a film on another app can still show.
-- Still open on the film page: "Rate this film" and "Watchlist" save nothing.
+- The film page's "Rate this film" thanked visitors for a score it never saved,
+  and "Watchlist" forgot on reload. Both removed. A button must do what it says.
 
 ## 2026-12-24 — "What to watch tonight" replaces "New on OTT"
 
