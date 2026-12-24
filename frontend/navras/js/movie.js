@@ -276,18 +276,6 @@ function closeTrailer() {
   if (iframe) iframe.src = '';
 }
 
-/* ---- Watchlist ---- */
-let inWatchlist = false;
-function toggleWatchlist() {
-  inWatchlist = !inWatchlist;
-  const btn = document.getElementById('watchlistBtn');
-  if (btn) {
-    btn.textContent = inWatchlist ? '✓ In Watchlist' : '+ Watchlist';
-    btn.style.background = inWatchlist ? 'transparent' : 'var(--gold)';
-    btn.style.color = inWatchlist ? 'var(--gold)' : 'var(--ink)';
-  }
-}
-
 /* ---- Share ---- */
 function shareFilm() {
   if (navigator.share) {
@@ -298,54 +286,9 @@ function shareFilm() {
   }
 }
 
-/* ---- Rating flow ---- */
-let selectedRasa = null;
-let selectedStars = 0;
-
-function initRating() {
-  document.querySelectorAll('.rate-rasa-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.rate-rasa-btn').forEach(b=>b.classList.remove('selected'));
-      btn.classList.add('selected');
-      selectedRasa = btn.dataset.rasa;
-      const wrap = document.getElementById('starRatingWrap');
-      const lbl = document.getElementById('starRatingLabel');
-      if (wrap) wrap.style.display = 'block';
-      if (lbl) lbl.textContent = `You felt ${selectedRasa} — now rate it`;
-    });
-  });
-
-  document.querySelectorAll('.star-btn').forEach(btn => {
-    btn.addEventListener('mouseover', () => {
-      const val = parseInt(btn.dataset.val);
-      document.querySelectorAll('.star-btn').forEach(s => {
-        s.classList.toggle('lit', parseInt(s.dataset.val) <= val);
-      });
-    });
-    btn.addEventListener('click', () => {
-      selectedStars = parseInt(btn.dataset.val);
-      document.querySelectorAll('.star-btn').forEach(s => {
-        s.classList.toggle('lit', parseInt(s.dataset.val) <= selectedStars);
-      });
-      const sub = document.getElementById('submitRatingBtn');
-      if (sub) sub.style.display = 'inline-block';
-    });
-  });
-}
-
-function submitRating() {
-  const wrap = document.getElementById('starRatingWrap');
-  const success = document.getElementById('ratingSuccess');
-  const grid = document.getElementById('rateRasaGrid');
-  if (wrap) wrap.style.display = 'none';
-  if (grid) grid.style.display = 'none';
-  if (success) success.style.display = 'block';
-}
-
 /* ---- Init ---- */
 document.addEventListener('DOMContentLoaded', () => {
   buildMoviePage();
-  initRating();
 
   // Close trailer on click outside
   const modal = document.getElementById('trailerModal');
