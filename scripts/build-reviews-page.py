@@ -8,6 +8,9 @@ that search engines and link previews can follow without running JavaScript.
 Everything shown comes from data/reviews.json (copied from the review pages)
 and the poster stored in data/film-db.json.
 
+It also writes each review page's structured data (the block Google reads for
+the film, score and verdict), so the score there always matches reviews.json.
+
 After adding a review: run build-film-db.py, then this, then
 generate-sitemap.py. Header and footer are copied from pages/lists.html.
 """
@@ -25,16 +28,50 @@ PAGES = NAVRAS_DIR / "pages"
 e = lambda s: html.escape(str(s), quote=True)
 
 
+SCHEMA_START = "  <!-- review data for search engines: written by scripts/build-reviews-page.py -->\n"
+SCHEMA_END = "  <!-- /review data -->\n"
+
+
+def write_schema(review: dict, film: dict) -> None:
+    path = PAGES / f"{review['slug']}.html"
+    url = f"{BASE_URL}/pages/{review['slug']}.html"
+    org = {"@type": "Organization", "name": "CineRaaga", "url": f"{BASE_URL}/"}
+    movie = {"@type": "Movie", "name": review["title"],
+             "sameAs": f"https://www.themoviedb.org/movie/{review['tmdb_id']}"}
+    if film.get("poster_path"):
+        movie["image"] = f"https://image.tmdb.org/t/p/w500{film['poster_path']}"
+    if film.get("release_date"):
+        movie["dateCreated"] = film["release_date"]
+    if film.get("director"):
+        movie["director"] = [{"@type": "Person", "name": d} for d in film["director"]]
+    data = {
+        "@context": "https://schema.org", "@type": "Review", "url": url,
+        "itemReviewed": movie, "author": org, "publisher": org,
+        "datePublished": review["added"],
+        "reviewBody": review.get("verdict") or review["tagline"],
+        "reviewRating": {"@type": "Rating", "ratingValue": review["navras_score"],
+                         "bestRating": 100, "worstRating": 0},
+    }
+    text = json.dumps(data, ensure_ascii=False, indent=2).replace("</", "<\\/")
+    block = f'{SCHEMA_START}  <script type="application/ld+json">\n{text}\n  </script>\n{SCHEMA_END}'
+    page = path.read_text(encoding="utf-8")
+    if SCHEMA_START in page:
+        page = page[:page.index(SCHEMA_START)] + page[page.index(SCHEMA_END) + len(SCHEMA_END):]
+    path.write_text(page.replace("</head>", block + "</head>", 1), encoding="utf-8")
+
+
 def main() -> None:
     reviews = json.loads((NAVRAS_DIR / "data" / "reviews.json").read_text(encoding="utf-8"))
     db = json.loads((NAVRAS_DIR / "data" / "film-db.json").read_text(encoding="utf-8"))
     posters = {r.get("tmdb_id"): r.get("poster_path") for r in db.values()}
+    films = {r.get("tmdb_id"): r for r in db.values()}
     reviews.sort(key=lambda r: r["added"], reverse=True)
 
     cards = []
     for r in reviews:
         if not (PAGES / f"{r['slug']}.html").is_file():
             sys.exit(f"review page missing: {r['slug']}.html")
+        write_schema(r, films.get(r["tmdb_id"]) or {})
         month = datetime.date.fromisoformat(r["published"][:7] + "-01").strftime("%B %Y")
         rasas = "".join(
             f'<span class="lr-rasa"><img src="../images/rasas/small/{e(n)}.jpg" alt="" loading="lazy" />{e(n.title())}</span>'
