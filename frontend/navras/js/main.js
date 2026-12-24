@@ -24,12 +24,6 @@ function toggleMobileMenu() {
   menu.classList.toggle('open');
 }
 
-/* ---- Language Switcher ---- */
-function setLanguage(btn) {
-  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-}
-
 /* ---- Init ---- */
 document.addEventListener('DOMContentLoaded', () => {
 
@@ -41,11 +35,6 @@ document.addEventListener('DOMContentLoaded', () => {
   /* Hamburger */
   const hamburger = document.getElementById('hamburger');
   if (hamburger) hamburger.addEventListener('click', toggleMobileMenu);
-
-  /* Language buttons */
-  document.querySelectorAll('.lang-btn').forEach(btn => {
-    btn.addEventListener('click', () => setLanguage(btn));
-  });
 
   /* Hero search — pressing Enter navigates to browse */
   const heroSearch = document.getElementById('heroSearch');

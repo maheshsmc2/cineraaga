@@ -38,13 +38,6 @@
     </div>
     </div>
     <div class="nav-right">
-      <div class="lang-switcher">
-        <button class="lang-btn active">EN</button>
-        <button class="lang-btn">हि</button>
-        <button class="lang-btn">த</button>
-        <button class="lang-btn">తె</button>
-        <button class="lang-btn">বা</button>
-      </div>
       <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">
         <span class="toggle-icon" id="toggleIcon">🌙</span>
         <span class="toggle-label" id="toggleLabel">Dark</span>
@@ -132,6 +125,7 @@
         <div class="rms-title"><span class="live-dot"></span>Now showing</div>
         <a href="pages/browse.html" class="home-see-all">See all →</a>
       </div>
+      <div class="score-key"><span class="cinema-score amber">Navras</span> our score <span class="cinema-score audience">★</span> TMDb audience, out of 10</div>
 
       <!-- IN CINEMAS NOW -->
       <div class="rms-sub-section">
@@ -175,7 +169,7 @@
 
       <div class="rms-divider"></div>
 
-      <!-- THREE TEXT LISTS: Coming Soon | OTT | Popular -->
+      <!-- TEXT LISTS: Coming soon | Coming soon on OTT -->
       <div class="bottom-three-row">
 
         <!-- Coming soon -->
@@ -204,28 +198,6 @@
           </div>
         </div>
 
-        <!-- Popular right now -->
-        <div class="btrow-col">
-          <div class="prt-tab-group">
-            <span class="prt-label">Popular right now</span>
-            <a href="pages/browse.html" class="prt-viewall">See all →</a>
-          </div>
-          <div class="prt-col-tabs">
-            <button class="prt-platform active" data-prt="movies">Movies</button>
-            <button class="prt-platform" data-prt="tv">TV</button>
-          </div>
-          <div class="prt-list" id="popularMoviesList">
-            <div class="prt-skeleton"></div><div class="prt-skeleton"></div>
-            <div class="prt-skeleton"></div><div class="prt-skeleton"></div>
-            <div class="prt-skeleton"></div>
-          </div>
-          <div class="prt-list" id="popularTVList" style="display:none;">
-            <div class="prt-skeleton"></div><div class="prt-skeleton"></div>
-            <div class="prt-skeleton"></div><div class="prt-skeleton"></div>
-            <div class="prt-skeleton"></div>
-          </div>
-        </div>
-
       </div>
 
     </section>
@@ -236,22 +208,13 @@
   <div id="tab-tv" style="display:none;">
     <section class="home-section">
       <div class="home-section-head">
-        <div class="home-section-title"><span class="live-dot"></span>Popular series right now</div>
+        <div class="home-section-title"><span class="live-dot"></span>Popular series on TMDb</div>
         <a href="pages/browse.html" class="home-see-all">See all →</a>
       </div>
       <div class="cinemas-grid" id="tvGrid">
         <div class="poster-skeleton"></div><div class="poster-skeleton"></div>
         <div class="poster-skeleton"></div><div class="poster-skeleton"></div>
         <div class="poster-skeleton"></div><div class="poster-skeleton"></div>
-      </div>
-    </section>
-    <section class="home-section">
-      <div class="home-section-head">
-        <div class="home-section-title">Top rated Indian series</div>
-      </div>
-      <div class="reviews-list" id="tvReviewsList">
-        <div class="review-skeleton"></div><div class="review-skeleton"></div>
-        <div class="review-skeleton"></div>
       </div>
     </section>
   </div>
@@ -274,47 +237,47 @@
     <div class="navras-face-grid-mini">
 
       <a href="pages/mood.html?rasa=shringara" class="rasa-mini-card" title="Shringara — Love">
-        <img src="images/rasas/shringara.png" class="rasa-mini-svg" alt="Shringara" loading="lazy">
+        <img src="images/rasas/small/shringara.jpg" class="rasa-mini-svg" alt="Shringara" loading="lazy">
         <div class="rasa-mini-label"><div class="rml-name">Shringara</div><div class="rml-mean">Love</div></div>
       </a>
 
       <a href="pages/mood.html?rasa=hasya" class="rasa-mini-card" title="Hasya — Joy">
-        <img src="images/rasas/hasya.png" class="rasa-mini-svg" alt="Hasya" loading="lazy">
+        <img src="images/rasas/small/hasya.jpg" class="rasa-mini-svg" alt="Hasya" loading="lazy">
         <div class="rasa-mini-label"><div class="rml-name">Hasya</div><div class="rml-mean">Joy</div></div>
       </a>
 
       <a href="pages/mood.html?rasa=karuna" class="rasa-mini-card" title="Karuna — Sorrow">
-        <img src="images/rasas/karuna.png" class="rasa-mini-svg" alt="Karuna" loading="lazy">
+        <img src="images/rasas/small/karuna.jpg" class="rasa-mini-svg" alt="Karuna" loading="lazy">
         <div class="rasa-mini-label"><div class="rml-name">Karuna</div><div class="rml-mean">Sorrow</div></div>
       </a>
 
       <a href="pages/mood.html?rasa=veera" class="rasa-mini-card" title="Veera — Courage">
-        <img src="images/rasas/veera.png" class="rasa-mini-svg" alt="Veera" loading="lazy">
+        <img src="images/rasas/small/veera.jpg" class="rasa-mini-svg" alt="Veera" loading="lazy">
         <div class="rasa-mini-label"><div class="rml-name">Veera</div><div class="rml-mean">Courage</div></div>
       </a>
 
       <a href="pages/mood.html?rasa=bhayanaka" class="rasa-mini-card" title="Bhayanaka — Fear">
-        <img src="images/rasas/bhayanaka.png" class="rasa-mini-svg" alt="Bhayanaka" loading="lazy">
+        <img src="images/rasas/small/bhayanaka.jpg" class="rasa-mini-svg" alt="Bhayanaka" loading="lazy">
         <div class="rasa-mini-label"><div class="rml-name">Bhayanaka</div><div class="rml-mean">Fear</div></div>
       </a>
 
       <a href="pages/mood.html?rasa=adbhuta" class="rasa-mini-card" title="Adbhuta — Wonder">
-        <img src="images/rasas/adbhuta.png" class="rasa-mini-svg" alt="Adbhuta" loading="lazy">
+        <img src="images/rasas/small/adbhuta.jpg" class="rasa-mini-svg" alt="Adbhuta" loading="lazy">
         <div class="rasa-mini-label"><div class="rml-name">Adbhuta</div><div class="rml-mean">Wonder</div></div>
       </a>
 
       <a href="pages/mood.html?rasa=raudra" class="rasa-mini-card" title="Raudra — Anger">
-        <img src="images/rasas/raudra.png" class="rasa-mini-svg" alt="Raudra" loading="lazy">
+        <img src="images/rasas/small/raudra.jpg" class="rasa-mini-svg" alt="Raudra" loading="lazy">
         <div class="rasa-mini-label"><div class="rml-name">Raudra</div><div class="rml-mean">Anger</div></div>
       </a>
 
       <a href="pages/mood.html?rasa=shanta" class="rasa-mini-card" title="Shanta — Peace">
-        <img src="images/rasas/shanta.png" class="rasa-mini-svg" alt="Shanta" loading="lazy">
+        <img src="images/rasas/small/shanta.jpg" class="rasa-mini-svg" alt="Shanta" loading="lazy">
         <div class="rasa-mini-label"><div class="rml-name">Shanta</div><div class="rml-mean">Peace</div></div>
       </a>
 
       <a href="pages/mood.html?rasa=bibhatsa" class="rasa-mini-card" title="Bibhatsa — Dark">
-        <img src="images/rasas/bibhatsa.png" class="rasa-mini-svg" alt="Bibhatsa" loading="lazy">
+        <img src="images/rasas/small/bibhatsa.jpg" class="rasa-mini-svg" alt="Bibhatsa" loading="lazy">
         <div class="rasa-mini-label"><div class="rml-name">Bibhatsa</div><div class="rml-mean">Dark</div></div>
       </a>
 
@@ -362,14 +325,14 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2025 CineRaaga. Built with love for Indian cinema.</span>
+      <span>© 2026 CineRaaga. Built with love for Indian cinema.</span>
       <span class="tmdb-attribution">
         <a href="https://www.themoviedb.org" target="_blank" rel="noopener noreferrer">
           <img src="images/brand/tmdb-attribution.svg" alt="TMDB" class="tmdb-logo" />
         </a>
         This product uses the TMDB API but is not endorsed or certified by TMDB.
       </span>
-      <span>Privacy · Terms</span>
+      <a href="pages/about.html">About CineRaaga</a>
     </div>
   </footer>
 

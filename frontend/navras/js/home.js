@@ -24,7 +24,13 @@ async function discoverByLanguages(endpoint, langs, params = {}) {
 }
 
 function scoreClass(s) { return s >= 75 ? 'green' : s >= 55 ? 'amber' : 'red'; }
-function scoreColorHex(s) { return s >= 75 ? '#2ECC71' : s >= 55 ? '#F39C12' : '#E74C3C'; }
+
+/* A Navras Score is coloured and named; an audience rating is a plain star. */
+function scoreBadge(review, voteAvg, voteCount) {
+  if (review) return `<div class="cinema-score ${review.score_class}">${review.navras_score} Navras</div>`;
+  const stars = TMDB.audienceStars(voteAvg, voteCount);
+  return stars ? `<div class="cinema-score audience" title="TMDb audience rating">${stars}</div>` : '';
+}
 
 /* ---- Render poster card ---- */
 function renderCinemaCard(film, type) {
@@ -40,51 +46,23 @@ function renderCinemaCard(film, type) {
   // its Navras Score instead of TMDb's audience rating.
   const review = isTV ? null : (reviewsCache || []).find(r => r.tmdb_id === film.id);
   const link = review ? `pages/${review.slug}.html` : `pages/movie.html?id=${film.id}`;
-  const score = review ? review.navras_score : TMDB.audienceRating(film.vote_average, film.vote_count);
-  const sc = review ? review.score_class : scoreClass(score);
+  // movie.html only knows films: a series id there opens an unrelated film.
+  const open = isTV ? '<div class="cinema-card">' : `<a href="${link}" class="cinema-card">`;
 
   return `
-    <a href="${link}" class="cinema-card">
+    ${open}
       <div class="cinema-poster">
         ${posterUrl
           ? `<img src="${posterUrl}" alt="${title}" loading="lazy" onerror="this.parentElement.style.background='var(--ink3)';this.remove()" />`
           : `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:40px;">🎬</div>`}
         ${langName ? `<div class="cinema-lang">${langName}</div>` : ''}
-        ${score ? `<div class="cinema-score ${sc}">${score}</div>` : ''}
+        ${scoreBadge(review, film.vote_average, film.vote_count)}
       </div>
       <div class="cinema-info">
         <div class="cinema-title">${title||'Unknown'}</div>
         <div class="cinema-meta">${year}</div>
       </div>
-    </a>`;
-}
-
-/* ---- Render OTT card with real poster ---- */
-function renderOttCard(f, film) {
-  // Works for both movies and TV shows
-  const posterPath = film?.poster_path || null;
-  const posterUrl = posterPath ? `https://image.tmdb.org/t/p/w342${posterPath}` : null;
-  const score = f.score;
-  const sc = scoreClass(score);
-  const pageType = f.type === 'tv' ? 'tv' : 'movie';
-  const movieLink = f.tmdbId ? `pages/movie.html?id=${f.tmdbId}` : 'pages/movie.html';
-  const bg = f.color || '#1a1a2e';
-
-  return `
-    <a href="${movieLink}" class="cinema-card">
-      <div class="cinema-poster" style="${!posterUrl ? `background:linear-gradient(160deg,${bg},${bg}cc)` : ''}">
-        ${posterUrl
-          ? `<img src="${posterUrl}" alt="${f.title}" loading="lazy"
-              onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(160deg,${bg},${bg}cc)'" />`
-          : `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:var(--text-dim);font-size:11px;">No poster</div>`}
-        <div class="cinema-lang">${f.lang}</div>
-        ${score ? `<div class="cinema-score ${sc}">${score}</div>` : ''}
-      </div>
-      <div class="cinema-info">
-        <div class="cinema-title">${f.title}</div>
-        <div class="cinema-meta">${f.year}</div>
-      </div>
-    </a>`;
+    ${isTV ? '</div>' : '</a>'}`;
 }
 
 /* ---- Render review row ---- */
@@ -140,10 +118,14 @@ async function loadCinemas() {
   const grid = document.getElementById('cinemasGrid');
   if (!grid) return;
 
-  const [nowPlaying, reviews] = await Promise.all([
+  const [nowPlaying, reviews, arrivals] = await Promise.all([
     TMDB.get('/movie/now_playing', { region: 'IN' }),
-    loadPublishedReviews()
+    loadPublishedReviews(),
+    fetchOttArrivals().catch(() => [])
   ]);
+  // TMDb keeps a film in now_playing for weeks after it reaches OTT. Those
+  // belong under "New on OTT", not here.
+  const streaming = new Set(arrivals.filter(f => f.type !== 'tv').map(f => f.tmdb_id));
 
   const { minimum, maximum } = nowPlaying?.dates || {};
   const pinned = (await Promise.all(reviews.map(r => TMDB.get(`/movie/${r.tmdb_id}`, {}))))
@@ -154,7 +136,7 @@ async function loadCinemas() {
   const films = (nowPlaying?.results || [])
     .filter(f => INDIAN_LANGS.includes(f.original_language) && !pinnedIds.has(f.id));
 
-  grid.innerHTML = [...pinned, ...films].slice(0, 10)
+  grid.innerHTML = [...pinned, ...films].filter(f => !streaming.has(f.id)).slice(0, 10)
     .map(f => renderCinemaCard(f, 'movie')).join('');
 }
 
@@ -322,136 +304,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initTopTabs();
   loadCinemas();
   loadComingSoon();
-  loadPopularNow();
-  initPopularNowToggle();
   renderExplorerSections();
-});
-
-/* ===========================
-   HERO CAROUSEL
-   =========================== */
-
-const carouselFilms = [
-  { title:"Stree 2", year:2024, lang:"Hindi", type:"Film", score:87, verdict:"Rajkummar & Shraddha deliver the horror comedy sequel India deserved.", id:1100782 },
-  { title:"RRR", year:2022, lang:"Telugu", type:"Film", score:95, verdict:"Pure cinematic adrenaline. S.S. Rajamouli at his most unstoppable.", id:759244 },
-  { title:"All We Imagine as Light", year:2024, lang:"Malayalam", type:"Film", score:96, verdict:"Grand Prix at Cannes. India's most quietly beautiful film in decades.", id:1017336 },
-  { title:"IC 814: The Kandahar Hijack", year:2024, lang:"Hindi", type:"Series", score:91, verdict:"India's most gripping series based on true events.", id:242074 },
-  { title:"Dangal", year:2016, lang:"Hindi", type:"Film", score:96, verdict:"Aamir Khan and two extraordinary daughters. The greatest Indian sports film ever made.", id:363676 },
-  { title:"Tumbbad", year:2018, lang:"Hindi", type:"Film", score:94, verdict:"Greed, mythology, and nightmares fused into something completely original.", id:520110 }
-];
-
-
-async function buildCarousel() {
-  const track = document.getElementById('carouselTrack');
-  const dots = document.getElementById('carouselDots');
-  if (!track || !dots) return;
-
-  // Fetch real backdrops from TMDb for each film
-  const withBackdrops = await Promise.all(carouselFilms.map(async f => {
-    try {
-      const endpoint = f.type === 'Series' ? `/tv/${f.id}` : `/movie/${f.id}`;
-      const data = await TMDB.get(endpoint, {});
-      const backdropPath = data?.backdrop_path || data?.poster_path;
-      const backdrop = backdropPath
-        ? `https://image.tmdb.org/t/p/w1280${backdropPath}`
-        : null;
-      return { ...f, backdrop };
-    } catch {
-      return { ...f, backdrop: null };
-    }
-  }));
-
-  track.innerHTML = withBackdrops.map((f, i) => {
-    const sc = f.score >= 75 ? 'green' : f.score >= 55 ? 'amber' : 'red';
-    const typeClass = f.type.toLowerCase() === 'series' ? 'series' : 'film';
-    const bgStyle = f.backdrop
-      ? `background-image:url('${f.backdrop}'); background-size:cover; background-position:center;`
-      : `background:linear-gradient(135deg, #1a1a2e, #2a1a3e);`;
-    return `
-      <div class="carousel-slide${i===0?' active':''}" data-index="${i}">
-        <div class="carousel-bg" style="${bgStyle}"></div>
-        <div class="carousel-overlay"></div>
-        <div class="carousel-content">
-          <div class="carousel-badge">
-            <span class="carousel-badge-dot"></span>
-            ${f.lang} · ${f.year}
-          </div>
-          <div class="carousel-title">${f.title}</div>
-          <div class="carousel-meta">
-            <span class="carousel-type ${typeClass}">${f.type}</span>
-          </div>
-          <div class="carousel-verdict">${f.verdict}</div>
-          <div class="carousel-bottom">
-            <div class="carousel-score ${sc}">
-              <div class="carousel-score-num">${f.score}</div>
-              <div class="carousel-score-lbl">AUDIENCE</div>
-            </div>
-            <div class="carousel-rasas">
-              ${f.rasas.map(r=>`<span class="rtag">${r}</span>`).join('')}
-            </div>
-            <a href="pages/movie.html?id=${f.id}" class="carousel-cta">Full review →</a>
-          </div>
-        </div>
-      </div>`;
-  }).join('');
-
-  dots.innerHTML = withBackdrops.map((_,i) =>
-    `<button class="carousel-dot${i===0?' active':''}" onclick="carouselGoTo(${i})"></button>`
-  ).join('');
-
-  // Activate first slide
-  const firstSlide = track.querySelector('.carousel-slide');
-  if (firstSlide) firstSlide.classList.add('active');
-
-  startCarouselTimer();
-}
-
-function carouselGoTo(index) {
-  const track = document.getElementById('carouselTrack');
-  const dots = document.querySelectorAll('.carousel-dot');
-  const slides = document.querySelectorAll('.carousel-slide');
-  if (!track) return;
-
-  slides.forEach(s => s.classList.remove('active'));
-  dots.forEach(d => d.classList.remove('active'));
-
-  carouselIndex = ((index % carouselFilms.length) + carouselFilms.length) % carouselFilms.length;
-  track.style.transform = `translateX(-${carouselIndex * 100}%)`;
-
-  if (slides[carouselIndex]) slides[carouselIndex].classList.add('active');
-  if (dots[carouselIndex]) dots[carouselIndex].classList.add('active');
-}
-
-function carouselMove(dir) {
-  clearCarouselTimer();
-  carouselGoTo(carouselIndex + dir);
-  startCarouselTimer();
-}
-
-function startCarouselTimer() {
-  clearCarouselTimer();
-  carouselTimer = setInterval(() => carouselGoTo(carouselIndex + 1), 5000);
-}
-
-function clearCarouselTimer() {
-  if (carouselTimer) { clearInterval(carouselTimer); carouselTimer = null; }
-}
-
-// Pause on hover
-document.addEventListener('DOMContentLoaded', () => {
-  buildCarousel();
-  const carousel = document.getElementById('heroCarousel');
-  if (carousel) {
-    carousel.addEventListener('mouseenter', clearCarouselTimer);
-    carousel.addEventListener('mouseleave', startCarouselTimer);
-    // Touch swipe
-    let touchStartX = 0;
-    carousel.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, { passive:true });
-    carousel.addEventListener('touchend', e => {
-      const diff = touchStartX - e.changedTouches[0].clientX;
-      if (Math.abs(diff) > 50) carouselMove(diff > 0 ? 1 : -1);
-    });
-  }
 });
 
 /* ===========================
@@ -564,112 +417,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initTrendingTabs();
 });
 
-
-/* ===========================
-   FEATURED REVIEW + POPULAR NOW
-   =========================== */
-
-
-/* Popular right now — Indian films only */
-async function loadPopularNow() {
-  const moviesCol = document.getElementById('popularMoviesList');
-  const tvCol = document.getElementById('popularTVList');
-
-  // Fetch Indian trending from multiple language sources
-  const [trending, hiMovies, southMovies, indianTV] = await Promise.all([
-    TMDB.get('/trending/movie/week', {}),
-    TMDB.get('/discover/movie', {
-      with_original_language: 'hi',
-      sort_by: 'popularity.desc',
-      'vote_count.gte': 100
-    }),
-    discoverByLanguages('/discover/movie', ['ta','te','ml','kn'], {
-      sort_by: 'popularity.desc',
-      'vote_count.gte': 50
-    }),
-    TMDB.get('/discover/tv', {
-      with_original_language: 'hi',
-      sort_by: 'popularity.desc',
-      'vote_count.gte': 50
-    })
-  ]);
-
-  // Movies — Indian films only, sorted by popularity
-  if (moviesCol) {
-    const trendingIndian = (trending?.results || [])
-      .filter(f => INDIAN_LANGS.includes(f.original_language));
-    const hiFilms = (hiMovies?.results || [])
-      .filter(f => f.original_language === 'hi');
-    const southFilms = southMovies
-      .filter(f => INDIAN_LANGS.includes(f.original_language));
-
-    // Merge all Indian films, deduplicate, sort by popularity
-    let allIndian = [...trendingIndian, ...hiFilms, ...southFilms]
-      .filter((f, i, arr) => arr.findIndex(x => x.id === f.id) === i)
-      .sort((a, b) => b.popularity - a.popularity)
-      .slice(0, 5);
-
-    moviesCol.innerHTML = allIndian.slice(0,5).map((f, i) =>
-      renderTrendingItem(f, i + 1, 'movie')
-    ).join('');
-  }
-
-  // TV — Indian series only
-  if (tvCol) {
-    const trendingTV = (trending?.results || [])
-      .filter(f => INDIAN_LANGS.includes(f.original_language));
-    const indianSeries = (indianTV?.results || [])
-      .filter(f => f.original_language === 'hi');
-
-    // Hardcode top Indian series since TMDb TV data for Indian is limited
-    const topIndianSeries = [
-      { id: 113855, name: 'Scam 1992', original_language: 'hi', vote_average: 9.2, vote_count: 85000, popularity: 900 },
-      { id: 94954, name: 'Panchayat', original_language: 'hi', vote_average: 9.0, vote_count: 45000, popularity: 850 },
-      { id: 95557, name: 'The Family Man', original_language: 'hi', vote_average: 8.7, vote_count: 52000, popularity: 800 },
-      { id: 125925, name: 'Paatal Lok', original_language: 'hi', vote_average: 8.4, vote_count: 28000, popularity: 750 },
-      { id: 209764, name: 'Farzi', original_language: 'hi', vote_average: 8.2, vote_count: 22000, popularity: 700 },
-      { id: 112130, name: 'Aspirants', original_language: 'hi', vote_average: 8.9, vote_count: 18000, popularity: 650 },
-      { id: 120168, name: 'Rocket Boys', original_language: 'hi', vote_average: 8.5, vote_count: 15000, popularity: 600 },
-      { id: 242074, name: 'IC 814: The Kandahar Hijack', original_language: 'hi', vote_average: 8.4, vote_count: 32000, popularity: 880 },
-      { id: 99966, name: 'Mirzapur', original_language: 'hi', vote_average: 8.5, vote_count: 65000, popularity: 820 },
-      { id: 108978, name: 'Raktanchal', original_language: 'hi', vote_average: 8.1, vote_count: 12000, popularity: 550 }
-    ];
-
-    const allTV = [...trendingTV, ...indianSeries, ...topIndianSeries]
-      .filter((f, i, arr) => arr.findIndex(x => x.id === f.id) === i)
-      .sort((a, b) => b.popularity - a.popularity)
-      .slice(0, 5);
-
-    tvCol.innerHTML = allTV.slice(0,5).map((f, i) =>
-      renderTrendingItem(f, i + 1, 'tv')
-    ).join('');
-  }
-}
-
-/* Popular now toggle — movies vs TV */
-function initPopularNowToggle() {
-  const moviesCol = document.getElementById('popularMoviesList');
-  const tvCol = document.getElementById('popularTVList');
-
-  document.querySelectorAll('[data-pop]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('[data-pop]').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      const tab = btn.dataset.pop;
-      // On mobile — toggle visibility
-      if (window.innerWidth < 700) {
-        if (moviesCol) moviesCol.style.display = tab === 'movies' ? 'flex' : 'none';
-        if (tvCol) tvCol.style.display = tab === 'tv' ? 'flex' : 'none';
-      }
-    });
-  });
-}
-
-// Add to init
-document.addEventListener('DOMContentLoaded', () => {
-  loadPopularNow();
-  initPopularNowToggle();
-});
 
 /* Titles are hand-maintained, but an apostrophe or quote in one would
    otherwise break out of the attribute it lands in. */
@@ -1186,27 +933,6 @@ document.addEventListener('DOMContentLoaded', () => {
   buildLatestReviews();
 });
 
-/* Popular RT-style tab switching */
-function initPopularRTTabs() {
-  document.querySelectorAll('.prt-platform').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.prt-platform').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      const tab = btn.dataset.prt;
-      const moviesList = document.getElementById('popularMoviesList');
-      const tvList = document.getElementById('popularTVList');
-      if (moviesList) moviesList.style.display = tab === 'movies' ? 'flex' : 'none';
-      if (tvList) tvList.style.display = tab === 'tv' ? 'flex' : 'none';
-    });
-  });
-}
-
-document.addEventListener('DOMContentLoaded', () => {
-  initPopularRTTabs();
-});
-
-
-
 /* ===========================
    NEW ON OTT — poster cards
 
@@ -1246,15 +972,6 @@ const OTT_PROVIDER_IDS = {
 /* How recent an arrival has to be to still count as "new". */
 const OTT_WINDOW_DAYS = 60;
 const OTT_MAX_PER_TAB = 8;
-
-/* Titles this new have very few TMDb votes, and a badge reading "100" off a
-   single vote is a number the data does not support. Below this many votes
-   the card simply carries no badge. */
-const OTT_MIN_VOTES_FOR_BADGE = 5;
-
-function ottScore(voteAvg, voteCount) {
-  return voteCount >= OTT_MIN_VOTES_FOR_BADGE ? TMDB.audienceRating(voteAvg, voteCount) : null;
-}
 
 function ottWindow() {
   const today = new Date();
@@ -1304,7 +1021,7 @@ async function fetchLiveOttArrivals() {
         release_date: m.release_date,
         tmdb_id: m.id,
         posterPath: m.poster_path,
-        score: ottScore(m.vote_average, m.vote_count),
+        votes: [m.vote_average, m.vote_count],
         hydrated: true
       }));
   }));
@@ -1326,8 +1043,16 @@ async function fetchCuratedOttArrivals() {
 
 let ottArrivalsCache = null;
 
-async function fetchOttArrivals() {
-  if (ottArrivalsCache) return ottArrivalsCache;
+/* Both the cinema and the OTT row need this; the promise is shared so it is
+   fetched once, and dropped on failure so a retry can try again. */
+function fetchOttArrivals() {
+  if (!ottArrivalsCache) {
+    ottArrivalsCache = buildOttArrivals().catch(e => { ottArrivalsCache = null; throw e; });
+  }
+  return ottArrivalsCache;
+}
+
+async function buildOttArrivals() {
 
   const [curated, live] = await Promise.all([fetchCuratedOttArrivals(), fetchLiveOttArrivals()]);
   if (!curated.ok && !live.ok) throw new Error('no OTT source reachable');
@@ -1341,12 +1066,11 @@ async function fetchOttArrivals() {
     const twin = liveByKey.get(keyOf(f));
     if (!twin) return f;
     liveByKey.delete(keyOf(f));
-    return { ...f, posterPath: twin.posterPath, score: twin.score, hydrated: true };
+    return { ...f, posterPath: twin.posterPath, votes: twin.votes, hydrated: true };
   });
 
-  ottArrivalsCache = [...merged, ...liveByKey.values()]
+  return [...merged, ...liveByKey.values()]
     .sort((a, b) => new Date(b.release_date) - new Date(a.release_date));
-  return ottArrivalsCache;
 }
 
 /* Curated entries the live query didn't cover still need their poster and
@@ -1356,7 +1080,7 @@ async function hydrateOttEntry(f) {
   if (f.hydrated) return f;
   const data = await TMDB.get(`/${f.type === 'tv' ? 'tv' : 'movie'}/${f.tmdb_id}`, {});
   f.posterPath = data?.poster_path || null;
-  f.score = data ? ottScore(data.vote_average, data.vote_count) : null;
+  f.votes = data ? [data.vote_average, data.vote_count] : [];
   f.hydrated = true;
   return f;
 }
@@ -1383,17 +1107,16 @@ async function loadOttPosterGrid(platform) {
     return;
   }
 
-  await Promise.all(films.map(hydrateOttEntry));
+  const [reviews] = await Promise.all([loadPublishedReviews(), ...films.map(hydrateOttEntry)]);
 
   grid.innerHTML = films.map(f => {
-    const score = f.score;
-    const sc = score >= 75 ? 'green' : score >= 55 ? 'amber' : 'red';
+    const review = f.type === 'tv' ? null : reviews.find(r => r.tmdb_id === f.tmdb_id);
     const posterUrl = f.posterPath ? TMDB.poster(f.posterPath, 'w342') : null;
     const bg = '#1a1a2e';
     // movie.html is movie-only, so series get a plain card rather than a
     // link that would resolve the TV id against /movie/ and show the wrong title.
     const isTV = f.type === 'tv';
-    const open = isTV ? '<div class="cinema-card">' : `<a href="pages/movie.html?id=${f.tmdb_id}" class="cinema-card">`;
+    const open = isTV ? '<div class="cinema-card">' : `<a href="${review ? `pages/${review.slug}.html` : `pages/movie.html?id=${f.tmdb_id}`}" class="cinema-card">`;
     const close = isTV ? '</div>' : '</a>';
     return `
       ${open}
@@ -1403,7 +1126,7 @@ async function loadOttPosterGrid(platform) {
                 onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(160deg,${bg},${bg}aa)'" />`
             : `<div style="padding:8px;font-size:11px;color:var(--text-muted);text-align:center;margin-top:30px;">${f.title}</div>`}
           ${f.language ? `<div class="cinema-lang">${f.language}</div>` : ''}
-          ${score ? `<div class="cinema-score ${sc}">${score}</div>` : ''}
+          ${scoreBadge(review, ...(f.votes || []))}
         </div>
         <div class="cinema-info">
           <div class="cinema-title">${f.title}</div>

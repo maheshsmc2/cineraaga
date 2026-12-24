@@ -116,15 +116,22 @@
 
 .cinema-score {
   position: absolute; bottom: 5px; right: 5px;
-  width: 30px; height: 24px; border-radius: 4px;
+  height: 24px; padding: 0 7px; border-radius: 4px;
   display: flex; align-items: center; justify-content: center;
-  font-size: 12px; font-weight: 700; color: #fff;
+  font-size: 12px; font-weight: 700; color: #fff; white-space: nowrap;
 }
 
 .cinema-score.green { background: #1A7A3C; }
 .cinema-score.amber { background: #C47A00; }
 .cinema-score.red { background: #C0392B; }
-.cinema-score-sub { display: none; }
+.cinema-score.audience { background: rgba(0,0,0,0.78); font-weight: 600; }
+
+.score-key {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 6px;
+  font-size: 11px; color: var(--text-muted); margin: -12px 0 18px;
+}
+.score-key .cinema-score { position: static; height: 18px; font-size: 10px; padding: 0 5px; }
+.score-key .cinema-score.audience { margin-left: 8px; }
 
 .cinema-lang {
   position: absolute; top: 8px; left: 8px;
