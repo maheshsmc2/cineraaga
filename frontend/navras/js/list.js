@@ -176,7 +176,7 @@ async function initListPage() {
   const rasa = RASAS.includes(list.rasa) ? list.rasa : null;
   const rasaArt = rasa
     ? `<figure class="lp-rasa">
-         <img src="../images/rasas/${rasa}.png" alt="${escapeHtml(cap(rasa))} — the rasa this list belongs to" />
+         <img src="../images/rasas/medium/${rasa}.jpg" alt="${escapeHtml(cap(rasa))} — the rasa this list belongs to" />
          <figcaption class="lp-rasa-name">${escapeHtml(cap(rasa))}</figcaption>
        </figure>`
     : '';
