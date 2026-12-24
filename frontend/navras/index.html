@@ -84,6 +84,30 @@
     <div class="lr-grid" id="latestReviewsGrid"></div>
   </section>
 
+  <!-- WHAT TO WATCH TONIGHT — js/watch-tonight.js. Hidden until it has films. -->
+  <section class="latest-reviews watch-tonight" id="watchTonight" hidden>
+    <div class="lr-head">
+      <h2 class="lr-heading">What to watch tonight</h2>
+      <div class="lr-filters"><select id="watchLanguage" aria-label="Language"></select></div>
+    </div>
+    <div class="wt-feelings" role="group" aria-label="How do you want to feel?">
+      <button type="button" data-feeling="hasya" aria-pressed="true">Make me laugh</button>
+      <button type="button" data-feeling="shringara" aria-pressed="false">A love story</button>
+      <button type="button" data-feeling="karuna" aria-pressed="false">A good cry</button>
+      <button type="button" data-feeling="veera" aria-pressed="false">Something heroic</button>
+      <button type="button" data-feeling="bhayanaka" aria-pressed="false">Keep me on edge</button>
+      <button type="button" data-feeling="raudra" aria-pressed="false">Full of anger</button>
+      <button type="button" data-feeling="adbhuta" aria-pressed="false">Amaze me</button>
+      <button type="button" data-feeling="shanta" aria-pressed="false">Calm me down</button>
+      <button type="button" data-feeling="bibhatsa" aria-pressed="false">Something dark</button>
+    </div>
+    <div class="lr-grid" id="watchGrid" aria-live="polite"></div>
+    <div class="wt-foot">
+      <button type="button" class="wt-more" id="watchMore">Show me others</button>
+      <p class="wt-note" id="watchNote"></p>
+    </div>
+  </section>
+
   <!-- TOP TABS — Movies / TV Shows / News -->
   <div class="top-tabs-bar">
     <button class="top-tab active" data-tab="movies">Movies</button>
@@ -118,7 +142,7 @@
     <!-- MOVIES TAB CONTENT -->
   <div id="tab-movies">
 
-    <!-- NOW SHOWING — cinemas, OTT, upcoming -->
+    <!-- NOW SHOWING — cinemas, upcoming -->
     <section class="reviews-mega-section">
 
       <div class="rms-header">
@@ -135,32 +159,6 @@
           <a href="pages/browse.html" class="rms-sub-link">See all →</a>
         </div>
         <div class="cinemas-grid" id="cinemasGrid">
-          <div class="poster-skeleton"></div><div class="poster-skeleton"></div>
-          <div class="poster-skeleton"></div><div class="poster-skeleton"></div>
-          <div class="poster-skeleton"></div><div class="poster-skeleton"></div>
-        </div>
-      </div>
-
-      <div class="rms-divider" id="newOnOttDivider" hidden></div>
-
-      <!-- NEW ON OTT — poster cards like cinemas.
-           Starts hidden: initOttPosterTabs reveals it only when TMDb or the
-           curated file has arrivals inside the recency window, so the failure
-           mode is "stays hidden" rather than a tab bar with nothing behind it.
-           The divider above is hidden with it to avoid a doubled rule. -->
-      <div class="rms-sub-section" id="newOnOttSection" hidden>
-        <div class="rms-sub-head">
-          <span class="rms-sub-title">New on OTT</span>
-          <div class="ott-platform-tabs" id="ottPosterTabs">
-            <button class="ott-tab active" data-ottposter="netflix">Netflix</button>
-            <button class="ott-tab" data-ottposter="prime">Prime Video</button>
-            <button class="ott-tab" data-ottposter="hotstar">Hotstar</button>
-            <button class="ott-tab" data-ottposter="sony">SonyLIV</button>
-            <button class="ott-tab" data-ottposter="zee5">ZEE5</button>
-          </div>
-          <a href="pages/browse.html" class="rms-sub-link">See all →</a>
-        </div>
-        <div class="cinemas-grid" id="ottPosterGrid">
           <div class="poster-skeleton"></div><div class="poster-skeleton"></div>
           <div class="poster-skeleton"></div><div class="poster-skeleton"></div>
           <div class="poster-skeleton"></div><div class="poster-skeleton"></div>
@@ -344,5 +342,6 @@
   <script src="js/list-covers.js"></script>
   <script src="js/film-db.js"></script>
   <script src="js/home.js"></script>
+  <script src="js/watch-tonight.js"></script>
 </body>
 </html>

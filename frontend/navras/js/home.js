@@ -118,14 +118,11 @@ async function loadCinemas() {
   const grid = document.getElementById('cinemasGrid');
   if (!grid) return;
 
-  const [nowPlaying, reviews, arrivals] = await Promise.all([
+  const [nowPlaying, reviews, streaming] = await Promise.all([
     TMDB.get('/movie/now_playing', { region: 'IN' }),
     loadPublishedReviews(),
-    fetchOttArrivals().catch(() => [])
+    fetchStreamingIds()
   ]);
-  // TMDb keeps a film in now_playing for weeks after it reaches OTT. Those
-  // belong under "New on OTT", not here.
-  const streaming = new Set(arrivals.filter(f => f.type !== 'tv').map(f => f.tmdb_id));
 
   const { minimum, maximum } = nowPlaying?.dates || {};
   const pinned = (await Promise.all(reviews.map(r => TMDB.get(`/movie/${r.tmdb_id}`, {}))))
@@ -934,253 +931,40 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 /* ===========================
-   NEW ON OTT — poster cards
-
-   Two sources, merged:
-
-   1. Live, from TMDb. A film first released inside the recency window
-      that TMDb's watch-provider data shows streaming in India on one of
-      our platforms has, necessarily, arrived on OTT inside that window.
-      That is a claim the API can actually support, so these need no
-      hand maintenance and cannot go stale.
-
-   2. Curated, from data/new_on_ott.json. The live query cannot see a film
-      whose theatrical run predates the window but which reached OTT
-      recently, nor series — TMDb knows where a title streams, not when
-      it got there. Those arrivals are added by hand, with the arrival
-      date in release_date.
-
-   The section still hides itself when both come back empty.
+   ALREADY ON OTT
+   TMDb keeps a film in now_playing for weeks after it starts streaming. These
+   ids are left out of "In cinemas now": films released in the last 60 days
+   that TMDb shows streaming in India, plus data/new_on_ott.json by hand.
    =========================== */
-const OTT_PLATFORM_LABELS = {
-  netflix: 'Netflix',
-  prime: 'Prime Video',
-  hotstar: 'Hotstar',
-  sony: 'SonyLIV',
-  zee5: 'ZEE5'
-};
 
-/* TMDb watch-provider ids for region IN (GET /watch/providers/movie). */
-const OTT_PROVIDER_IDS = {
-  netflix: 8,
-  prime: 119,
-  hotstar: 2336,
-  sony: 237,
-  zee5: 232
-};
-
-/* How recent an arrival has to be to still count as "new". */
+/* TMDb watch-provider ids for region IN (GET /watch/providers/movie):
+   Netflix, Prime Video, Hotstar, SonyLIV, ZEE5. */
+const OTT_PROVIDER_IDS = [8, 119, 2336, 237, 232];
 const OTT_WINDOW_DAYS = 60;
-const OTT_MAX_PER_TAB = 8;
 
-function ottWindow() {
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
-  const cutoff = new Date(today.getTime() - OTT_WINDOW_DAYS * 24 * 60 * 60 * 1000);
-  return { today, cutoff };
-}
-
-function isoDay(d) {
-  const p = n => String(n).padStart(2, '0');
-  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
-}
-
-/* Arrivals still inside the recency window, newest first. */
-function recentOttEntries(entries) {
-  const { today, cutoff } = ottWindow();
-  return entries
-    .filter(f => {
-      const d = new Date(f.release_date);
-      return d >= cutoff && d <= today;
-    })
-    .sort((a, b) => new Date(b.release_date) - new Date(a.release_date));
-}
-
-/* Source 1 — one discover call per platform. Languages are pipe-separated:
-   on with_original_language a pipe is an OR, a comma silently matches nothing. */
-async function fetchLiveOttArrivals() {
-  const { today, cutoff } = ottWindow();
-  const perPlatform = await Promise.all(Object.keys(OTT_PROVIDER_IDS).map(async key => {
-    const data = await TMDB.get('/discover/movie', {
-      watch_region: 'IN',
-      with_watch_providers: OTT_PROVIDER_IDS[key],
-      with_watch_monetization_types: 'flatrate',
-      with_original_language: INDIAN_LANGS.join('|'),
-      'primary_release_date.gte': isoDay(cutoff),
-      'primary_release_date.lte': isoDay(today),
-      sort_by: 'primary_release_date.desc'
-    });
-    if (!data) return null;
-    return (data.results || [])
-      // Nobody has vetted these, so a title with no poster stays out.
-      .filter(m => m.poster_path && m.release_date)
-      .map(m => ({
-        title: m.title,
-        language: langNames[m.original_language] || '',
-        ott_platform: OTT_PLATFORM_LABELS[key],
-        release_date: m.release_date,
-        tmdb_id: m.id,
-        posterPath: m.poster_path,
-        votes: [m.vote_average, m.vote_count],
-        hydrated: true
-      }));
-  }));
-  return {
-    ok: perPlatform.some(p => p !== null),
-    items: recentOttEntries(perPlatform.flatMap(p => p || []))
-  };
-}
-
-/* Source 2 — the hand-maintained file. */
-async function fetchCuratedOttArrivals() {
-  try {
-    const res = await fetch('data/new_on_ott.json');
-    return { ok: true, items: recentOttEntries(await res.json()) };
-  } catch (e) {
-    return { ok: false, items: [] };
-  }
-}
-
-let ottArrivalsCache = null;
-
-/* Both the cinema and the OTT row need this; the promise is shared so it is
-   fetched once, and dropped on failure so a retry can try again. */
-function fetchOttArrivals() {
-  if (!ottArrivalsCache) {
-    ottArrivalsCache = buildOttArrivals().catch(e => { ottArrivalsCache = null; throw e; });
-  }
-  return ottArrivalsCache;
-}
-
-async function buildOttArrivals() {
-
-  const [curated, live] = await Promise.all([fetchCuratedOttArrivals(), fetchLiveOttArrivals()]);
-  if (!curated.ok && !live.ok) throw new Error('no OTT source reachable');
-
-  const keyOf = f => `${f.type === 'tv' ? 'tv' : 'movie'}:${f.tmdb_id}:${f.ott_platform}`;
-  const liveByKey = new Map(live.items.map(f => [keyOf(f), f]));
-
-  // A curated entry wins over its live twin — its date is the arrival date
-  // an editor recorded — but borrows the poster and score already in hand.
-  const merged = curated.items.map(f => {
-    const twin = liveByKey.get(keyOf(f));
-    if (!twin) return f;
-    liveByKey.delete(keyOf(f));
-    return { ...f, posterPath: twin.posterPath, votes: twin.votes, hydrated: true };
+/* Languages and providers are pipe-separated: on these two parameters a pipe
+   is an OR. A comma list of languages silently matches nothing. */
+async function fetchStreamingIds() {
+  const day = d => d.toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+  const query = page => TMDB.get('/discover/movie', {
+    watch_region: 'IN',
+    with_watch_providers: OTT_PROVIDER_IDS.join('|'),
+    with_watch_monetization_types: 'flatrate',
+    with_original_language: INDIAN_LANGS.join('|'),
+    'primary_release_date.gte': day(new Date(Date.now() - OTT_WINDOW_DAYS * 864e5)),
+    'primary_release_date.lte': day(new Date()),
+    page
   });
-
-  return [...merged, ...liveByKey.values()]
-    .sort((a, b) => new Date(b.release_date) - new Date(a.release_date));
-}
-
-/* Curated entries the live query didn't cover still need their poster and
-   vote data. Series carry type:"tv" — the same numeric id is a different,
-   unrelated title on /movie/, so the endpoint has to match the entry's type. */
-async function hydrateOttEntry(f) {
-  if (f.hydrated) return f;
-  const data = await TMDB.get(`/${f.type === 'tv' ? 'tv' : 'movie'}/${f.tmdb_id}`, {});
-  f.posterPath = data?.poster_path || null;
-  f.votes = data ? [data.vote_average, data.vote_count] : [];
-  f.hydrated = true;
-  return f;
-}
-
-async function loadOttPosterGrid(platform) {
-  const grid = document.getElementById('ottPosterGrid');
-  if (!grid) return;
-  grid.innerHTML = '<div class="poster-skeleton"></div>'.repeat(6);
-
-  let arrivals = [];
-  try {
-    arrivals = await fetchOttArrivals();
-  } catch (e) {
-    arrivals = [];
-  }
-
-  const platformLabel = OTT_PLATFORM_LABELS[platform];
-  const films = arrivals
-    .filter(f => f.ott_platform === platformLabel)
-    .slice(0, OTT_MAX_PER_TAB);
-
-  if (!films.length) {
-    grid.innerHTML = `<div style="color:var(--text-muted);padding:20px;grid-column:1/-1;">Nothing new here — check back soon</div>`;
-    return;
-  }
-
-  const [reviews] = await Promise.all([loadPublishedReviews(), ...films.map(hydrateOttEntry)]);
-
-  grid.innerHTML = films.map(f => {
-    const review = f.type === 'tv' ? null : reviews.find(r => r.tmdb_id === f.tmdb_id);
-    const posterUrl = f.posterPath ? TMDB.poster(f.posterPath, 'w342') : null;
-    const bg = '#1a1a2e';
-    // movie.html is movie-only, so series get a plain card rather than a
-    // link that would resolve the TV id against /movie/ and show the wrong title.
-    const isTV = f.type === 'tv';
-    const open = isTV ? '<div class="cinema-card">' : `<a href="${review ? `pages/${review.slug}.html` : `pages/movie.html?id=${f.tmdb_id}`}" class="cinema-card">`;
-    const close = isTV ? '</div>' : '</a>';
-    return `
-      ${open}
-        <div class="cinema-poster" style="${!posterUrl ? `background:linear-gradient(160deg,${bg},${bg}aa)` : ''}">
-          ${posterUrl
-            ? `<img src="${posterUrl}" alt="${f.title}" loading="lazy"
-                onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(160deg,${bg},${bg}aa)'" />`
-            : `<div style="padding:8px;font-size:11px;color:var(--text-muted);text-align:center;margin-top:30px;">${f.title}</div>`}
-          ${f.language ? `<div class="cinema-lang">${f.language}</div>` : ''}
-          ${scoreBadge(review, ...(f.votes || []))}
-        </div>
-        <div class="cinema-info">
-          <div class="cinema-title">${f.title}</div>
-          <div class="cinema-meta">${new Date(f.release_date).getFullYear()}</div>
-        </div>
-      ${close}`;
-  }).join('');
-}
-
-let ottTabsBound = false;
-
-async function initOttPosterTabs() {
-  if (ottTabsBound) return;
-
-  const section = document.getElementById('newOnOttSection');
-  const divider = document.getElementById('newOnOttDivider');
-  const tabs = document.querySelectorAll('[data-ottposter]');
-  if (!section || !tabs.length) return;
-
-  let recent;
-  try {
-    recent = await fetchOttArrivals();
-  } catch {
-    return; // leave hidden; the window-load retry gets another attempt
-  }
-
-  ottTabsBound = true;
-
-  /* Five platform tabs all reporting "nothing new" reads worse than no
-     section at all, so with nothing inside the window from either source
-     the whole block stays hidden. It comes back on its own. */
-  if (!recent.length) {
-    section.hidden = true;
-    if (divider) divider.hidden = true;
-    return;
-  }
-
-  section.hidden = false;
-  if (divider) divider.hidden = false;
-
-  tabs.forEach(btn => {
-    btn.addEventListener('click', () => {
-      tabs.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      loadOttPosterGrid(btn.dataset.ottposter);
-    });
-  });
-
-  /* Open on a platform that actually has arrivals, so the default view is
-     never an empty tab while the others have films behind them. */
-  const stocked = new Set(recent.map(f => f.ott_platform));
-  const first = [...tabs].find(b => stocked.has(OTT_PLATFORM_LABELS[b.dataset.ottposter])) || tabs[0];
-  tabs.forEach(b => b.classList.toggle('active', b === first));
-  loadOttPosterGrid(first.dataset.ottposter);
+  const [first, byHand] = await Promise.all([
+    query(1),
+    fetch('data/new_on_ott.json').then(r => r.json()).catch(() => [])
+  ]);
+  const rest = await Promise.all(
+    Array.from({ length: Math.min(first?.total_pages || 1, 5) - 1 }, (_, i) => query(i + 2)));
+  return new Set([
+    ...[first, ...rest].flatMap(d => d?.results || []).map(m => m.id),
+    ...byHand.filter(f => f.type !== 'tv' && new Date(f.release_date) <= new Date()).map(f => f.tmdb_id)
+  ]);
 }
 
 /* ===========================
@@ -1231,16 +1015,6 @@ async function loadOttComingList() {
   }).join('');
 }
 
-// Run on DOM ready AND as fallback after short delay
 document.addEventListener('DOMContentLoaded', () => {
-  initOttPosterTabs();
   loadOttComingList();
-});
-
-// Belt-and-suspenders fallback — fires after all other scripts.
-// Routed through initOttPosterTabs so a retry still respects the gate
-// instead of forcing a load into a section that should stay hidden.
-window.addEventListener('load', () => {
-  loadOttComingList();
-  initOttPosterTabs();
 });
