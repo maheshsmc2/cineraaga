@@ -6266,6 +6266,34 @@
    "Family"
   ]
  },
+ "King|2026|hindi": {
+  "title": "King",
+  "year": 2026,
+  "language": "hindi",
+  "tmdb_id": 1145110,
+  "match": "pinned",
+  "fetched_at": "2026-12-24",
+  "tmdb_title": "King",
+  "release_date": "2026-12-23",
+  "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+  "backdrop_path": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
+  "runtime": 197,
+  "director": [
+   "Siddharth Anand"
+  ],
+  "cast": [
+   "Shah Rukh Khan",
+   "Suhana Khan",
+   "Deepika Padukone",
+   "Abhishek Bachchan",
+   "Rani Mukerji",
+   "Anil Kapoor"
+  ],
+  "genres": [
+   "Action",
+   "Thriller"
+  ]
+ },
  "Kireedam|1989|malayalam": {
   "title": "Kireedam",
   "year": 1989,

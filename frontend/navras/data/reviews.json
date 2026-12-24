@@ -1,5 +1,25 @@
 [
   {
+    "slug": "king-2026",
+    "added": "2026-12-24",
+    "title": "King",
+    "language": "Hindi",
+    "year": 2026,
+    "tmdb_id": 1145110,
+    "navras_score": 60,
+    "score_class": "red",
+    "tagline": "Extravagant scenes and big action, held together by Shah Rukh’s charisma, not by a story.",
+    "published": "2026-12",
+    "verdict": "Extravagant scenes and big action, held together by Shah Rukh’s charisma, not by a story.",
+    "watch_with": {
+      "who": "Shah Rukh fans",
+      "caution": ""
+    },
+    "rasas": [
+      "veera"
+    ]
+  },
+  {
     "slug": "ene-repeat-2026",
     "added": "2026-12-07",
     "title": "ENE Repeat",
