@@ -76,6 +76,11 @@ non-existent element is one `<div>` away from going live again.
   run `build-film-db.py`, `build-reviews-page.py` (`pages/reviews.html` is
   generated; never hand-edit) and `generate-sitemap.py`. Each review page needs
   an `og:image` (the film's backdrop) so shared links show a picture.
+- **Two scores, two looks.** A Navras Score is coloured and says "Navras"; TMDb's
+  audience rating is a neutral `★ 7.6` out of ten (`TMDB.audienceStars`), hidden
+  under five votes. Never colour it, scale it to 100 or put it in structured data.
+- `build-reviews-page.py` also writes each review page's structured data (JSON-LD)
+  from `data/reviews.json`; don't hand-edit that block.
 - `data/coming_to_ott.json` — hand-maintained, seeded empty. TMDb can't source
   upcoming OTT dates.
 - `data/new_on_ott.json` — hand-maintained *supplement* to a live query. Films

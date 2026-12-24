@@ -670,3 +670,24 @@ that printed or rewarded a position had to be told the list has none.
 - 47 newly listed films have no rasas yet, so they are not on the Mood page.
 - Later the same day Mahe asked for rasas for those 47; they were added to
   `rasa-films.json`, still marked `suggested`.
+
+## 2026-12-24 — Homepage and trust fixes
+
+**What happened.** A comparison with other Indian film sites turned up faults of
+our own. TMDb ratings looked exactly like Navras Scores; "Popular right now" mixed
+in ten series with hand-typed ratings and vote counts; films already on OTT stayed
+under "In cinemas now"; series cards opened unrelated films; the language buttons
+did nothing; four sample pages full of placeholder copy were public; the rasa
+pictures weighed 17 MB. All fixed or removed. Added an About page, review
+structured data, and Browse and Mood to the sitemap.
+
+**Concept.** Two numbers that mean different things must not share a look. A
+label in a tooltip or a comment does not count; the reader sees the badge.
+
+**Traps.**
+- The invented ratings sat in a fallback array inside the loader, live for months.
+  Grep for `vote_average:` with a literal number after it.
+- "Top rated Indian series" was the popularity list again, cut to four.
+- TMDb's `now_playing` keeps a film for weeks after it starts streaming. Only the
+  five platforms we query are excluded, so a film on another app can still show.
+- Still open on the film page: "Rate this film" and "Watchlist" save nothing.
