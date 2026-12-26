@@ -174,7 +174,7 @@ async function performSearch(query) {
 
   const data = await TMDB.search(query);
 
-  if (!data || !data.results?.length) {
+  if (!data?.results?.some(r => r.media_type === 'movie')) {
     grid.innerHTML = `
       <div class="no-results" style="grid-column:1/-1;">
         <div class="nr-icon">🔍</div>
@@ -185,7 +185,8 @@ async function performSearch(query) {
     return;
   }
 
-  const films = data.results.filter(r => r.media_type === 'movie' || r.media_type === 'tv');
+  // Films only: movie.html would open a series id as an unrelated film.
+  const films = data.results.filter(r => r.media_type === 'movie');
   label.textContent = `${films.length} results for "${query}"`;
   grid.innerHTML = films.map(renderCard).join('');
 }
@@ -211,10 +212,10 @@ function initFilters() {
     });
   });
 
-  // Rasa/Genre
-  document.querySelectorAll('#rasaChips .fc').forEach(btn => {
+  // Genre
+  document.querySelectorAll('#genreChips button').forEach(btn => {
     btn.addEventListener('click', () => {
-      document.querySelectorAll('#rasaChips .fc').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('#genreChips button').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
       currentFilters.genre = btn.dataset.val;
       currentPage = 1;
@@ -252,7 +253,7 @@ function updateActiveFilters() {
   const parts = [];
   if (currentFilters.lang !== 'all') parts.push(langNames[currentFilters.lang] || currentFilters.lang);
   if (currentFilters.genre !== 'all') {
-    const btn = document.querySelector(`#rasaChips .fc[data-val="${currentFilters.genre}"]`);
+    const btn = document.querySelector(`#genreChips .fc[data-val="${currentFilters.genre}"]`);
     if (btn) parts.push(btn.textContent.trim());
   }
   if (currentFilters.era !== 'all') parts.push(currentFilters.era === 'classic' ? 'Classics' : currentFilters.era + 's');

@@ -59,6 +59,9 @@
 .fc:hover { color: var(--text); border-color: var(--gold-dim); }
 .fc.active { border-color: var(--gold); color: var(--gold); background: var(--gold-bg); font-weight: 500; }
 
+.filter-group .filter-chips { flex: 1; min-width: 0; }
+a.fc { text-decoration: none; }
+
 /* Active filters */
 .active-filters {
   display: flex; align-items: center; gap: 8px;
