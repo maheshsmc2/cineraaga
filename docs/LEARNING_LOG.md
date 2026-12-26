@@ -708,3 +708,17 @@ we own the reasons and the feelings, and can recommend across all of them.
 - TMDb lists add-on channels ("... Amazon Channel") as providers. They need a
   second subscription, so they are not shown as Prime Video.
 - A few `why_it_ranks` lines talk about "the list"; they are skipped here.
+
+## 2026-12-26 — Browse stops calling genres rasas
+
+**What happened.** The Browse filter's rasa buttons were TMDb genre ids: Karuna was
+"Drama" (3 Idiots, Jailer 2), Shanta was "Documentary". They are now plain genre
+names, with a link to Mood Search for feelings. Browse search also drops series,
+whose cards opened unrelated films. Added a contact address and a 404 page.
+
+**Concept.** The never-derive rule covers filters too. A mapping hidden in a
+button's `data-val` is still a derived rasa.
+
+**Traps.**
+- Earlier passes cleaned rasa tags off the cards and missed the filter beside them.
+- `404.html` is served at any path, so its links and assets must start with `/`.
